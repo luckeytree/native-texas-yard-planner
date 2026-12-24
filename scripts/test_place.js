@@ -27,4 +27,8 @@ ok('the exact house: right street, kind and side of town', () => {
   assert.equal(P.choose([pt('5 N MAIN ST', 'MAIN', 'ST', 'N', 'Dallas', 32.8, -96.7), pt('5 S MAIN ST', 'MAIN', 'ST', 'S', 'Dallas', 32.801, -96.7)], '5 South Main Street', spot).lat, 32.801);
   assert.equal(P.choose([pt('5 LAKE RIDGE RD', 'LAKE RIDGE', 'RD', null, 'Waco', 31.5, -97.1), pt('5 LAKE RIDGE RD', 'LAKE RIDGE', 'RD', null, 'Dallas', 32.9, -96.8)], '5 Lake Ridge Rd, Dallas, TX', null).lat, 32.9); assert.equal(P.choose([{}, { attributes: {}, geometry: { x: 1, y: 2 } }], '5 A St', spot), null);
 });
+ok('asks for a town only when there is none', () => {
+  ['100 Oak Lane', '100 oak ln', '5 N Main Street', '12 Court St', '100 Oak Ave NW'].forEach(t => assert.equal(P.noTown(t), true, t));
+  ['100 Oak Lane, Dallas', '100 oak ln dallas', '100 Oak Ln 75218', '500 Broadway', '1200 Highway 80', '32.8, -96.7', '-32.8 96.7', 'White Rock Lake', '5 Lake Dr Waco TX', '8 St Marys'].forEach(t => assert.equal(P.noTown(t), false, t));
+});
 ok('census answer', () => { assert.equal(P.readCensus({ result: { addressMatches: [] } }), null); assert.equal(P.readCensus({ result: { addressMatches: [{ coordinates: { x: -96.7, y: 32.8 }, addressComponents: { zip: '75218' }, matchedAddress: 'A' }] } }).zip, '75218'); });
