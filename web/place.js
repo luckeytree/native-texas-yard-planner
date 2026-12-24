@@ -17,7 +17,7 @@
       function end() { clearTimeout(t); removeEventListener('message', got); f.remove(); }
       function got(e) { if (e.source !== f.contentWindow) return; end(); try { ok(readCensus(JSON.parse(e.data))); } catch (x) { no(x); } }
       addEventListener('message', got); f.hidden = true; f.title = 'Address search'; f.setAttribute('sandbox', 'allow-scripts');
-      f.srcdoc = '<script>function cb(d){parent.postMessage(JSON.stringify(d),"*")}<\/script><script src="https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=jsonp&callback=cb&address=' + encodeURIComponent(text).replace(/'/g, '%27') + '"><\/script>';
+      f.srcdoc = '<script>function cb(d){parent.postMessage(JSON.stringify(d),"*")}<\/script><script src="https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=jsonp&callback=cb&address=' + encodeURIComponent(text).replace(/'/g, '%27') + '" onerror="parent.postMessage(\'null\',\'*\')"><\/script>';
       document.body.appendChild(f);
     });
   }
@@ -39,8 +39,30 @@
     var got = await Promise.allSettled([osm(text), census(text)]), a = got[0].value || null, b = got[1].value || null;
     if (got[0].status === 'rejected' && got[1].status === 'rejected') throw new Error('down');
     if (a && a.near) { if (!a.zip && b) a.zip = b.zip; return a; }
-    var hit = b || a;
-    return hit;
+    // Both can be a block off, so in Texas ask the state's list of address points for this exact house.
+    var hit = b || a, dot = null;
+    if (hit ? hit.lat > 25.8 && hit.lat < 36.6 && hit.lon > -106.7 && hit.lon < -93.5 : /\b(tx|texas)\b/i.test(text)) dot = await exact(text, hit).catch(function () { return null; });
+    return dot || hit;
+  }
+  // ---------- the exact house, from Texas's statewide address points (TxGIO, CC0) ----------
+  var KINDS = { STREET: 'ST', DRIVE: 'DR', LANE: 'LN', ROAD: 'RD', AVENUE: 'AVE', AV: 'AVE', COURT: 'CT', BOULEVARD: 'BLVD', CIRCLE: 'CIR', TRAIL: 'TRL', PLACE: 'PL', PARKWAY: 'PKWY', TERRACE: 'TER', COVE: 'CV', HIGHWAY: 'HWY', NORTH: 'N', SOUTH: 'S', EAST: 'E', WEST: 'W' };
+  function words(t) { return (String(t || '').toUpperCase().match(/[A-Z0-9]+/g) || []).map(function (w) { return own(KINDS, w) ? KINDS[w] : w; }); }
+  // The point whose street is the one typed. Close to the rough spot wins, but the wrong kind of street (Oak Dr for Oak Ln) or the wrong side of town (N for S) costs a mile.
+  function choose(L, text, spot) {
+    var W = words(text).slice(1), best = null, low = Infinity;
+    L.forEach(function (f) {
+      var a = f.attributes || {}, g = f.geometry, N = words(a.st_name); if (!g || !isFinite(g.x) || !isFinite(g.y) || !N.length || N.some(function (w) { return W.indexOf(w) < 0; })) return;
+      var town = words(a.post_comm), far = spot ? Math.hypot((g.y - spot.lat) * 69, (g.x - spot.lon) * 58) : town.length && town.every(function (w) { return W.indexOf(w) >= 0; }) ? 0 : Infinity;
+      [a.st_postyp, a.st_predir].forEach(function (k) { if (k && W.indexOf(words(k)[0]) < 0) far += 1; }); if (far < low) { low = far; best = f; }
+    });
+    return best && { lat: best.geometry.y, lon: best.geometry.x, zip: /^\d{5}/.test(best.attributes.post_code || '') ? best.attributes.post_code.slice(0, 5) : spot && spot.zip || '', label: String(best.attributes.full_addr || '').slice(0, 120), near: true };
+  }
+  function exact(text, spot) {
+    var n = text.trim().match(/^(\d{1,6})\s+(.+)/); if (!n) return Promise.resolve(null);
+    var q = { outFields: 'full_addr,st_name,st_postyp,st_predir,post_comm,post_code', outSR: '4326', resultRecordCount: '300', f: 'json', where: "add_number='" + n[1] + "'" };
+    if (spot) Object.assign(q, { geometry: spot.lon + ',' + spot.lat, geometryType: 'esriGeometryPoint', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', distance: '2500', units: 'esriSRUnit_Meter' });
+    else { var w = words(n[2]).filter(function (t) { return !/^(N|S|E|W|NE|NW|SE|SW)$/.test(t); })[0]; if (!w) return Promise.resolve(null); q.where += " AND UPPER(st_name) LIKE '" + w + "%'"; } // words() leaves only letters and digits
+    return timed('https://feature.geographic.texas.gov/arcgis/rest/services/Address_Points/stratmap_address_points_48_most_recent/MapServer/0/query?' + new URLSearchParams(q), spot ? 9000 : 20000).then(function (d) { return choose(d.features || [], text, spot); });
   }
 
   // ---------- frost and rain, from 20 years of daily weather (PRISM, through the Applied Climate Information System) ----------
@@ -160,5 +182,5 @@
     if (inGround && p.phMax && place && place.soil && place.soil.ph != null && place.soil.ph > p.phMax) L.push('your soil may be too alkaline');
     return L;
   }
-  g.YardPlace = { find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, native: native, doubts: doubts, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
+  g.YardPlace = { choose: choose, find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, native: native, doubts: doubts, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
 })(typeof window !== 'undefined' ? window : globalThis);

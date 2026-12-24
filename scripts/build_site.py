@@ -27,6 +27,7 @@ out = root / os.environ.get("YARD_SITE", "site"); out.mkdir(exist_ok=True)  # YA
 # the map page shares the scanner's colors
 css = h[h.index(":root {"):h.index("* { box-sizing")]
 m = (root / "web" / "yard-map.src.html").read_text(encoding="utf-8").replace("/*TOKENS*/", css)
+F = re.findall(r"^  (?:async )?function (\w+)\(", m, re.M); twice = [n for n in set(F) if F.count(n) > 1]; assert not twice, f"two functions share a name, so the second one wins: {twice}"
 i = h.index('<script id="sky-math">'); m = m.replace("<!--SUNMODEL-->", h[i:h.index("</script>", i)] + "</script>\n<script>\n" + (root / "web" / "sun-model.js").read_text(encoding="utf-8") + "</script>")
 W = lambda f: (root / "web" / f).read_text(encoding="utf-8")
 m = m.replace("<!--PLANTS-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("pot-data.js") + W("plants.js") + W("place.js") + W("ground.js") + W("rain.js") + W("soil.js") + W("suggest.js") + W("pots.js") + W("prep.js") + W("turf.js") + W("share.js") + W("sample-yard.js") + W("lesson.js") + W("care.js") + W("paper.js") + "</script>")

@@ -47,9 +47,10 @@
       pool.forEach(function (c) {
         var p = c.p, f = form(p), same = got.filter(function (q) { return form(q) === f; }).length, n = g.YardPlace.native(p, o.place).is, fresh = 0;
         if (f !== 'grass') for (var m = p.bloom[0]; m <= p.bloom[1]; m++) if (!months[m]) fresh++;
-        c.score = c.luck + (n === 'yes' ? 3 : n === 'state' ? 1.5 : 0) + Math.min(4, fresh) * 0.6 - same * (f === 'flower' ? 0.7 : 2.2) + (f === 'grass' && !same && want > 2 ? 2 : 0) + (f === 'shrub' && !same && area > 60 ? 1.6 : f === 'shrub' && area < 40 ? -2 : 0);
+        c.score = c.luck + (n === 'yes' ? 3 : n === 'state' ? 1.5 : n === 'near' ? -1.5 : 0) + Math.min(4, fresh) * 0.6 - same * (f === 'flower' ? 0.7 : 2.2) + (f === 'grass' && !same && want > 2 ? 2 : 0) + (f === 'shrub' && !same && area > 60 ? 1.6 : f === 'shrub' && area < 40 ? -2 : 0);
         if (g.YardGround && o.inGround) c.score += g.YardGround.score(p, o.ground);
         if (p.runs) c.score -= 2.5; // takes over a tended bed
+        if (area < 30 && p.tall > 5) c.score -= 3; // towers over a small bed
         if (p.annual) c.score -= 1.5; // leaves a gap once it's gone
         if (area > 150 && f !== 'shrub' && p.gap <= 1) c.score -= 1 + 1.5 * got.filter(function (q) { return q.gap <= 1; }).length; // one plant per square foot adds up fast in a big bed
         if (n === 'unknown' && o.texas) c.score += (p.ntx === 'yes' ? 3 : 0) - (o.inGround && p.ground && p.ground.indexOf('clay') < 0 ? 2.5 : 0); // nothing looked up yet: lean toward North Texas natives that take clay
@@ -91,6 +92,12 @@
         if (best && best.k === p.key && (lit == null || off(p, lit) <= 1) && !out.some(function (w) { return Y.dist([w.x, w.y], q) < (gap + w.f.gap) * (form(w.f) === 'shrub' ? 0.42 : 0.38); })) out.push({ k: p.key, x: q[0], y: q[1], f: p });
       }
     });
+    // Bare patches the rows missed, mostly in corners and narrow beds: fill each with whichever kind stands nearest and suits it.
+    if (!o.fill) S.P.forEach(function (c) {
+      var lit = o.sunAt ? o.sunAt(c.p[0], c.p[1]) : null, best = null, d = Infinity;
+      low.forEach(function (s) { var m = Math.min(1, s.f.gap * 0.4, S.wide * 0.2); if (c.e < m * 0.7 || lit != null && off(s.f, lit) > 0.25) return; var e = Y.dist(s.p, c.p); if (e >= d) return; if (out.some(function (w) { return Y.dist([w.x, w.y], c.p) < (s.f.gap + w.f.gap) * 0.45; })) return; d = e; best = s; });
+      if (best) out.push({ k: best.k, x: c.p[0], y: c.p[1], f: best.f });
+    });
     if (o.fill === 'open') { // wider gaps: drop plants that stand too close to one already kept, so the rest can grow into the space
       var kept = []; out.forEach(function (q) { if (form(q.f) === 'shrub' || !kept.some(function (w) { return w.k === q.k && Y.dist([w.x, w.y], [q.x, q.y]) < q.f.gap * 1.45; })) kept.push(q); }); out = kept;
     } else if (o.fill === 'start') { // a few of each, standing together
@@ -103,8 +110,24 @@
     return out.map(function (q) { return { k: q.k, x: Math.round(q.x * 100) / 100, y: Math.round(q.y * 100) / 100 }; });
   }
   function bloomMonths(kinds) { var B = []; for (var m = 1; m <= 12; m++) B.push(kinds.filter(function (p) { return !p.grass && !p.bloomWord && inBloom(p, m); }).map(function (p) { return p.key; })); return B; }
+  // What's wrong with a plan: kinds that found no room, months from April to October with no flowers, tall plants standing in front of short ones.
+  function faults(used, own, asked, S) {
+    if (!own.length) return 99;
+    var n = (asked - used.length) * 1.5, B = bloomMonths(used); if (used.length > 2) for (var m = 4; m <= 10; m++) if (!B[m - 1].length) n += 0.6;
+    if (S.back && used.length > 1) {
+      var at = used.map(function (p) { var Q = own.filter(function (q) { return q.k === p.key; }); return { t: p.tall, d: Q.reduce(function (a, q) { var b = 0.5, d = Infinity; S.P.forEach(function (c) { var e = Math.abs(c.p[0] - q.x) + Math.abs(c.p[1] - q.y); if (e < d) { d = e; b = c.deep; } }); return a + b; }, 0) / Q.length }; });
+      at.forEach(function (a, i) { at.slice(i + 1).forEach(function (b) { var hi = a.t > b.t ? a : b, lo = hi === a ? b : a; if (hi.t - lo.t >= 1.5 && hi.d < lo.d - 0.1) n += 1; }); });
+    }
+    return n;
+  }
   function suggest(o) {
-    var S = survey(o.pts, o.backs), kinds = pick(o, S.wide), own = arrange(o, kinds, S), used = kinds.filter(function (p) { return own.some(function (q) { return q.k === p.key; }); });
+    // Some picks find no room, or leave a month with nothing in flower. Plan it a few ways and keep the best; the first wins a tie.
+    var S = survey(o.pts, o.backs), top = null, best = Infinity;
+    for (var t = 0; t < 6 && best > 0.5; t++) {
+      var c = t ? Object.assign({}, o, { roll: (o.roll || 0) + t * 1000 }) : o, K = pick(c, S.wide), A = arrange(c, K, S), U = K.filter(function (p) { return A.some(function (q) { return q.k === p.key; }); }), f = faults(U, A, K.length, S);
+      if (f < best - 0.01) { best = f; top = [A, U]; }
+    }
+    var own = top[0], used = top[1];
     return { own: own, plants: used.map(function (p) { return p.key; }), back: S.back, bloom: bloomMonths(used) };
   }
   // The best plant to take over from one that's leaving. at: where it stood, so the new one suits the light there.
