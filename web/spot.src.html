@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Which plant goes here?</title>
+<meta name="description" content="Six little yards, each with a catch. Pick the Texas native that would do well there, and see why.">
+<style>
+/*TOKENS*/
+:root { --v-lawn: #6d8f45; }
+/*QUIZCSS*/
+.play { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); } .scene { margin: 0; } .scene canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; border-radius: 12px; } .scene figcaption { margin-top: 8px; font-size: 17px; }
+.picks .btn { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px; align-items: center; padding: 8px; } .picks img { width: 76px; height: 58px; object-fit: cover; border-radius: 6px; display: block; } .picks small:not([hidden]) { display: block; } .picks small { font-weight: 400; font-size: 15px; color: var(--muted); }
+.why { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 12px; } .why li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px; align-items: start; } .why img { width: 76px; height: 58px; object-fit: cover; border-radius: 6px; } .why p { margin: 2px 0 0; font-size: 16px; } .why .yes { border-left: 4px solid var(--accent); padding-left: 10px; }
+.six { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .six canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; border-radius: 10px; } .six p { margin: 6px 0 0; font-size: 16px; }
+@media (max-width: 760px) { .play { grid-template-columns: minmax(0, 1fr); } .six { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .scene figcaption { font-size: 16px; } .picks .btn { padding: 6px; font-size: 17px; } }
+@media (max-height: 600px) and (min-width: 560px) { .play { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+</style></head><body><main id="main"></main>
+<!--DATA-->
+<script>
+(function () {
+  'use strict';
+  var D = window.PlantData, F = window.PlantPhotos, P = window.YardPlants, M = document.getElementById('main');
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  function mix(L) { L = L.slice(); for (var i = L.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = L[i]; L[i] = L[j]; L[j] = t; } return L; }
+  function any(k) { return P.any(k); }
+  function high(n) { return n < 1.5 ? Math.round(n * 12) + ' inches' : (Math.round(n) === n ? n : Math.round(n)) + (Math.round(n) === 1 ? ' foot' : ' feet'); }
+  function takes(p, h) { return h >= p.sun[0] && h < p.sun[1]; }
+  function light(p) { return p.needs.toLowerCase(); }
+  function likesWet(p) { return p.wet === 'likes' || p.wet === 'takes'; }
+  var L = D.filter(function (p) { return !p.adapted && !p.tree && !p.vine && !p.byHand && p.ntx === 'yes' && F[p.key]; }); // what the planner itself would suggest in North Texas
+  // Each yard has one catch. ok: this plant does well there, and why. no: the catch rules it out, and why. A plant that's neither never comes up.
+  var YARDS = [
+    { id: 'sunny', at: 'The front bed', say: 'Sun beats down here for eight hours a day. The ground is heavy clay.', tag: 'Sun all day',
+      ok: function (p) { return p.sun[1] > 12 && p.sun[0] >= 4.5 && p.ground && p.ground.indexOf('clay') >= 0 && !p.thirsty && 'It wants ' + light(p) + ', and it grows in clay.'; },
+      no: function (p) { return p.sun[1] <= 6.5 && 'It wants ' + light(p) + '. Eight hours of sun is too much for it.'; } },
+    { id: 'shade', at: 'Under the big oak', say: 'The oak keeps this corner dark. It gets about two hours of sun, and grass has given up.', tag: 'Two hours of sun',
+      ok: function (p) { return p.sun[0] <= 2 && !p.thirsty && p.tall <= 4 && 'It can live on about two hours of sun.'; },
+      no: function (p) { return p.sun[0] >= 4.5 && 'It wants ' + light(p) + '. Two hours isn\'t enough.'; } },
+    { id: 'wet', at: 'The low spot', say: 'After a good rain, water sits here for days. In between, it gets plenty of sun.', tag: 'Stays wet for days',
+      ok: function (p) { return likesWet(p) && takes(p, 6.5) && (p.wet === 'likes' ? 'It likes wet ground.' : 'It can take wet ground for a day or more.'); },
+      no: function (p) { return p.wet === 'no' && takes(p, 6.5) && 'It can handle the sun, but it needs ground that drains.'; } },
+    { id: 'window', at: 'Under the window', say: 'The windowsill is three feet up, and you\'d like to keep the view. It gets about seven hours of sun.', tag: 'Three feet of room',
+      ok: function (p) { return p.tall < 2.5 && !(p.stalk > 2.5) && takes(p, 7) && !p.thirsty && 'It stays around ' + high(p.tall) + ' tall, so it fits under the sill.'; },
+      no: function (p) { return p.tall >= 5 && takes(p, 7) && !p.thirsty && 'It gets about ' + high(p.tall) + ' tall. It would block the window.'; } },
+    { id: 'pot', at: 'The balcony', say: 'All you have is one pot, 14 inches wide. It gets sun for about half the day.', tag: 'One 14 inch pot',
+      ok: function (p) { return !!p.pot && p.pot.fit === 'yes' && (p.pot.w ? p.pot.w <= 14 : p.gap <= 1.5) && p.tall <= 3 && takes(p, 5.5) && !p.thirsty && 'It\'s about ' + high(p.tall) + ' tall, and a planting guide lists it for pots.'; },
+      no: function (p) { return p.tall >= 4 && p.gap >= 2.5 && !(p.pot && p.pot.fit === 'yes') && takes(p, 5.5) && 'It gets about ' + high(p.tall) + ' tall and ' + high(p.gap) + ' wide. It would outgrow this pot.'; } },
+    { id: 'rocky', at: 'The rocky slope', say: 'There\'s rock a few inches down, and the soil dries out fast. It gets sun all day.', tag: 'Thin, dry soil',
+      ok: function (p) { return p.thin === 'yes' && takes(p, 8) && p.wet !== 'likes' && !p.thirsty && 'It grows in thin or rocky soil.'; },
+      no: function (p) { var dry = p.thin !== 'yes' && /^(medium|high)/i.test(p.water) && !/drought|dry/i.test(p.water); return p.thirsty ? 'It likes ground that stays moist. This slope dries out fast.' : p.thin === 'no' ? 'It wants deeper soil than this.' : dry && 'It needs more water than this slope will hold.'; } },
+    { id: 'dog', at: 'The dog\'s corner', say: 'Biscuit chews on everything. This corner gets about five hours of sun.', tag: 'A dog that chews',
+      ok: function (p) { return !p.tox && !p.maybeTox && takes(p, 5) && !p.thirsty && 'It\'s fine with five hours of sun. We found no pet warning, but that doesn\'t prove it\'s safe to chew.'; },
+      no: function (p) { return (p.tox === 'both' || p.tox === 'pets') && takes(p, 5) && 'It likes the light here, but it\'s toxic to pets if they eat it.'; } }
+  ];
+  function pools(y) { return { ok: L.filter(function (p) { return y.ok(p) && !y.no(p); }), no: L.filter(function (p) { return y.no(p) && !y.ok(p); }) }; }
+
+  // ---------- the little yards ----------
+  var W = 320, H = 176, BASE = 150, FT = 15; // pixels to a foot
+  function dice(s) { return function () { return (s = s * 16807 % 2147483647) / 2147483647; }; }
+  function scene(c, y, k) { // k: the plant to show growing there
+    c.width = W; c.height = H; var x = c.getContext('2d'), R = dice(y.id.length * 977 + y.id.charCodeAt(0)), dark = y.id === 'shade';
+    function box(col, a, b, w, h) { x.fillStyle = col; x.fillRect(Math.round(a), Math.round(b), Math.round(w), Math.round(h)); }
+    function fleck(cols, a, b, w, h, n) { for (var i = 0; i < n; i++) box(cols[Math.floor(R() * cols.length)], a + R() * w, b + R() * h, 1 + R() * 3, 1); }
+    function blob(col, cx, cy, rx, ry) { x.fillStyle = col; for (var j = -ry; j <= ry; j += 2) { var s = Math.round(rx * Math.sqrt(1 - j * j / ry / ry) / 2) * 2; x.fillRect(cx - s, cy + j, s * 2, 2); } }
+    function soil(a, b, w, h) { box('#6b4a32', a + 4, b, w - 8, 2); box('#6b4a32', a, b + 2, w, h - 4); box('#6b4a32', a + 4, b + h - 2, w - 8, 2); fleck(['#7a563b', '#5c3f2a', '#8a6445'], a + 4, b + 2, w - 10, h - 4, w * h / 14); }
+    function bricks(a, b, w, h) { box('#a86f55', a, b, w, h); for (var j = 0; j < h; j += 6) for (var i = (j / 6 % 2) * 6; i < w; i += 12) { box(R() < 0.3 ? '#b67c60' : '#9d6549', a + i, b + j, Math.min(11, w - i), Math.min(5, h - j)); } }
+    function fence(a, w) { for (var i = 0; i < w; i += 10) { box(i % 20 ? '#a98158' : '#b48a60', a + i, 70, 9, 50); box('#8a6644', a + i + 8, 70, 1, 50); } box('#8a6644', a, 80, w, 2); box('#8a6644', a, 106, w, 2); }
+    function oak(cx, wide) { box('#5a4634', cx - 13, 40, 26, 82); box('#6d5743', cx - 13, 40, 8, 82); box('#5a4634', cx - 18, 116, 36, 7); [['#2f5a2a', 0], ['#3f7236', -5], ['#4f8540', -10]].forEach(function (q, n) { for (var i = 0; i < 9; i++) blob(q[0], cx + (i - 4) * wide / 9, 20 + q[1] + R() * 16, 24 - n * 5, 17 - n * 4); }); }
+    var g = x.createLinearGradient(0, 0, 0, 120); g.addColorStop(0, dark ? '#9fc3cf' : '#8fcbe8'); g.addColorStop(1, dark ? '#c5d9d3' : '#d4ecf2'); x.fillStyle = g; x.fillRect(0, 0, W, 120);
+    var sunUp = { sunny: 1, rocky: 1, window: 0, wet: 0, pot: 1, dog: 0 }[y.id]; if (sunUp) { blob('#fff3b8', 282, 28, 20, 20); blob('#ffd94a', 282, 28, 14, 14); }
+    if (y.id !== 'pot') { box('#7fa352', 0, 118, W, H - 118); fleck(['#6d8f45', '#8fb35f', '#5f8040'], 0, 120, W, H - 120, 420); }
+    if (y.id === 'sunny') { bricks(0, 34, 118, 86); box('#5b4636', 0, 22, 128, 13); box('#6d5543', 0, 22, 128, 4); box('#3f5f78', 22, 58, 34, 34); box('#f1ead9', 20, 56, 38, 3); box('#f1ead9', 38, 58, 2, 34); box('#f1ead9', 20, 91, 38, 3); box('#7a3f2c', 82, 62, 26, 58); box('#e0b84a', 102, 92, 2, 3); x.fillStyle = '#cfc6b4'; for (var j = 0; j < 56; j++) x.fillRect(84 - j * 0.5, 120 + j, 26 + j * 0.5, 1); soil(132, 138, 164, 22); }
+    if (y.id === 'shade') { fence(0, W); oak(92, 300); x.fillStyle = 'rgba(20, 40, 46, 0.34)'; x.fillRect(0, 118, W, H - 118); fleck(['#c7c98a'], 10, 126, 300, 44, 26); soil(132, 138, 164, 22); }
+    if (y.id === 'wet') { fence(0, W); blob('#5d6f49', 214, 152, 104, 18); blob('#5f97bd', 214, 152, 96, 14); blob('#86b7d4', 200, 149, 56, 5); fleck(['#a9d0e4'], 130, 142, 168, 18, 24); soil(150, 144, 128, 12); }
+    if (y.id === 'window') { bricks(0, 10, W, 110); box('#5b4636', 0, 0, W, 11); box('#f1ead9', 148, BASE - 3 * FT - 58, 132, 58); box('#43657f', 153, BASE - 3 * FT - 53, 122, 48); box('#f1ead9', 212, BASE - 3 * FT - 53, 4, 48); box('#7fa6bd', 158, BASE - 3 * FT - 48, 20, 8); box('#e3d9c2', 143, BASE - 3 * FT, 142, 4); soil(132, 138, 164, 22); }
+    if (y.id === 'pot') { [[18, 70, 34], [60, 52, 26], [96, 80, 40], [250, 62, 30], [286, 78, 30]].forEach(function (b) { box('#9fb4bd', b[0], b[1], b[2], 60); for (var i = 5; i < b[2] - 5; i += 9) for (var j = 8; j < 44; j += 10) box('#c9d8dc', b[0] + i, b[1] + j, 4, 5); }); box('#b9b2a4', 0, 128, W, H - 128); fleck(['#a9a294', '#c7c0b2'], 0, 130, W, 44, 200); for (var i = 6; i < W; i += 14) box('#4b5258', i, 88, 2, 40); box('#4b5258', 0, 84, W, 5); box('#4b5258', 0, 126, W, 3); }
+    if (y.id === 'rocky') { x.fillStyle = '#d9d0b8'; x.beginPath(); x.moveTo(0, 112); x.lineTo(W, 146); x.lineTo(W, H); x.lineTo(0, H); x.fill(); fleck(['#c4b99c', '#ece5d2', '#b3a88b'], 0, 150, W, 26, 260); for (i = 0; i < W; i += 2) { var t = Math.round((112 + i * 34 / W) / 2) * 2; box('#7fa352', i, t - 2, 2, 3); box('#7a563b', i, t + 1, 2, 7); if (R() < 0.12) box('#e6dec9', i - 3, t - 3, 8, 5); } }
+    if (y.id === 'dog') { fence(0, W); soil(150, 138, 150, 22); var a = 62, b = 104; [['#b9804a', 8, 14, 26, 24], ['#b9804a', 26, 0, 20, 18], ['#8a5a30', 24, 0, 6, 14], ['#d9a870', 38, 8, 12, 8], ['#2a2019', 47, 8, 4, 4], ['#2a2019', 36, 5, 3, 3], ['#b9804a', 8, 34, 8, 10], ['#b9804a', 26, 34, 7, 10], ['#b9804a', 0, 12, 10, 5], ['#c8322b', 26, 17, 18, 3], ['#d9a870', 26, 22, 8, 12]].forEach(function (q) { box(q[0], a + q[1], b + q[2], q[3], q[4]); }); }
+    var mid = y.id === 'pot' ? 160 : y.id === 'dog' ? 226 : 214, base = y.id === 'rocky' ? 138 : y.id === 'pot' ? 126 : BASE, n = 0;
+    if (y.id === 'pot') { x.fillStyle = '#b5603c'; for (j = 0; j < 36; j++) x.fillRect(mid - 26 + Math.round(j / 6), 126 + j, 52 - 2 * Math.round(j / 6), 1); box('#c97650', mid - 29, 122, 58, 7); box('#5c3f2a', mid - 25, 122, 50, 2); }
+    if (k) { // as many as fit, at their real height
+      var p = any(k), s = P.draw(k, P.best(k), 1), foot = y.id === 'pot' ? 42 : FT, h = Math.max(15, Math.min(p.tall, 7) * foot), w = s.width * h / s.height, room = y.id === 'pot' ? 40 : 128, many = y.id === 'pot' ? 1 : Math.max(1, Math.min(6, Math.floor(room / Math.max(w * 0.8, p.gap * FT)))); x.imageSmoothingEnabled = false;
+      for (n = 0; n < many; n++) { var q = P.draw(k, P.best(k), n % 3); x.drawImage(q, Math.round(mid + (n - (many - 1) / 2) * room / many - w / 2), Math.round((y.id === 'rocky' ? 115 + (mid + (n - (many - 1) / 2) * room / many) * 34 / W : base + (n % 2) * 4) - h), Math.round(w), Math.round(h)); }
+    } else { box('#8a6644', mid - 1, base - 16, 3, 16); box('#fbf6e6', mid - 10, base - 32, 21, 17); box('#5b3f27', mid - 3, base - 29, 7, 2); box('#5b3f27', mid + 2, base - 28, 2, 5); box('#5b3f27', mid - 1, base - 24, 3, 3); box('#5b3f27', mid - 1, base - 19, 3, 2); } // a sign with a question mark
+    return c;
+  }
+
+  // ---------- playing ----------
+  var ROUND = 6, line = [], at = 0, first = {}, grown = {}, used = {};
+  function deal(y) { // one that fits and two that don't, new ones each time while there are enough
+    var S = pools(y), fresh = function (p) { return !used[p.key]; }, ok = mix(S.ok), no = mix(S.no), a = ok.find(fresh) || ok[0], b = no.filter(fresh).concat(no).filter(function (p, i, A) { return A.indexOf(p) === i && p !== a; }).slice(0, 2);
+    [a].concat(b).forEach(function (p) { used[p.key] = 1; }); return { y: y, right: a.key, picks: mix([a].concat(b)).map(function (p) { return p.key; }) };
+  }
+  function start() { used = {}; line = mix(YARDS).slice(0, ROUND).map(function (y) { return { y: y, n: 0 }; }); at = 0; first = {}; grown = {}; ask(); }
+  function draw(html, to) { M.innerHTML = '<p class="nav"><a href="learn.html">Learn</a><a href="yard-map.html">Yard map</a><a href="plant.html">Plant list</a></p>' + html; document.querySelectorAll('canvas[data-y]').forEach(function (c) { scene(c, YARDS.find(function (y) { return y.id === c.dataset.y; }), c.dataset.k); }); var h = document.getElementById('h'); if (to && h) h.focus({ preventScroll: true }); if (to) scrollTo(0, 0); }
+  function pic(k) { return '<img src="plants/' + k + '-1.jpg" alt="" data-p="' + k + '">'; }
+  function page(k) { return '<a href="plant.html?p=' + k + '" target="_blank" rel="noopener">Read about ' + P.plain(any(k).name) + '</a>'; }
+  M.addEventListener('error', function (e) { var i = e.target; if (i.tagName === 'IMG' && i.dataset.p) { var k = i.dataset.p; delete i.dataset.p; i.style.objectFit = 'contain'; i.src = P.draw(k, P.best(k), 1).toDataURL(); } }, true);
+  function yard(y, k, words) { return '<figure class="scene"><canvas data-y="' + y.id + '"' + (k ? ' data-k="' + k + '"' : '') + ' role="img" aria-label="' + esc(y.at + (k ? ', planted with ' + P.plain(any(k).name) : ', with a sign where the plant would go')) + '"></canvas>' + (words ? '<figcaption>' + words + '</figcaption>' : '') + '</figure>'; }
+  function home() {
+    var y = YARDS.find(function (q) { return q.id === 'shade'; });
+    draw('<div class="play"><div><h1 id="h" tabindex="-1">Which plant goes here?</h1><p>Six little yards, each with a catch: too dark, too wet, or a dog that chews. Pick the Texas native that would do well there. Then see why, and why the others wouldn\'t.</p><div class="row"><button type="button" class="btn primary" data-go>Start</button><a class="btn" href="quiz.html">Name that plant instead</a></div></div>' + yard(y, '') + '</div>');
+  }
+  function ask() {
+    var q = line[at]; if (!q) { end(); return; } if (!q.deal) q.deal = deal(q.y); var extra = line.length - ROUND;
+    draw('<div class="play">' + yard(q.y, '', '<strong>' + q.y.at + '.</strong> ' + q.y.say) + '<div><p class="at">' + (q.n ? 'Try again, ' + (at - ROUND + 1) + ' of ' + extra : (at + 1) + ' of ' + ROUND) + '</p><h2 id="h" tabindex="-1">Which plant goes here?</h2><ul class="picks">' +
+      q.deal.picks.map(function (k) { return '<li><button type="button" class="btn" data-pick="' + k + '">' + pic(k) + '<span>' + any(k).name + '<small class="tagline" hidden>' + tag(k) + '</small></span></button></li>'; }).join('') + '</ul><div id="clue"><button type="button" class="btn" data-clue>Show me their plant tags</button></div></div></div>', true);
+  }
+  function tag(k) { var p = any(k); return p.needs + ', ' + high(p.tall) + ' tall. Water: ' + p.water.replace(/\{[\d,]+\}/g, '').split('.')[0].toLowerCase() + '.' + (p.tox ? ' Toxic if eaten.' : ''); }
+  function answer(k) {
+    var q = line[at], y = q.y, right = k === q.deal.right, again = q.n > 0; if (!again) { first[y.id] = right; if (!right) line.push({ y: y, n: 1 }); } if (right || !grown[y.id]) grown[y.id] = right ? q.deal.right : ''; at++;
+    var L = [q.deal.right].concat(q.deal.picks.filter(function (p) { return p !== q.deal.right; }).sort(function (a) { return a === k ? -1 : 1; }));
+    draw('<div class="play answered">' + yard(y, q.deal.right, '<strong>' + y.at + '</strong>, planted with ' + P.plain(any(q.deal.right).name) + '.') + '<div><h2 id="h" tabindex="-1">' + (right ? 'Yes, ' + P.plain(any(k).name) + ' would do well here.' : 'Not quite. ' + any(q.deal.right).name + ' is the one.') + '</h2><ul class="why">' +
+      L.map(function (p, i) { return '<li' + (i ? '' : ' class="yes"') + '>' + pic(p) + '<div><h3>' + any(p).name + (p === k && !right ? ' (your pick)' : '') + '</h3><p>' + (i ? y.no(any(p)) : y.ok(any(p))) + '</p></div></li>'; }).join('') + '</ul><p>' + page(q.deal.right) + '</p>' + (right || again ? '' : '<p class="muted">This yard comes back at the end, with different plants.</p>') +
+      '<div class="go"><button type="button" class="btn primary" data-next>' + (at < line.length ? 'Next yard' : 'See how you did') + '</button></div></div></div>', true);
+  }
+  function end() {
+    var Y = line.slice(0, ROUND).map(function (q) { return q.y; }), n = Y.filter(function (y) { return first[y.id]; }).length;
+    draw('<h1 id="h" tabindex="-1">' + (n === ROUND ? 'You planted all six' : 'You got ' + n + ' of ' + ROUND + ' on the first try') + '</h1><p>Your own yard has catches like these too. Draw it on the map, and we\'ll suggest plants that fit each spot.</p><div class="row"><a class="btn primary" href="yard-map.html">Go to my yard map</a><button type="button" class="btn" data-go>Play again</button><a class="btn" href="quiz.html">Name that plant</a></div><ul class="six">' +
+      Y.map(function (y) { return '<li>' + yard(y, grown[y.id]) + '<p><strong>' + y.at + '</strong><br>' + (grown[y.id] ? any(grown[y.id]).name : 'Still looking for a plant') + '</p></li>'; }).join('') + '</ul>', true);
+  }
+  M.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return; if ('go' in b.dataset) start(); else if (b.dataset.pick) answer(b.dataset.pick); else if ('next' in b.dataset) ask();
+    else if ('clue' in b.dataset) { document.querySelectorAll('.tagline').forEach(function (s) { s.hidden = false; }); b.parentNode.remove(); document.querySelector('[data-pick]').focus({ preventScroll: true }); }
+  });
+  home();
+  window.__spot = { yards: YARDS, pools: pools, deal: deal, scene: scene, state: function () { return { line: line, at: at, first: first, grown: grown }; } };
+})();
+</script></body></html>

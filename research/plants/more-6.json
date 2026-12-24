@@ -1,0 +1,388 @@
+{
+ "texaslantana": {
+  "also": [
+   "Calico bush",
+   "West Indian shrubverbena"
+  ],
+  "habitat": "Grasslands, brush, woods and gravelly hills.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "3",
+   "butterflies": "1,2,3"
+  },
+  "deer": null,
+  "scent": "The rough leaves are aromatic.{2}",
+  "fruit": "Round, fleshy berries that turn from green to dark blue-black.{1,3} They're poisonous.{1,3}",
+  "grow": [
+   "Collect seed once the fruit is full and dark. Soak it 12 to 24 hours, then start it indoors. It can take 6 to 8 weeks to sprout.{1} Wear gloves.",
+   "Take 4 inch tip cuttings in spring. They root in three to four weeks.{1}"
+  ],
+  "look": "Look at one flower cluster for more than one color. The flowers start yellow and change after they're pollinated.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/lantana-urticoides/"
+   ],
+   [
+    "Texas A&M AgriLife Master Gardeners, Milam County",
+    "https://txmg.org/milam/texas-lantana/"
+   ],
+   [
+    "University of Texas at Austin, Biodiversity Center",
+    "https://biodiversity.utexas.edu/news/features/shrubs-bfl-texas-lantana"
+   ]
+  ]
+ },
+ "paleyucca": {
+  "also": [
+   "Pale yucca",
+   "Twistleaf yucca"
+  ],
+  "habitat": "Rocky prairies, savannas and limestone slopes.{1}",
+  "wildlife": {
+   "birds": "1",
+   "butterflies": "1",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer eat the flowers but leave the leaves.{1}"
+  },
+  "scent": "The cream flowers are fragrant.{1}",
+  "fruit": "Woody seed pods that dry and split open in summer and fall.{1}",
+  "grow": [
+   "Sow fresh seed shallowly in fall or early spring. Most sprouts in about two weeks, and some takes months.{1}",
+   "Dig an offset with a smooth, rounded knob at its base and replant it. Watch the sharp tips.{1,2}"
+  ],
+  "look": "Look for the thin yellow edge along each blue-gray leaf.{1} Keep your hands back, because the tip is sharp.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/yucca-pallida/"
+   ],
+   [
+    "Arizona State University",
+    "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/yuccapallida.html"
+   ]
+  ]
+ },
+ "elderberry": {
+  "also": [
+   "Elder",
+   "Common elder",
+   "Mexican elderberry",
+   "Sauco"
+  ],
+  "habitat": "Stream banks, ditches, marshes and moist woods.{1,2}",
+  "wildlife": {
+   "birds": "2",
+   "bees": "1",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer browse the leaves.{2}"
+  },
+  "scent": "The creamy flowers are fragrant.{2}",
+  "fruit": "Drooping clusters of small purple-black berries in late summer.{2} Raw or unripe berries can make you sick.{2}",
+  "grow": [
+   "Sow seed outdoors in fall. It may not sprout until the next year.{1}",
+   "Root a softwood cutting in spring in damp peat and sand. It takes about six weeks. Wear gloves.{1}"
+  ],
+  "look": "Look at one leaf. It's made of leaflets set in pairs, with one more at the tip.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/sambucus-nigra-ssp-canadensis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+   ]
+  ]
+ },
+ "flamesumac": {
+  "also": [
+   "Prairie flameleaf sumac",
+   "Prairie sumac",
+   "Texas sumac",
+   "Lance-leaf sumac"
+  ],
+  "habitat": "Rocky limestone hillsides, prairie edges and open woods.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Cone-shaped clusters of small, fuzzy, dark red fruit in fall that can last into winter.{2}",
+  "grow": [
+   "Cut off a sucker and keep it moist and shaded until it takes hold.{1}",
+   "For seed, collect plump red fruit in September or October, clean off the pulp and scratch or hot-water treat the seed.{1}"
+  ],
+  "look": "Look along the middle stalk of a leaf. Thin green wings run between the leaflets.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rhus-lanceolata/"
+   ],
+   [
+    "Virginia Tech Dendrology",
+    "https://dendro.cnre.vt.edu/dendrology/syllabus/factsheet.cfm?ID=931"
+   ]
+  ]
+ },
+ "agarita": {
+  "also": [
+   "Agarito",
+   "Algerita",
+   "Desert holly",
+   "Laredo mahonia"
+  ],
+  "habitat": "Rocky slopes, pastures, thickets and open woods.{1,2}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer eat the young leaves.{2}"
+  },
+  "scent": "The yellow flowers are fragrant.{1,2}",
+  "fruit": "Round red berries follow the flowers.{2,3}",
+  "grow": [
+   "Give seed two to three months of cold, or sow it in summer or fall for spring sprouts.{1} It's slow, so allow years.{1}",
+   "Divide suckers in spring and pot them up until they root well. Wear thick gloves.{1}"
+  ],
+  "look": "In late winter, look for little yellow cups with six petals tucked among the spiny leaves.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/mahonia-trifoliolata/"
+   ],
+   [
+    "Texas A&M University, Rangeland, Wildlife and Fisheries Management",
+    "https://rangeplants.tamu.edu/plant/algerita-desert-holly/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277808"
+   ]
+  ]
+ },
+ "desertwillow": {
+  "also": [
+   "Flowering willow",
+   "Willowleaf catalpa",
+   "Mimbre",
+   "Bow willow"
+  ],
+  "habitat": "Dry washes, creek banks and desert grassland.{1}",
+  "wildlife": {
+   "birds": "1,3",
+   "hummingbirds": "1,2",
+   "bees": "1,2",
+   "butterflies": "1",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Mule deer eat only small amounts of the leaves and pods.{3}"
+  },
+  "scent": "The flowers are fragrant.{2}",
+  "fruit": "Long, thin seed pods, 6 to 12 inches, that dry brown and split to let out winged seeds.{2,3}",
+  "grow": [
+   "Gather brown pods before they split. Sow fresh seed barely covered in warm, loose soil. It sprouts in one to three weeks.{1,3}",
+   "Take 6 to 8 inch softwood cuttings in summer.{1,3}"
+  ],
+  "look": "Peek inside an open pod for the flat seeds with feathery wings.{1,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/chilopsis-linearis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/chilopsis-linearis/"
+   ],
+   [
+    "USDA NRCS plant guide",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_chli2.pdf"
+   ]
+  ]
+ },
+ "redcedar": {
+  "also": [
+   "Eastern red cedar",
+   "Virginia juniper",
+   "Red juniper",
+   "Pencil cedar"
+  ],
+  "habitat": "Fence rows, prairies, dry woods and cliffs.{1}",
+  "wildlife": {
+   "birds": "2,3",
+   "butterflies": "1,2",
+   "moths": "2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Sources differ. NC State calls it resistant, but the USDA says browsing animals eat a lot of it.{2,3}"
+  },
+  "scent": "The leaves and wood are aromatic.{1,2}",
+  "fruit": "Small blue berry-like cones with a whitish coating.{2}",
+  "grow": [
+   "Collect ripe blue cones in late summer or fall, clean the seed and sow it in fall. Germination is often poor, so sow plenty.{1}",
+   "Or keep the seed cold for one to four months and sow in spring.{1}"
+  ],
+  "look": "Look for two kinds of leaf on one tree: flat little scales, and sharp needles on young shoots.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/juniperus-virginiana/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/"
+   ],
+   [
+    "USDA NRCS plant guide",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_juvi.pdf"
+   ]
+  ]
+ },
+ "persimmon": {
+  "also": [
+   "Common persimmon",
+   "American persimmon",
+   "Possumwood"
+  ],
+  "habitat": "Woods, old fields, dry ridges and bottomlands.{1}",
+  "wildlife": {
+   "birds": "1,3",
+   "bees": "1",
+   "moths": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer eat the leaves, twigs and fruit.{3}"
+  },
+  "scent": "The small flowers are fragrant.{2}",
+  "fruit": "Round orange fruit 1 to 1 and a half inches across on female trees, from September into winter.{2}",
+  "grow": [
+   "Clean the seed from ripe fruit. Sow it outdoors in fall, or keep it in moist peat in the fridge for one to two months first.{1}",
+   "Seedlings grow slowly and take years to fruit.{1,2}"
+  ],
+  "look": "Look at the trunk of an older tree. The dark bark is broken into small square blocks, like a checkerboard.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/diospyros-virginiana/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/diospyros-virginiana/"
+   ],
+   [
+    "USDA NRCS plant guide",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_divi5.pdf"
+   ]
+  ]
+ },
+ "leatherflower": {
+  "also": [
+   "Bluebill",
+   "Pitcher's clematis",
+   "Bellflower clematis",
+   "Purple clematis"
+  ],
+  "habitat": "Woodland edges, thickets, bluffs and fence rows.{1,2}",
+  "wildlife": {
+   "birds": "1",
+   "hummingbirds": "1",
+   "bees": "1,2,3",
+   "butterflies": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "NC State says clematis in general resists deer.{4}"
+  },
+  "scent": null,
+  "fruit": "A round cluster of seeds with hairy tails that looks a bit like a spider and can last into winter.{2}",
+  "grow": [
+   "Gather seeds once they're no longer green. Keep them moist and cold for two to three months. They can be slow to sprout. Wear gloves.{1,4}"
+  ],
+  "look": "Look for a nodding bell with its thick tips curled back.{2,3} It has no true petals.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/clematis-pitcheri/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=286180"
+   ],
+   [
+    "Kansas Wildflowers",
+    "https://kswildflower.org/plants/clematis-pitcheri"
+   ],
+   [
+    "NC State Extension, clematis",
+    "https://plants.ces.ncsu.edu/plants/clematis/"
+   ]
+  ]
+ },
+ "virginiacreeper": {
+  "also": [
+   "Woodbine",
+   "Five-leaved ivy",
+   "Thicket creeper"
+  ],
+  "habitat": "Woods, thickets, rocky bluffs, riverbanks and fence rows.{1,3}",
+  "wildlife": {
+   "birds": "1,2,3",
+   "bees": "2,3",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "It's fairly resistant, though deer do eat the leaves and stems.{2,4}"
+  },
+  "scent": null,
+  "fruit": "Small blue-black berries, often hidden until the leaves drop, on stalks that turn red.{2,3} They're poisonous.{2,4}",
+  "grow": [
+   "Dig up a stem that has rooted where it touched the ground and pot it. Wear gloves and long sleeves.{1,5}",
+   "Think twice before making more. It spreads fast on its own.{4}"
+  ],
+  "look": "Look for the branched tendrils that end in little flat pads stuck to bark or brick.{3} Leave them in place.",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/parthenocissus-quinquefolia/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/trees/plants/va_creeper.htm"
+   ],
+   [
+    "USDA NRCS plant guide",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_paqu2.pdf"
+   ],
+   [
+    "Poison Control",
+    "https://www.poison.org/articles/virginia-creeper-and-wisteria-toxicity-192"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+"""Wet spots, slopes and rock: the two paths, what gets suggested, the soil amount, the printout, a reload and a phone.
+Usage: python scripts/test_ground.py [--shots DIR]"""
+import functools, http.server, json, pathlib, sys, tempfile, threading
+from playwright.sync_api import sync_playwright
+root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
+if shots: shots.mkdir(parents=True, exist_ok=True)
+ok = True
+def check(n, g, d=""):
+    global ok; ok = ok and bool(g); print(("PASS " if g else "FAIL ") + n + " : " + str(d))
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(root / __import__("os").environ.get("YARD_SITE", "site")))); threading.Thread(target=srv.serve_forever, daemon=True).start(); url = f"http://127.0.0.1:{srv.server_port}/"
+box = lambda x, y, w, h: [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]
+place = {"at": [32.78, -96.8], "zone": "8b", "region": {"l3": "32", "name": "Texas Blackland Prairies", "part": "", "state": "TX"}, "soil": {"kind": "clay", "word": "heavy clay", "name": "Houston Black", "ph": 7.9, "drain": "", "city": False}}
+yard = {"app": "yard-map", "v": 1, "origin": {"lat": 32.78, "lon": -96.8}, "turn": 0, "noGuide": True, "did": {"house": True}, "objs": [{"id": 1, "type": "house", "name": "House", "tall": 18, "pts": box(-24, -40, 50, 28)}, {"id": 2, "type": "fence", "name": "Fence", "tall": 6, "pts": [[-40, -12], [-40, 40], [40, 40], [40, -12]]}, {"id": 3, "type": "tree", "name": "Live oak", "kind": "liveoak", "evergreen": True, "x": -30, "y": 28, "r": 13, "tall": 24}, {"id": 4, "type": "bed", "name": "Corner", "mulch": 3, "soil": 0, "pts": [[-39, 14], [-34, 14], [-14, 30], [-8, 39], [-39, 39]]}]}
+tmp = pathlib.Path(tempfile.mkdtemp()) / "yard.json"
+with sync_playwright() as p:
+    b = p.chromium.launch(channel="chromium", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"]); errs = []
+    c = b.new_context(viewport={"width": 1366, "height": 900}); g = c.new_page(); g.on("pageerror", lambda e: errs.append(str(e)))
+    def snap(n): shots and g.screenshot(path=str(shots / (n + ".png")))
+    tmp.write_text(json.dumps(yard), encoding="utf-8"); g.goto(url + "yard-map.html"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(1200)
+    B = lambda: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs.find(o => o.name === 'Corner')"))[1]
+    def mix(): n = g.inner_text("#tip"); g.click("#f-mix"); g.wait_for_function("n => document.getElementById('tip').textContent !== n", arg=n, timeout=90000); return B()
+    T = lambda: g.inner_text("#groundMore")
+    g.click("#list button[data-pick]:has-text('Corner')"); g.wait_for_timeout(200); g.click("#groundMore summary"); check("the bed asks about water and slope", g.is_visible("#f-wet") and g.is_visible("#f-slope") and g.locator("#f-fix").count() == 0); snap("closed")
+    g.select_option("#f-wet", "days"); g.wait_for_timeout(200); check("a wet spot opens two paths", g.is_visible("#f-fix") and "work with it" in T()); snap("work")
+    d = mix(); W = g.evaluate("k => k.map(q => [q, PlantData.find(p => p.key === q).wet])", d["plants"]); check("plants can take the water", all(w in ("likes", "takes") for _, w in W), W); check("and it says so", "stays wet" in g.inner_text(".why")); g.evaluate("document.querySelector('.yours').scrollIntoView()"); snap("wet-mix")
+    g.select_option("#f-slope", "steep"); g.wait_for_timeout(200); w = g.inner_text(".why"); check("changed answers don't vouch for the old mix", "changed your answers" in w and "stays wet" not in w and "hold soil" not in w, w[:90]); d = mix(); w = g.inner_text(".why"); check("a new mix does", "stays wet" in w and "hold soil" in w and "changed your answers" not in w); g.select_option("#f-slope", ""); g.wait_for_timeout(200)
+    g.select_option("#f-fix", "fill"); g.wait_for_timeout(200); check("the leak check comes first", "sprinklers" in T()); check("under a tree it won't tell you to fill", "Don't fill" in T() and g.locator("#f-dip").count() == 0, T()[:60]); snap("tree")
+    y3 = json.loads(json.dumps(yard)); y3["place"] = {"at": [32.78, -96.8], "zone": "8b", "region": {"l3": "32", "name": "Texas Blackland Prairies", "part": "", "state": "TX"}, "soil": {"kind": "clay", "word": "heavy clay", "name": "X", "ph": 7.9, "drain": "", "city": False}, "land": {"slope": 8, "rock": 18, "flood": "frequent", "swell": 12}}; y3["objs"] += [{"id": 7, "type": "bed", "name": "Low", "mulch": 3, "soil": 0, "plants": ["sage", "coneflower"], "pts": [[0, 10], [20, 10], [20, 18], [0, 18]]}, {"id": 8, "type": "bed", "name": "Wall", "mulch": 3, "soil": 0, "pts": [[0, -11], [16, -11], [16, -5], [0, -5]]}]
+    tmp.write_text(json.dumps(y3), encoding="utf-8"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(1200); t = g.inner_text("#placeBox"); check("the ground around you is listed", all(w in t for w in ("Slope", "Rock", "Flooding", "Swells")), t[t.find("The ground"):][:260]); g.locator("#placeBox").scroll_into_view_if_needed(); snap("place")
+    g.click("#list button[data-pick]:has-text('Low')"); check("shallow rock is called out", "18 inches" in T()); g.select_option("#f-wet", "days"); g.wait_for_timeout(200); check("plants already there get a warning", "sits for days" in g.inner_text("#detail")); g.select_option("#f-fix", "fill"); g.wait_for_timeout(200); check("says the depth is a guess", "We guessed 4 inches" in T() and "811" in T()); g.fill("#f-dip", "6"); g.press("#f-dip", "Tab"); g.wait_for_timeout(300); check("the soil adds up", "1.8 cubic yards" in T() and "We guessed" not in T(), T()[T().find("You'll need"):][:110]); check("and warns about the neighbor", "neighbor" in T()); snap("fill"); g.evaluate("document.querySelector('#groundMore h4').scrollIntoView()"); snap("fill2")
+    g.select_option("#f-slope", "steep"); g.wait_for_timeout(200); check("a steep slope has its own advice", "Bare soil washes away" in T()); snap("steep")
+    g.click("#list button[data-pick]:has-text('Wall')"); g.select_option("#f-wet", "days"); g.wait_for_timeout(200); check("water by the house gets a warning", "10 feet from the foundation" in T())
+    g.click("#planGo"); g.wait_for_timeout(500); t = g.inner_text("#sheet"); check("the printout carries it", "How to fill it in" in t and "1.8 cubic yards" in t and "steep slope" in t and "Soil to fill the low spot in Low" in t); g.evaluate("[...document.querySelectorAll('#sheet h3')].find(h => h.textContent === 'How to fill it in').scrollIntoView()"); snap("paper"); g.click("#sheet h1"); g.keyboard.press("Escape"); g.wait_for_timeout(150); check("Esc closes the plan after a click in it", not g.is_visible("#paper"))
+    g.wait_for_timeout(500); g.reload(); g.wait_for_timeout(1000); check("a reload keeps it", g.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs.find(o => o.name === 'Low').ground") == {"wet": "days", "slope": "steep", "fix": "fill", "dip": 6})
+    ph = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True).new_page(); ph.on("pageerror", lambda e: errs.append("phone " + str(e))); ph.goto(url + "yard-map.html"); ph.set_input_files("#open", str(tmp)); ph.wait_for_timeout(1000); ph.tap("#list button[data-pick]:has-text('Low')"); ph.tap("#groundMore summary"); ph.select_option("#f-wet", "days"); ph.wait_for_timeout(300); ph.evaluate("document.getElementById('groundMore').scrollIntoView()"); ph.wait_for_timeout(200); check("fits a phone", ph.evaluate("document.documentElement.scrollWidth") <= 390); shots and ph.screenshot(path=str(shots / "phone.png"))
+    print("page errors:", errs or "none"); b.close(); srv.shutdown()
+sys.exit(0 if ok and not errs else 1)

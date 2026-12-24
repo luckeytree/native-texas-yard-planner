@@ -1,0 +1,442 @@
+[
+ {
+  "topic": "Testing drainage",
+  "facts": [
+   {
+    "text": "Dig a hole 6 to 8 inches wide and 18 to 36 inches deep, or as deep as your soil lets you. Use post hole diggers, not an auger, since an auger can seal the sides.",
+    "cite": [
+     "Texas A&M AgriLife: Four Essential Tests for a New Vineyard Site (EHT-138)",
+     "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/13/2020/05/Four-Essential-Tests-for-a-New-Vineyard-Site-EHT-138.pdf"
+    ]
+   },
+   {
+    "text": "Fill it to the top and check it every 12 hours. Gone within 24 hours means drainage is fine. Longer than 36 hours means it's poor.",
+    "cite": [
+     "Texas A&M AgriLife: Four Essential Tests for a New Vineyard Site (EHT-138)",
+     "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/13/2020/05/Four-Essential-Tests-for-a-New-Vineyard-Site-EHT-138.pdf"
+    ]
+   },
+   {
+    "text": "A quicker way: dig at least 12 inches deep and 4 to 12 inches wide, fill it, let it drain, then fill it again right away. Measure how far the water drops in 15 minutes and multiply by 4 to get inches per hour.",
+    "cite": [
+     "Iowa State Extension: Testing and Improving Soil Drainage",
+     "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage"
+    ]
+   },
+   {
+    "text": "1 to 3 inches an hour suits most plants. Less than 1 inch an hour is poor. More than 4 is very fast.",
+    "cite": [
+     "Iowa State Extension: Testing and Improving Soil Drainage",
+     "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage"
+    ]
+   },
+   {
+    "text": "Don't test when the ground is soaked. Digging can smear the sides and give you a false result.",
+    "cite": [
+     "Iowa State Extension: Testing and Improving Soil Drainage",
+     "https://yardandgarden.extension.iastate.edu/how-to/testing-and-improving-soil-drainage"
+    ]
+   }
+  ],
+  "conflicts": [
+   "The two methods measure different things. The Texas test is written for vineyard sites and times a full hole over a day or more. Iowa's times the drop after a first soak."
+  ],
+  "gaps": [
+   "No Texas homeowner page with a drainage test was found."
+  ]
+ },
+ {
+  "topic": "Rain gardens",
+  "facts": [
+   {
+    "text": "Keep it at least 10 feet from the foundation or any structure so water doesn't get under it.",
+    "cite": [
+     "Texas A&M AgriLife: Raingardens (L-5482)",
+     "https://cibolo.tamu.edu/wp-content/uploads/sites/10/2025/06/Raingarden-1.pdf"
+    ]
+   },
+   {
+    "text": "One Texas guide also strongly recommends setting it 30 feet from the downspout.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens, A Homeowner's Guide",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2015/11/Rain-Gardens-A-Homeowners-Guide-FINAL.pdf"
+    ]
+   },
+   {
+    "text": "Most are 4 to 8 inches deep. Go shallower on flatter ground: 3 to 5 inches under 4 percent slope, 6 to 7 inches at 5 to 7 percent, 8 inches at 8 to 12 percent.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens, A Homeowner's Guide",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2015/11/Rain-Gardens-A-Homeowners-Guide-FINAL.pdf"
+    ]
+   },
+   {
+    "text": "Deeper than 8 inches can hold water too long and become a trip hazard.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens, A Homeowner's Guide",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2015/11/Rain-Gardens-A-Homeowners-Guide-FINAL.pdf"
+    ]
+   },
+   {
+    "text": "In heavy or slow clay, till compost into the top 6 inches.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens, A Homeowner's Guide",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2015/11/Rain-Gardens-A-Homeowners-Guide-FINAL.pdf"
+    ]
+   },
+   {
+    "text": "Clay needs a bigger rain garden than sand for the same roof. The guide gives sizing factors to multiply by the area that drains into it.",
+    "cite": [
+     "Texas A&M AgriLife: Raingardens (L-5482)",
+     "https://cibolo.tamu.edu/wp-content/uploads/sites/10/2025/06/Raingarden-1.pdf"
+    ]
+   },
+   {
+    "text": "Water should be gone in 24 to 48 hours, which is too short for mosquitoes.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens (ERPT-008)",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2016/04/Rain-Gardens-ERPT008.pdf"
+    ]
+   },
+   {
+    "text": "Mosquito eggs laid in standing water need 7 to 12 days to become adults.",
+    "cite": [
+     "Texas A&M AgriLife: Raingardens (L-5482)",
+     "https://cibolo.tamu.edu/wp-content/uploads/sites/10/2025/06/Raingarden-1.pdf"
+    ]
+   },
+   {
+    "text": "Put the plants that can stand water in the deepest part. A low berm on the downhill side keeps water from spilling out.",
+    "cite": [
+     "Texas Community Watershed Partners: Rain Gardens, A Homeowner's Guide",
+     "https://tcwp.tamu.edu/wp-content/uploads/sites/3/2015/11/Rain-Gardens-A-Homeowners-Guide-FINAL.pdf"
+    ]
+   }
+  ],
+  "conflicts": [
+   "AgriLife's short rainwater sheet gives 3 to 8 inches of depth, the others 4 to 8."
+  ],
+  "gaps": [
+   "No source was written just for North Texas clay. Overflow routing and calling 811 before digging weren't covered by the pages opened."
+  ]
+ },
+ {
+  "topic": "Filling a low spot",
+  "facts": [
+   {
+    "text": "Keep the ground falling away from the house: at least 3 inches over the first 5 feet.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "A building guide asks for at least half an inch per foot for 10 feet on soil or planting areas.",
+    "cite": [
+     "PNNL Building America: Final Grade Slopes Away from Foundation",
+     "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+    ]
+   },
+   {
+    "text": "Where you can't get 10 feet of fall, use a swale or drain to carry water away.",
+    "cite": [
+     "PNNL Building America: Final Grade Slopes Away from Foundation",
+     "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+    ]
+   },
+   {
+    "text": "Right against a slab, engineers advise packed clay, not sandy soil, so the fill sheds water. Keep the soil line several inches below the top of the foundation.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Elsewhere in the yard, use soil like what's already there.",
+    "cite": [
+     "Ask Extension: filling low areas in a lawn",
+     "https://ask.extension.org/kb/faq.php?id=881570"
+    ]
+   },
+   {
+    "text": "If you bring in topsoil, mix the first 2 inches into the ground before adding the rest, so there isn't a sharp change that water stops at.",
+    "cite": [
+     "University of Kentucky Extension: AGR-203",
+     "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/agr203.pdf"
+    ]
+   },
+   {
+    "text": "Texas law says you can't divert or hold back the natural flow of surface water in a way that damages someone else's property. A neighbor hurt by it can sue for damages.",
+    "cite": [
+     "Texas Water Code 11.086 (Texas.Public.Law copy)",
+     "https://texas.public.law/statutes/tex._water_code_section_11.086"
+    ]
+   },
+   {
+    "text": "The State Law Library points to the same rule, Water Code 11.086, for yard changes that send water next door.",
+    "cite": [
+     "Texas State Law Library: Water Damage",
+     "https://guides.sll.texas.gov/neighbor-law/water-damage"
+    ]
+   },
+   {
+    "text": "The rule covers rain spread over the ground. A Texas A&M real estate article says water already in a creek or other watercourse is treated differently.",
+    "cite": [
+     "Texas Real Estate Research Center: Whose Water Is It Anyway?",
+     "https://trerc.tamu.edu/article/whose-water-is-it-anyway"
+    ]
+   },
+   {
+    "text": "Don't pile fill over tree roots. It cuts the oxygen they get.",
+    "cite": [
+     "Texas A&M AgriLife Earth-Kind: Protecting Existing Landscape Trees from Grade Changes",
+     "https://aggie-horticulture.tamu.edu/earthkind/landscape/protecting-trees"
+    ]
+   },
+   {
+    "text": "As little as 2 inches of clay fill can do lasting harm to a tree. Some trees can take up to 6 inches of good loamy topsoil.",
+    "cite": [
+     "Iowa State Extension: Preventing Grade Change Damage to Trees",
+     "https://yardandgarden.extension.iastate.edu/how-to/preventing-grade-change-damage-trees"
+    ]
+   },
+   {
+    "text": "Never pile soil against a trunk. Over the years it can rot the bark and collar.",
+    "cite": [
+     "Oklahoma State Extension: Site Disturbance and Tree Decline",
+     "https://extension.okstate.edu/fact-sheets/site-disturbance-and-tree-decline.html"
+    ]
+   }
+  ],
+  "conflicts": [
+   "The building guide's half inch per foot and the engineers' 3 inches in 5 feet (about 0.6 inch per foot) differ a little.",
+   "Packed clay is advised against the foundation, while lawn and garden sources say to match your soil and not to create layers.",
+   "Iowa says some trees tolerate up to 6 inches of loam. Oklahoma says not to add soil over an established tree's roots at all."
+  ],
+  "gaps": [
+   "This isn't legal advice, and city drainage rules or permits weren't checked. The statute was read on a copy site, not the official state page."
+  ]
+ },
+ {
+  "topic": "Planting on slopes",
+  "facts": [
+   {
+    "text": "On a slight slope with light runoff, plants alone can hold the soil, and natives are the cheapest way to do it.",
+    "cite": [
+     "Grayson County Master Gardeners: Homeowners Guide to Erosion Control",
+     "https://txmg.org/grayson/files/2020/03/Homeowners-Guide-to-Erosion-Control-2020a.pdf"
+    ]
+   },
+   {
+    "text": "Steeper ground or faster water may also need terraces, drains or a shaped water course.",
+    "cite": [
+     "Grayson County Master Gardeners: Homeowners Guide to Erosion Control",
+     "https://txmg.org/grayson/files/2020/03/Homeowners-Guide-to-Erosion-Control-2020a.pdf"
+    ]
+   },
+   {
+    "text": "Slopes over about 12 percent are likely to erode. Terraces make flat steps that slow the water.",
+    "cite": [
+     "NC State Extension, Burke County: Erosion Control for the Homeowner",
+     "https://burke.ces.ncsu.edu/2024/07/erosion-control-for-the-homeowner/"
+    ]
+   },
+   {
+    "text": "Mix plants with deep roots and plants with wide roots. You need both to hold a slope.",
+    "cite": [
+     "Grayson County Master Gardeners: Homeowners Guide to Erosion Control",
+     "https://txmg.org/grayson/files/2020/03/Homeowners-Guide-to-Erosion-Control-2020a.pdf"
+    ]
+   },
+   {
+    "text": "Expect the top to be drier than the bottom, so choose plants to match.",
+    "cite": [
+     "Iowa State Extension: Gardening on Slopes and Hillsides",
+     "https://yardandgarden.extension.iastate.edu/how-to/gardening-slopes-and-hillsides"
+    ]
+   },
+   {
+    "text": "Don't leave soil bare. Mulch around the plants. Shredded bark stays put better than bark chips or river rock.",
+    "cite": [
+     "Iowa State Extension: Gardening on Slopes and Hillsides",
+     "https://yardandgarden.extension.iastate.edu/how-to/gardening-slopes-and-hillsides"
+    ]
+   },
+   {
+    "text": "Jute or coir blankets rot away naturally. Lay one right after planting and pin it with landscape staples.",
+    "cite": [
+     "Iowa State Extension: Gardening on Slopes and Hillsides",
+     "https://yardandgarden.extension.iastate.edu/how-to/gardening-slopes-and-hillsides"
+    ]
+   },
+   {
+    "text": "Small plants and plugs hold up better on a slope if you set them at a slight angle with the root ball fully covered.",
+    "cite": [
+     "Iowa State Extension: Gardening on Slopes and Hillsides",
+     "https://yardandgarden.extension.iastate.edu/how-to/gardening-slopes-and-hillsides"
+    ]
+   },
+   {
+    "text": "Plant trees and shrubs from late fall to early spring. Sow wildflower seed between mid October and mid January.",
+    "cite": [
+     "Native Plant Society of Texas: A Step-by-Step Guide to a Thriving Native Texas Landscape",
+     "https://www.npsot.org/posts/a-step-by-step-guide-to-a-thriving-native-texas-landscape/"
+    ]
+   },
+   {
+    "text": "The Dallas chapter gives October 1 to December 1 for fall wildflower planting, or January 15 to March 1 in spring.",
+    "cite": [
+     "Native Plant Society of Texas, Dallas Chapter",
+     "https://www.npsot.org/chapters/dallas/"
+    ]
+   }
+  ],
+  "conflicts": [
+   "The two Native Plant Society pages give different seed dates."
+  ],
+  "gaps": [
+   "No Texas source gave a planting date for slopes or perennials in particular.",
+   "None of the pages says how steep is too steep for a homeowner to do alone."
+  ]
+ },
+ {
+  "topic": "Shallow rock and caliche",
+  "facts": [
+   {
+    "text": "Caliche is soil cemented by lime. It can be a soft layer or nearly solid rock, and a hard layer stops roots and water.",
+    "cite": [
+     "University of Arizona Extension: Managing Caliche in the Home Yard",
+     "https://extension.arizona.edu/pubs/managing-caliche-home-yard"
+    ]
+   },
+   {
+    "text": "Where you can, break through it when you dig so water can drain. In a test hole, a drop of at least 4 inches in 4 hours is enough.",
+    "cite": [
+     "University of Arizona Extension: Managing Caliche in the Home Yard",
+     "https://extension.arizona.edu/pubs/managing-caliche-home-yard"
+    ]
+   },
+   {
+    "text": "If you can't get drainage that way, add soil until there's 2 feet of rooting depth across the whole root zone.",
+    "cite": [
+     "University of Arizona Extension: Managing Caliche in the Home Yard",
+     "https://extension.arizona.edu/pubs/managing-caliche-home-yard"
+    ]
+   },
+   {
+    "text": "Over a rock outcrop or very thin soil, an AgriLife horticulturist suggests a raised bed 18 to 24 inches deep.",
+    "cite": [
+     "AgriLife Today: Basics of raised garden beds",
+     "https://agrilifetoday.tamu.edu/2021/03/09/basics-of-raised-garden-beds/"
+    ]
+   },
+   {
+    "text": "If roots can go down into the ground under the bed, 8 to 10 inches is enough.",
+    "cite": [
+     "AgriLife Today: Basics of raised garden beds",
+     "https://agrilifetoday.tamu.edu/2021/03/09/basics-of-raised-garden-beds/"
+    ]
+   },
+   {
+    "text": "Most plants need at least 6 to 12 inches of soil.",
+    "cite": [
+     "Iowa State Extension: Creating Raised Bed Planters",
+     "https://yardandgarden.extension.iastate.edu/how-to/creating-raised-bed-planters"
+    ]
+   },
+   {
+    "text": "A hard caliche layer near the surface pushes roots sideways, and the plant can run short of water.",
+    "cite": [
+     "New Mexico State Extension: Growing Plants in Caliche Soils",
+     "https://pubs.nmsu.edu/_a/A151/"
+    ]
+   },
+   {
+    "text": "A mattock or rock bar can break it up. Add plenty of compost.",
+    "cite": [
+     "Fine Gardening: Gardening with Caliche Soil in the Southern Plains",
+     "https://finegardening.com/article/gardening-with-caliche-soil-in-the-southern-plains"
+    ]
+   }
+  ],
+  "conflicts": [
+   "Depth advice runs from 6 to 12 inches for most plants up to 2 feet over caliche."
+  ],
+  "gaps": [
+   "No source gave separate depths for perennials, shrubs and trees over North Texas limestone. Trees need their own advice."
+  ]
+ },
+ {
+  "topic": "Expansive clay and beds by the foundation",
+  "facts": [
+   {
+    "text": "This clay swells when wet and shrinks when dry. Keeping the moisture even around the house is the best thing you can do.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Water every side, and give the drier sides more, often the south and west.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Don't let water pond in beds. Slope them away from the house and don't let edging trap water.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Run downspouts at least 3 feet out, past the beds.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Keep sprinkler lines and heads at least 5 feet from the foundation.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Plant shrubs away from the foundation and keep them low.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "Plant trees farther from the house than they'll grow tall.",
+    "cite": [
+     "ASCE Geo-Institute: Living With Shrink/Swell Soils",
+     "https://geoinstitute.org/sites/default/files/inline-files/LivingWithShrinkSwellSoils_updated.pdf"
+    ]
+   },
+   {
+    "text": "A big shade tree can use up to 200 gallons of water a day, and it pulls from under the house when the soil around it runs dry.",
+    "cite": [
+     "Arborilogical: Trees, Foundations, and Soils",
+     "https://www.arborilogical.com/article-library/trees-foundations-and-soils/"
+    ]
+   },
+   {
+    "text": "Both too much and too little water cause trouble. A slab usually handles nearby trees worse than pier and beam.",
+    "cite": [
+     "Arborilogical: Trees, Foundations, and Soils",
+     "https://www.arborilogical.com/article-library/trees-foundations-and-soils/"
+    ]
+   }
+  ],
+  "conflicts": [
+   "The engineers' tree distance, more than mature height, is far more than many small yards allow."
+  ],
+  "gaps": [
+   "No AgriLife or Texas city page with a bed setback was found. If you already see cracks or sticking doors, ask a foundation engineer."
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "_": "The names and addresses the site shows. Change them here, then run scripts/build_site.py. Leave site or source empty until there is one.",
+  "project": "Native Texas Yard Planner",
+  "map": "Yard Bed Map",
+  "scanner": "Sky Sun Reader",
+  "site": "https://luckeytree.github.io/sky-sun-reader/",
+  "source": ""
+}

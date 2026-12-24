@@ -1,0 +1,12 @@
+// Every grass, method and start month gives a sane plan. Usage: node scripts/test_prep.js [show]
+require('../web/prep.js'); const P = globalThis.YardPrep; let bad = 0; const no = (m, x) => { bad++; console.log('FAIL', m, JSON.stringify(x)); };
+const bed = { area: 120, w: 12, h: 10, around: 44, sun: 8, shaded: false };
+for (const grass of Object.keys(P.GRASS)) for (const how of ['', ...Object.keys(P.HOW)]) for (let m = 0; m < 12; m++) for (const b of [bed, { ...bed, sun: 3 }, { ...bed, shaded: true }, { ...bed, sun: null }]) {
+  const now = 2026 * 12 + m, r = P.plan({ grass, how, start: 0 }, b, now), id = { grass, how, m, got: r.how };
+  if (!r.steps.length || !r.why.length || !r.src.length) no('empty', id); if (![8, 9, 10, 2, 3].includes(r.plant % 12)) no('plants in a bad month', { ...id, when: r.when }); if (r.plant < r.ready || r.plant - now > 24) no('bad date', { ...id, when: r.when });
+  if (r.how === 'plastic' && (r.ready % 12 < 7 || r.ready % 12 > 8)) no('plastic outside summer', { ...id, ready: r.ready % 12 }); if (P.HARD[grass] && r.how === 'cardboard' && r.ready - now < 8) no('Bermuda dies too fast', id);
+  const at811 = r.steps.findIndex(s => /811/.test(s.title + s.text)), dig = r.steps.findIndex(s => /[Dd]ig a trench|Slice off|Cut a trench/.test(s.title + s.text)); if (dig >= 0 && (at811 < 0 || at811 > dig)) no('digs before 811', id); if (!how && !b.shaded && b.sun === 8 && ['bermuda', 'augustine'].includes(grass) && m >= 3 && m <= 6 && r.plant - now > 6) no('costs a season', { ...id, when: r.when }); if (r.how === 'cardboard' && P.WARM[grass] && (r.plant % 12 < 8)) no('plants into sleeping grass', { ...id, when: r.when });
+  if (!how && b.shaded && r.how === 'plastic') no('plastic in shade', id); if (/undefined|NaN|[—–]/.test(JSON.stringify(r))) no('text', id); 
+}
+if (process.argv[2]) for (const [g2, h, m] of [['bermuda', '', 11], ['bermuda', '', 5], ['bermuda', 'dig', 11], ['augustine', '', 11], ['fescue', '', 8], ['weeds', '', 1], ['buffalo', '', 3], ['bare', '', 11]]) { const r = P.plan({ grass: g2, how: h }, bed, 2026 * 12 + m); console.log('\n==', g2, h || '(our pick)', P.MON[m], '->', r.how, '| plant', r.when); r.steps.forEach(s => console.log('  ', s.when + ':', s.title + '.', s.text)); console.log('   WHY', r.why.join(' '), '\n   WARN', r.warn.join(' '), '\n   BUY', JSON.stringify(r.buy)); }
+if (P.clean({ grass: 'constructor' }) || P.clean(null) || P.clean({ grass: 'bermuda', how: 'x', start: 'y' }).how !== '') no('clean'); console.log(bad ? bad + ' bad' : 'ALL PASS'); process.exit(bad ? 1 : 0);

@@ -1,0 +1,436 @@
+{
+ "primrose": {
+  "also": [
+   "Showy evening primrose",
+   "Pink ladies",
+   "Mexican evening primrose",
+   "Buttercups"
+  ],
+  "habitat": "It grows in prairies, meadows, pastures, hillsides and woodland edges.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "2",
+   "moths": "3",
+   "caterpillars": "3"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer nibble it now and then.{3}"
+  },
+  "scent": null,
+  "fruit": "Small four-sided seed pods, about half an inch long, full of tiny seeds.{2}",
+  "grow": [
+   "Collect pods before they split, in late summer or early fall, and sow outdoors in fall. Keep the seed barely covered and moist.{1}",
+   "Dig up a plant in spring or fall and divide the roots, keeping some root and shoot on each piece.{1}"
+  ],
+  "look": "Look inside an open flower for the fine pink veins, the yellow throat and the little white cross in the middle.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/oenothera-speciosa/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/oenothera-speciosa/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/sh_primrosex.htm"
+   ]
+  ]
+ },
+ "verbena": {
+  "also": [
+   "Dakota mock vervain",
+   "Dakota vervain",
+   "Moradilla"
+  ],
+  "habitat": "It grows in open grassy places, open woods and along washes and streams, often on rocky or sandy soil.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "2",
+   "butterflies": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2,3}"
+  },
+  "scent": "The flowers are lightly fragrant.{2}",
+  "fruit": "Each flower leaves four small seeds, which one gardener says look like cigar butts.{2}",
+  "grow": [
+   "Scatter seed where you want it. It reseeds itself, and seedlings are easy to dig up and move.{2}",
+   "Root 2 inch tip cuttings any time it's growing. Take off the flowers first.{1}"
+  ],
+  "look": "Feel the hairy gray-green leaves, cut into fine lobes. Then lean in for the light fragrance of the flowers.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/glandularia-bipinnatifida/"
+   ],
+   [
+    "Santa Fe Extension Master Gardeners",
+    "https://sfemg.org/2020-blog/prairie-verbena"
+   ],
+   [
+    "Texas Tech University",
+    "https://www.depts.ttu.edu/plantresources/Pages/directories/landscape-info-sheets/herbaceous-info/Glandularia_bipinnatifida.php"
+   ]
+  ]
+ },
+ "mexhat": {
+  "also": [
+   "Prairie coneflower",
+   "Upright prairie coneflower",
+   "Long-headed coneflower",
+   "Thimbleflower"
+  ],
+  "habitat": "It grows in prairies, pastures, roadsides, open woods and dug-up ground.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1",
+   "butterflies": "1",
+   "moths": "3",
+   "caterpillars": "3"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "The strong smell of the leaves puts deer off, but they'll eat the flower heads.{1}"
+  },
+  "scent": "The leaves have a strong odor,{1} and a ripe seed head smells like anise or licorice when you crush it.{2}",
+  "fruit": "A dark column of small gray-black seeds, ripe from about August to September.{2}",
+  "grow": [
+   "Sow seed right in the ground in fall. It usually blooms the second year.{1}",
+   "Collect seed in late summer from several plants to get more flower colors.{1}"
+  ],
+  "look": "Crush a ripe seed head and smell it. It smells like anise or licorice.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ratibida-columnifera/"
+   ],
+   [
+    "USDA NRCS",
+    "https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_raco3.pdf"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/mexican_hat.htm"
+   ]
+  ]
+ },
+ "beebalm": {
+  "also": [
+   "Lemon mint",
+   "Purple horsemint",
+   "Plains horsemint",
+   "Lemon horsemint"
+  ],
+  "habitat": "It grows in prairies, meadows, pastures and on hillsides.{1,3}",
+  "wildlife": {
+   "hummingbirds": "1,2",
+   "bees": "1,2",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer and rabbits usually leave it alone.{2}"
+  },
+  "scent": "The leaves and flowers smell like lemon.{2}",
+  "fruit": "Tiny brown seeds, usually four to a flower, in summer.{2}",
+  "grow": [
+   "Sow seed in fall or early spring.{2}",
+   "Leave the dry heads standing if you want it to seed itself. Cut them off if you don't.{1}"
+  ],
+  "look": "Rub a leaf and smell the lemon. Then find the square stem.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/monarda-citriodora/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/monarda-citriodora/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/weeds/plants/lemon_bb.html"
+   ]
+  ]
+ },
+ "engelmann": {
+  "also": [
+   "Cutleaf daisy",
+   "Engelmann's daisy"
+  ],
+  "habitat": "It grows in open limestone fields, grasslands and roadsides.{1}",
+  "wildlife": {
+   "birds": "1,3",
+   "bees": "1,2",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "often",
+   "text": "Deer and rabbits like to eat it.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Small brown seeds that birds eat.{2,3}",
+  "grow": [
+   "Collect seed in June and sow it in the ground in fall.{1}",
+   "Chilling the seed cold and damp for 30 days is another way to get it going.{1}"
+  ],
+  "look": "Visit late in the afternoon, when the petals open out. By the next hot day they fold under.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/engelmannia-peristenia/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/engelmannia-peristenia/"
+   ],
+   [
+    "Texas A&M AgriLife",
+    "https://rangeplants.tamu.edu/?p=2935"
+   ]
+  ]
+ },
+ "asperula": {
+  "also": [
+   "Spider milkweed",
+   "Antelopehorn milkweed",
+   "Green-flowered milkweed"
+  ],
+  "habitat": "It grows in open grassland, pastures, shallow dry creek beds and roadsides.{1,2}",
+  "wildlife": {
+   "birds": "3",
+   "bees": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{3}"
+  },
+  "scent": null,
+  "fruit": "A wrinkled, curved green pod like a little horn, filled with seeds on silky tufts.{1,2}",
+  "grow": [
+   "Wear gloves to collect seed in June, and chill it cold and damp for 3 to 4 weeks before you start it indoors.{1}",
+   "Or sow in late fall and let winter do the chilling.{1}"
+  ],
+  "look": "Look closely at one flower ball for the pale petals marked with burgundy. Don't pick it, because the sap can irritate skin and eyes.{1,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/asclepias-asperula/"
+   ],
+   [
+    "Texas A&M AgriLife",
+    "https://rangeplants.tamu.edu/plant/antelopehorn-milkweed/"
+   ],
+   [
+    "Henderson County Master Gardeners",
+    "https://txmg.org/hendersonmg/plant-library/milkweed-antelope-horns/"
+   ]
+  ]
+ },
+ "cobaea": {
+  "also": [
+   "Cobaea beardtongue",
+   "Foxglove beardtongue",
+   "Large-flowered beardtongue",
+   "Dew flower"
+  ],
+  "habitat": "It grows on sandy or rocky hillsides, limestone outcrops and prairies.{1}",
+  "wildlife": {
+   "hummingbirds": "1",
+   "bees": "2,3",
+   "butterflies": "1",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Brown pointed seed pods in summer, holding small black seeds.{2,3}",
+  "grow": [
+   "Collect seed in summer, when the seed pods turn brown and the seeds are black.{1,2}",
+   "Sow with a spell of cold, damp chilling first. Expect flowers the second year.{1,2}",
+   "Divide a clump with roots and stems on each piece, and water until it settles.{1}"
+  ],
+  "look": "Peek into a flower for the dark purple lines that guide bees in, and one hairy white stalk that looks like a tongue.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/penstemon-cobaea/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/penstemon-cobaea/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/cobaea-beardtongue-purple-beardtongue"
+   ]
+  ]
+ },
+ "partridgepea": {
+  "also": [
+   "Sleeping plant",
+   "Sensitive plant",
+   "Prairie senna"
+  ],
+  "habitat": "It grows in prairies, open woods, riverbanks and dug-up ground.{1,4}",
+  "wildlife": {
+   "birds": "2",
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "caterpillars": "2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer nibble it some.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Flat, narrow pods about 2 inches long that turn brown, then twist open and fling the seeds, from summer into fall.{2,4}",
+  "grow": [
+   "Collect pods when they turn brown, around August, before they pop.{1}",
+   "Sow in fall and let the seed sit through winter.{1}",
+   "For spring sowing, rub the seed lightly with sandpaper or chill it cold and damp for 8 weeks.{1,4}"
+  ],
+  "look": "Gently touch a leaf and wait. The little leaflets may fold up.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/chamaecrista-fasciculata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/chamaecrista-fasciculata/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/part_peax.htm"
+   ],
+   [
+    "USDA NRCS",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_chfa2.pdf"
+   ]
+  ]
+ },
+ "gayfeather": {
+  "also": [
+   "Dotted blazing star",
+   "Texas blazing star",
+   "Narrow-leaved gayfeather"
+  ],
+  "habitat": "It grows in open prairies, rocky uplands and limestone ground.{1,2}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1,2",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer do eat it.{2}"
+  },
+  "scent": null,
+  "fruit": "Small dry seeds with feathery tufts. The whole spike turns fluffy tan when they're ripe.{1,2}",
+  "grow": [
+   "Wait until the whole stalk is fluffy tan, then dry it inside and brush off the seeds.{1}",
+   "Chill the seed cold and damp for 30 days and sow in spring, or sow it in fall.{1,2}"
+  ],
+  "look": "Watch a spike over a few weeks. It opens from the top and works its way down.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/liatris-punctata/"
+   ],
+   [
+    "USDA NRCS",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_lipu.pdf"
+   ]
+  ]
+ },
+ "cypressflower": {
+  "also": [
+   "Texas plume",
+   "Red Texas star",
+   "Red gilia"
+  ],
+  "habitat": "It grows in dry, sandy or rocky fields and open woods.{1,2}",
+  "wildlife": {
+   "hummingbirds": "1,2",
+   "bees": "2",
+   "butterflies": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Small seed pods holding shiny black seeds.{2}",
+  "grow": [
+   "Sow seed outdoors in fall.{1}",
+   "Press it on the surface and don't cover it, because it needs light to sprout.{1}",
+   "Let the pods ripen fully before you take the seed or pull the plant.{1}"
+  ],
+  "look": "Look inside a red flower for the orange or yellow speckles.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ipomopsis-rubra/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/ipomopsis-rubra/"
+   ]
+  ]
+ },
+ "frostweed": {
+  "also": [
+   "White crownbeard",
+   "Iceweed",
+   "Virginia crownbeard",
+   "Wingstem"
+  ],
+  "habitat": "It grows in open woods, thickets and along streams and river bottoms.{1}",
+  "wildlife": {
+   "bees": "1",
+   "butterflies": "1",
+   "moths": "2",
+   "caterpillars": "2,3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{1,4}"
+  },
+  "scent": null,
+  "fruit": "Small dry seeds in the old flower heads, turning brownish black.{1}",
+  "grow": [
+   "Let seed heads dry on the plant until brownish black, then sow right in the garden.{1}",
+   "Divide the roots in winter while it's resting.{1}"
+  ],
+  "look": "Run your fingers down a stem to find the thin green wings.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/verbesina-virginica/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/white-crownbeard"
+   ],
+   [
+    "Denton County Master Gardeners",
+    "https://www.dcmga.com/wp-content/uploads/docs/plant-facts-flowering-plants/pf-frostweed.pdf"
+   ],
+   [
+    "Grayson County Master Gardeners",
+    "https://txmg.org/grayson/frostweed/"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,869 @@
+{
+ "milkweed": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. Sources also warn its deep taproot makes it hard to transplant, so plant it in its final pot and do not move it up later.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
+  ]
+ },
+ "coneflower": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "tall",
+  "why": "Listed among native plants that do well in containers.",
+  "src": [
+   "National Wildlife Federation",
+   "https://www.nwf.org/ContainerGarden"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "susan": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "tall",
+  "why": "Listed among native plants that do well in containers. Short lived, so expect to replace it.",
+  "src": [
+   "National Wildlife Federation",
+   "https://www.nwf.org/ContainerGarden"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "sage": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Plant notes mention container plantings.",
+  "src": [
+   "Lubbock Master Gardeners waterwise perennials",
+   "https://txmg.org/lubbock/files/2019/09/2010_perennials_sr_short01.pdf"
+  ]
+ },
+ "zexmenia": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Described as a good plant to grow in a container.",
+  "src": [
+   "Epic Gardening, Texas natives",
+   "https://www.epicgardening.com/texas-native-plants/"
+  ]
+ },
+ "aster": {
+  "pot": "yes",
+  "width": 24,
+  "depth": null,
+  "role": "filler",
+  "why": "Named as a fall color plant for a pot of its own. Thinner support than most: one general site, plus a state list that names asters as a group.",
+  "src": [
+   "PlantNative.org",
+   "https://plantnative.org/native-plants-patio-containers.htm"
+  ],
+  "dimSrc": [
+   "PlantNative.org",
+   "https://plantnative.org/native-plants-patio-containers.htm"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "bluestem": {
+  "pot": "yes",
+  "width": 24,
+  "depth": null,
+  "role": "tall",
+  "why": "Adapts well to container plantings.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
+  ],
+  "dimSrc": [
+   "PlantNative.org",
+   "https://plantnative.org/native-plants-patio-containers.htm"
+  ],
+  "roleSrc": [
+   "PlantNative.org",
+   "https://plantnative.org/native-plants-patio-containers.htm"
+  ]
+ },
+ "muhly": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/muhlenbergia-capillaris/"
+  ]
+ },
+ "oats": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. A pot also keeps its seeding and spreading in check.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/"
+  ]
+ },
+ "turkscap": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. It gets big, so give it a large pot.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/malvaviscus-arboreus-var-drummondii/"
+  ]
+ },
+ "bluebonnet": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Named in a list of Texas natives you can grow in containers. An annual, so it is a one season pot.",
+  "src": [
+   "Main Street Lawn Care (Texas)",
+   "https://www.mainstreetlawncare.com/texas-native-container-plants/"
+  ]
+ },
+ "honeysuckle": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed as a native vine for containers, grown on a trellis.",
+  "src": [
+   "Master Gardeners of Northern Virginia",
+   "https://mgnv.org/mg-virtual-classroom/container-gardening-natives-video-2025/"
+  ]
+ },
+ "beautyberry": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed as suited to container gardening. A large shrub, so it needs a very large pot.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+  ]
+ },
+ "coralberry": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. It spreads into a patch.",
+  "src": null
+ },
+ "sumac": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a large, wide shrub.",
+  "src": null
+ },
+ "yaupon": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Dwarf yaupon is listed as a small shrub for containers.",
+  "src": [
+   "Master Gardeners of Northern Virginia",
+   "https://mgnv.org/mg-virtual-classroom/container-gardening-natives-video-2025/"
+  ]
+ },
+ "autumnsage": {
+  "pot": "yes",
+  "width": 20,
+  "depth": 20,
+  "role": null,
+  "why": "Grows well in containers with room and drainage.",
+  "src": [
+   "Epic Gardening, autumn sage",
+   "https://www.epicgardening.com/autumn-sage/"
+  ],
+  "dimSrc": [
+   "Epic Gardening, autumn sage",
+   "https://www.epicgardening.com/autumn-sage/"
+  ]
+ },
+ "cenizo": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Recommended for large containers on a patio.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=287024"
+  ]
+ },
+ "redyucca": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Good large container plant.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=281957"
+  ]
+ },
+ "acanthus": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Takes well to pot culture.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=275348"
+  ]
+ },
+ "pigeonberry": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Can be grown in container gardens. Fruit and leaves are toxic to people.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/rivina-humilis/"
+  ]
+ },
+ "lyreleaf": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Can be grown in container gardens.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/salvia-lyrata/"
+  ]
+ },
+ "sedge": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "filler",
+  "why": "Can be grown in container gardens.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/carex-planostachys/"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "groundsel": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: low and small. No container statement found for this species.",
+  "src": null
+ },
+ "mistflower": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Can be grown in containers. A pot also holds in its spreading.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277414"
+  ]
+ },
+ "frogfruit": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. A low, running ground cover.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/phyla-nodiflora/"
+  ]
+ },
+ "penstemon": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a small clumping perennial. No container statement found.",
+  "src": null
+ },
+ "cedarsage": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers and small spaces.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/salvia-roemeriana/"
+  ]
+ },
+ "winecup": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "trailing",
+  "why": "Good in pots and hanging baskets, where it cascades over the edge. It has a long taproot, so do not move it once it settles.",
+  "src": [
+   "North Haven Gardens (Dallas) natives list",
+   "https://nhg.com/hubfs/Natives%20List.pdf?hsLang=en"
+  ],
+  "roleSrc": [
+   "North Haven Gardens (Dallas) natives list",
+   "https://nhg.com/hubfs/Natives%20List.pdf?hsLang=en"
+  ]
+ },
+ "rockrose": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a compact, drought tolerant small shrub. No container statement found.",
+  "src": null
+ },
+ "blackfoot": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. It has a taproot and needs sharp drainage.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/melampodium-leucanthum/"
+  ]
+ },
+ "fournerve": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Can be grown in container gardens and hanging baskets.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/tetraneuris-scaposa/"
+  ]
+ },
+ "sideoats": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a modest clumping grass, like other grasses that do well in pots. No container statement found.",
+  "src": null
+ },
+ "lindheimer": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No container statement found. Our note: it grows 3 to 6 ft tall and wide.",
+  "src": null
+ },
+ "indianblanket": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Grows well in containers.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/gaillardia-pulchella/"
+  ]
+ },
+ "sunflower": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "A state list names the sunflower group for containers, but this species gets 5 to 10 ft tall and spreads, so we do not carry that over.",
+  "src": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "crossvine": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed as a native vine for containers. Our caution: it can climb very high, so expect to prune.",
+  "src": [
+   "Master Gardeners of Northern Virginia",
+   "https://mgnv.org/mg-virtual-classroom/container-gardening-natives-video-2025/"
+  ]
+ },
+ "passionflower": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed as a native vine for containers. Our caution: its roots like to run.",
+  "src": [
+   "Master Gardeners of Northern Virginia",
+   "https://mgnv.org/mg-virtual-classroom/container-gardening-natives-video-2025/"
+  ]
+ },
+ "indiangrass": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a tall grass.",
+  "src": null
+ },
+ "switchgrass": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. Tall, so use a large, heavy pot.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/panicum-virgatum/"
+  ]
+ },
+ "coreopsis": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": "tall",
+  "why": "A state list names coreopsis as a group, not this species. Our estimate that this small annual works.",
+  "src": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "rainlily": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a small, narrow bulb. No container statement found.",
+  "src": null
+ },
+ "horseherb": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a low spreading ground cover. No container statement found.",
+  "src": null
+ },
+ "wildrye": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "buffalograss": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. It is mainly a lawn grass.",
+  "src": null
+ },
+ "bigbluestem": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is tall and deep rooted.",
+  "src": null
+ },
+ "elbowbush": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a large shrub.",
+  "src": null
+ },
+ "primrose": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Can be grown in containers and hanging baskets. It spreads, which a pot helps contain.",
+  "src": [
+   "Main Street Lawn Care (Texas)",
+   "https://www.mainstreetlawncare.com/texas-native-container-plants/"
+  ]
+ },
+ "verbena": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Suitable for containers.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=449476"
+  ]
+ },
+ "mexhat": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a narrow, medium height perennial. No container statement found in the sources opened.",
+  "src": null
+ },
+ "beebalm": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "A source lists a related beebalm for containers. Our estimate that this small annual works too.",
+  "src": [
+   "National Wildlife Federation",
+   "https://www.nwf.org/ContainerGarden"
+  ]
+ },
+ "engelmann": {
+  "pot": "no",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Deep taproot that makes transplant timing matter, on a plant up to 3.5 ft. No source says it suits pots, so we leave it for the ground.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/engelmannia-peristenia/"
+  ]
+ },
+ "asperula": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Container advice for milkweeds varies by species.",
+  "src": null
+ },
+ "cobaea": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "partridgepea": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "gayfeather": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Works well in container gardens, though it has a long taproot.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/liatris-punctata/"
+  ]
+ },
+ "cypressflower": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it gets tall and narrow.",
+  "src": null
+ },
+ "frostweed": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is tall and spreads.",
+  "src": null
+ },
+ "yellowstar": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a small, narrow annual. No container statement found.",
+  "src": null
+ },
+ "squarebud": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: close relative of pink evening primrose, which grows in pots. Nothing found for this species.",
+  "src": [
+   "Main Street Lawn Care (Texas)",
+   "https://www.mainstreetlawncare.com/texas-native-container-plants/"
+  ]
+ },
+ "mozprimrose": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a low plant. No container statement found.",
+  "src": null
+ },
+ "spiderwort": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "NC State lists spiderworts as a group for containers, not this species.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ]
+ },
+ "goldenrod": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is tall and its patch keeps widening.",
+  "src": null
+ },
+ "giantconeflower": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is very tall in bloom.",
+  "src": null
+ },
+ "wildpetunia": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "scarletsage": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a compact, quick growing sage. No container statement found.",
+  "src": null
+ },
+ "bushybluestem": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "canadarye": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ },
+ "texaslantana": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Named as a plant that thrives in containers.",
+  "src": [
+   "Texas Lifestyle Magazine",
+   "https://texaslifestylemag.com/lifestyle/top-five-texas-natives-for-easy-container-gardening/"
+  ]
+ },
+ "paleyucca": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Our estimate: a small yucca, and its relative red yucca does well in large pots. Nothing found for this species.",
+  "src": [
+   "Missouri Botanical Garden Plant Finder",
+   "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=281957"
+  ]
+ },
+ "elderberry": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a very large shrub.",
+  "src": null
+ },
+ "agarita": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a spiny leaved shrub of 3 to 6 ft.",
+  "src": null
+ },
+ "leatherflower": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "NC State lists clematis as a group for containers, not this species.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/clematis/"
+  ]
+ },
+ "virginiacreeper": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "trailing",
+  "why": "Listed as a trailing plant for containers. Our caution: it is a very vigorous vine.",
+  "src": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "antelopehorn": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Container advice for milkweeds varies by species.",
+  "src": null
+ },
+ "swampmilkweed": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed as a milkweed that does well in containers. Another source says its deep taproot is best left undisturbed, so do not move it up later.",
+  "src": [
+   "National Wildlife Federation",
+   "https://www.nwf.org/ContainerGarden"
+  ]
+ },
+ "cardinal": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": "filler",
+  "why": "Listed among native plants that do well in containers. It needs steadily moist soil. All parts are poisonous.",
+  "src": [
+   "National Wildlife Federation",
+   "https://www.nwf.org/ContainerGarden"
+  ],
+  "roleSrc": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ]
+ },
+ "obedient": {
+  "pot": "yes",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "Listed for containers. A pot also holds in its spreading.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/physostegia-virginiana/"
+  ]
+ },
+ "gamagrass": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: it is a big grass.",
+  "src": null
+ },
+ "buttonbush": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way. Our note: a large shrub that likes wet ground.",
+  "src": null
+ },
+ "palmetto": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No container statement found.",
+  "src": null
+ },
+ "spiderlily": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "NC State lists the spider lily group for containers, not this species.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/hymenocallis/"
+  ]
+ },
+ "emorysedge": {
+  "pot": "maybe",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "A state list and NC State name sedges as a group for containers, not this species.",
+  "src": [
+   "NC State Extension Plant Toolbox",
+   "https://plants.ces.ncsu.edu/plants/carex/"
+  ]
+ },
+ "ironweed": {
+  "pot": "unknown",
+  "width": null,
+  "depth": null,
+  "role": null,
+  "why": "No source found either way.",
+  "src": null
+ }
+}

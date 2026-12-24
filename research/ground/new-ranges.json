@@ -1,0 +1,480 @@
+{
+ "antelopehorn": {
+  "sym": "ASVI2",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "FL",
+   "GA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MO",
+   "MS",
+   "NE",
+   "OH",
+   "OK",
+   "SC",
+   "TN",
+   "TX",
+   "WV"
+  ]
+ },
+ "swampmilkweed": {
+  "sym": "ASIN",
+  "zones": [
+   3,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam"
+  ],
+  "tx": [
+   "24",
+   "30"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NV",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ },
+ "cardinal": {
+  "sym": "LOCA2",
+  "zones": [
+   3,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "30",
+   "32",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NV",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WI",
+   "WV"
+  ]
+ },
+ "obedient": {
+  "sym": "PHVI8",
+  "zones": [
+   2,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "32",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WI",
+   "WV"
+  ]
+ },
+ "gamagrass": {
+  "sym": "TRDA3",
+  "zones": [
+   6,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "MI",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NJ",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "WV"
+  ]
+ },
+ "buttonbush": {
+  "sym": "CEOC2",
+  "zones": [
+   5,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NH",
+   "NJ",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "VT",
+   "WI",
+   "WV"
+  ]
+ },
+ "palmetto": {
+  "sym": "SAMI8",
+  "zones": [
+   7,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "FL",
+   "GA",
+   "LA",
+   "MS",
+   "NC",
+   "OK",
+   "SC",
+   "TX"
+  ]
+ },
+ "spiderlily": {
+  "sym": "HYLI",
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "LA",
+   "MS",
+   "OK",
+   "TX"
+  ]
+ },
+ "ironweed": {
+  "sym": "VEMI2",
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "32",
+   "34",
+   "35"
+  ],
+  "states": [
+   "AL",
+   "AR",
+   "FL",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MI",
+   "MO",
+   "MS",
+   "NE",
+   "NM",
+   "OH",
+   "OK",
+   "TN",
+   "TX"
+  ]
+ },
+ "emorysedge": {
+  "sym": "CAEM2",
+  "ground": [
+   "clay"
+  ],
+  "tx": [
+   "29",
+   "30",
+   "32"
+  ],
+  "states": [
+   "AR",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "MA",
+   "MD",
+   "MI",
+   "MN",
+   "MO",
+   "ND",
+   "NE",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "SD",
+   "TX",
+   "VA",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ }
+}

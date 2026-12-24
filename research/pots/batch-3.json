@@ -1,0 +1,353 @@
+{
+ "commonsunflower": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "wildonion": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "barbarasbuttons": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "phlox": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it works in container gardens, and NC State calls it a good container plant.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/phlox-drummondii/"
+  ]
+ },
+ "babyblueeyes": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in container gardens.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/nemophila-phacelioides/"
+  ]
+ },
+ "bluecurls": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "goldenwave": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in container gardens.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/coreopsis-basalis/"
+  ]
+ },
+ "narrowconeflower": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "scarletpea": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "snakeherb": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "hibiscus": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "bluemistflower": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in containers.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/conoclinium-coelestinum/"
+  ]
+ },
+ "texasaster": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "gaura": {
+  "fit": "yes",
+  "w": null,
+  "why": "NC State lists it for container planting.",
+  "src": [
+   "NC State Extension",
+   "https://plants.ces.ncsu.edu/plants/oenothera-lindheimeri/"
+  ]
+ },
+ "prairieblazingstar": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "giantspiderwort": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "giantrainlily": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it works well in pots.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/zephyranthes-drummondii/"
+  ]
+ },
+ "heartskullcap": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in containers.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/scutellaria-ovata/"
+  ]
+ },
+ "bushyskullcap": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "chocolatedaisy": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "columbine": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in containers.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/aquilegia-canadensis/"
+  ]
+ },
+ "riverfern": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in containers and hanging baskets.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/thelypteris-kunthii/"
+  ]
+ },
+ "ponyfoot": {
+  "fit": "yes",
+  "w": null,
+  "why": "It trails nicely over the edge of a pot.",
+  "src": [
+   "Garden Style San Antonio, San Antonio Water System",
+   "https://www.gardenstylesanantonio.com/plants/silver-ponyfoot/"
+  ]
+ },
+ "chilepequin": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society of Texas says it can be grown in containers.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/capsicum-annuum/"
+  ]
+ },
+ "wildpoinsettia": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No word on how it does in a pot.",
+  "src": null
+ },
+ "goldeneye": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No word on how it does in a pot.",
+  "src": null
+ },
+ "greeneyes": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No word on how it does in a pot.",
+  "src": null
+ },
+ "boneset": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No word on how it does in a pot.",
+  "src": null
+ },
+ "dewberry": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No word on how it does in a pot.",
+  "src": null
+ },
+ "lizardtail": {
+  "fit": "yes",
+  "w": null,
+  "why": "It can grow in a container in moist soil or shallow water.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/saururus-cernuus/"
+  ]
+ },
+ "texasgrama": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "texasbluegrass": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "creeksedge": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "hairygrama": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "bluegrama": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "feathergrass": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society says it grows well in containers. It needs good drainage.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/nassella-tenuissima/"
+  ]
+ },
+ "purpletop": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "trumpetcreeper": {
+  "fit": "unknown",
+  "w": null,
+  "why": "Not known.",
+  "src": null
+ },
+ "yellowpassion": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Native Plant Society says it's happy in a container. Bring it in over winter in cold areas. The leaves and stems are poisonous.",
+  "src": [
+   "Native Plant Society of Texas",
+   "https://www.npsot.org/posts/native-plant/passiflora-lutea/"
+  ]
+ },
+ "jessamine": {
+  "fit": "yes",
+  "w": null,
+  "why": "Clemson says it's good in containers. Every part is very poisonous, so keep pots away from children and pets.",
+  "src": [
+   "Clemson Cooperative Extension",
+   "https://hgic.clemson.edu/factsheet/carolina-jessamine/"
+  ]
+ },
+ "arkansasyucca": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "mountainlaurel": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "waferash": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "redbuckeye": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "blackdalea": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "waxmyrtle": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "osageorange": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "mesquite": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "postoak": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "cherrylaurel": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "texasredoak": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ }
+}

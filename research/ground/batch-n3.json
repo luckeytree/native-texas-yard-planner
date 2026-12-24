@@ -1,0 +1,432 @@
+{
+ "yellowstar": {
+  "sym": "LITE3",
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "27",
+   "29",
+   "30",
+   "32",
+   "33"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "LA",
+   "OK",
+   "TX"
+  ]
+ },
+ "squarebud": {
+  "sym": "CABE6",
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "CO",
+   "KS",
+   "LA",
+   "NM",
+   "OK",
+   "TX"
+  ]
+ },
+ "mozprimrose": {
+  "sym": "OEMA",
+  "zones": [
+   3,
+   7
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "32"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "IL",
+   "KS",
+   "MO",
+   "NE",
+   "OK",
+   "TN",
+   "TX",
+   "WY"
+  ]
+ },
+ "spiderwort": {
+  "sym": "TROH",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "CT",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NH",
+   "NJ",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "WI",
+   "WV"
+  ]
+ },
+ "goldenrod": {
+  "sym": "SOAL6",
+  "zones": [
+   5,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "VA",
+   "VT",
+   "WI",
+   "WV"
+  ]
+ },
+ "giantconeflower": {
+  "sym": "RUMA3",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "33",
+   "35"
+  ],
+  "wet": "likes",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AR",
+   "LA",
+   "OK",
+   "SC",
+   "TX"
+  ]
+ },
+ "wildpetunia": {
+  "sym": "RUNU",
+  "tx": [
+   "24",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AZ",
+   "LA",
+   "MS",
+   "TX"
+  ]
+ },
+ "scarletsage": {
+  "sym": "SACO5",
+  "zones": [
+   8,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "FL",
+   "GA",
+   "LA",
+   "MS",
+   "OH",
+   "SC",
+   "TX"
+  ]
+ },
+ "bushybluestem": {
+  "sym": "ANGL2",
+  "zones": [
+   5,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "likes",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IL",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "MS",
+   "NC",
+   "NJ",
+   "NM",
+   "NV",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "WV"
+  ]
+ },
+ "canadarye": {
+  "sym": "ELCA4",
+  "zones": [
+   3,
+   8
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "short",
+  "holds": "holds",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NV",
+   "NY",
+   "OH",
+   "OK",
+   "OR",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WA",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ }
+}

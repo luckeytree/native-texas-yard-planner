@@ -1,0 +1,524 @@
+{
+ "primrose": {
+  "sym": "OESP2",
+  "zones": [
+   5,
+   8
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CT",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "SC",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "WV"
+  ]
+ },
+ "verbena": {
+  "sym": "GLBI2",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "GA",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MD",
+   "MO",
+   "MS",
+   "NE",
+   "NM",
+   "OK",
+   "SD",
+   "TN",
+   "TX",
+   "WI",
+   "WY"
+  ]
+ },
+ "mexhat": {
+  "sym": "RACO3",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CO",
+   "CT",
+   "FL",
+   "GA",
+   "IA",
+   "ID",
+   "IL",
+   "IN",
+   "KS",
+   "LA",
+   "MA",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ },
+ "beebalm": {
+  "sym": "MOCI",
+  "zones": null,
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "FL",
+   "GA",
+   "IL",
+   "KS",
+   "KY",
+   "LA",
+   "MO",
+   "MS",
+   "NE",
+   "NM",
+   "OK",
+   "SC",
+   "TN",
+   "TX",
+   "UT"
+  ]
+ },
+ "engelmann": {
+  "sym": "ENPE4",
+  "zones": [
+   5,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "holds",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "AZ",
+   "CO",
+   "KS",
+   "MO",
+   "NE",
+   "NM",
+   "OK",
+   "SD",
+   "TX"
+  ]
+ },
+ "asperula": {
+  "sym": "ASAS",
+  "zones": [
+   3,
+   8
+  ],
+  "ground": [
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "29",
+   "30",
+   "32"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AZ",
+   "CA",
+   "CO",
+   "ID",
+   "KS",
+   "NE",
+   "NM",
+   "NV",
+   "OK",
+   "TX",
+   "UT"
+  ]
+ },
+ "cobaea": {
+  "sym": "PECO4",
+  "zones": [
+   5,
+   8
+  ],
+  "ground": [
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "AZ",
+   "CO",
+   "IA",
+   "IL",
+   "KS",
+   "MO",
+   "NE",
+   "NM",
+   "OH",
+   "OK",
+   "TX"
+  ]
+ },
+ "partridgepea": {
+  "sym": "CHFA2",
+  "zones": null,
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "short",
+  "holds": "holds",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "VA",
+   "WI",
+   "WV"
+  ]
+ },
+ "gayfeather": {
+  "sym": "LIPUM2",
+  "zones": [
+   3,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "KS",
+   "LA",
+   "MO",
+   "OK",
+   "TX"
+  ]
+ },
+ "cypressflower": {
+  "sym": "IPRU2",
+  "zones": [
+   6,
+   9
+  ],
+  "ground": [
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "MI",
+   "MO",
+   "MS",
+   "NC",
+   "NJ",
+   "NY",
+   "OH",
+   "OK",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "WI"
+  ]
+ },
+ "frostweed": {
+  "sym": "VEVI3",
+  "zones": [
+   6,
+   9
+  ],
+  "ground": null,
+  "tx": [
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "DC",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MD",
+   "MO",
+   "MS",
+   "NC",
+   "OH",
+   "OK",
+   "PA",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "WV"
+  ]
+ }
+}

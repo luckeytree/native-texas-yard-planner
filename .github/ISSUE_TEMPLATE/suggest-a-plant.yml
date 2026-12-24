@@ -1,0 +1,25 @@
+name: Suggest a plant
+description: Tell us about a native plant we should add
+labels: [plant]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks! Fill in what you know. Please don't include your address.
+  - type: input
+    id: name
+    attributes: { label: Plant name, description: Common and scientific name if you know both, placeholder: Lemon beebalm (Monarda citriodora) }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Where does it grow wild?, description: A state and region is enough, placeholder: "Texas, Blackland Prairie" }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Links to sources, description: "An extension service, the USDA or a native plant society is best. One link is enough to start." }
+    validations: { required: true }
+  - type: textarea
+    id: grown
+    attributes: { label: Have you grown it?, description: "How did it do? Tell us about sun, soil and anything that surprised you." }
+  - type: textarea
+    id: care
+    attributes: { label: Anything people should watch out for?, description: "Poison, thorns, spreading, or anything else." }

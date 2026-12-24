@@ -1,0 +1,2116 @@
+{
+ "generated": "2026-12-23",
+ "about": "Swapping lawn for native turf or a short prairie, North Texas. Text in parentheses marked 'our judgment' or 'our extension' is not from a source. Per 1,000 sq ft figures converted from per-acre or square-foot coverage are our arithmetic.",
+ "options": [
+  {
+   "key": "buffalograss",
+   "name": "Buffalograss alone (seed)",
+   "light": [
+    {
+     "text": "Full sun, little shade tolerance (AgriLife).",
+     "sources": [
+      "turfsel"
+     ]
+    },
+    {
+     "text": "4 to 6 hours of sun grows a dense turf (TPWD). The sources disagree; 6 or more is the safe call (our judgment).",
+     "sources": [
+      "tpwd_buf"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Favors heavy clay in low to moderate rainfall; rare on East Texas sand and in high rainfall areas.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Low traffic tolerance. Buffalograss is for low use areas and does not persist where use is heavy.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Not found: anything on dog urine or digging.",
+     "sources": []
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Sources disagree. AgriLife: 2.5 to 3 inches every 7 to 14 days if mowed. Duble: 2 to 3 inches, weekly at the shorter heights. TPWD: no need, or 2 to 3 inches. The seller mows buffalograss once a year in late February.",
+     "sources": [
+      "turfsel",
+      "duble",
+      "tpwd_buf",
+      "ss_buf"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "Dormant buffalograss is pale yellow or straw colored.",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "TPWD calls the winter color a golden flax.",
+     "sources": [
+      "tpwd_buf"
+     ]
+    }
+   ],
+   "seed_rate": [
+    {
+     "lb_per_1000_sqft": "2 to 4",
+     "use": "lawn, broadcast, no irrigation, treated seed",
+     "who_says": "Duble, Texas extension",
+     "sources": [
+      "duble"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "4 to 6",
+     "use": "lawn, broadcast, cover in several months with moisture",
+     "who_says": "Duble",
+     "sources": [
+      "duble"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "0.5",
+     "use": "lawn, drilled, no irrigation",
+     "who_says": "Duble",
+     "sources": [
+      "duble"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "3 to 5",
+     "use": "lawn, broadcast",
+     "who_says": "USDA NRCS",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "3.3 (1 lb per 300 sq ft)",
+     "use": "lawn and garden",
+     "who_says": "seller",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "about 0.5 (22 lb per acre)",
+     "use": "open space (field)",
+     "who_says": "seller",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "about 0.2 to 0.6 (8 to 26 lb pure live seed per acre)",
+     "use": "pasture or wildlife planting (field)",
+     "who_says": "USDA NRCS",
+     "sources": [
+      "usda_buf"
+     ]
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Seed once soil has had 10 nights in a row above 55 F, and allow 60 to 75 days before first frost (seller advice, stated for buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "April and May are best for treated buffalograss seed; with irrigation, July and August also work. Untreated seed sown in fall mostly waits until spring or summer.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Give a good soaking, then frequent shallow watering until leaf blades show (seller, buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Keep the seeded surface from drying out; buffalograss emerges in 7 to 21 days.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "No extra watering once established.",
+     "sources": [
+      "ss_sun",
+      "ss_buf"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "A full stand can come in 90 days with good rain or steady irrigation; on rain alone it may take a while.",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Broadcast at 4 to 6 lb with moisture covers in several months; 1 to 2 lb with no irrigation may take several seasons.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "Firm, weed free seedbed first; no nitrogen on new seed until the stand is established.",
+      "sources": [
+       "usda_buf"
+      ]
+     },
+     {
+      "text": "Skip nitrogen if Bermuda is unwanted; extra water and fertilizer let Bermuda in.",
+      "sources": [
+       "duble"
+      ]
+     }
+    ],
+    "year_2": {
+     "text": "Not found: a source that gives a separate year 2 schedule.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: a source that gives a separate year 3 schedule.",
+     "sources": []
+    },
+    "established": [
+     {
+      "text": "Feeding is optional. Duble: none needed, never over 2 lb nitrogen per 1,000 sq ft a year. USDA: 1 to 2 lb in late spring with a July follow up. The seller says none.",
+      "sources": [
+       "duble",
+       "usda_buf",
+       "ss_sun"
+      ]
+     }
+    ]
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Shade: AgriLife says little tolerance; Duble says not adapted to shaded sites.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Heavy foot traffic or play areas.",
+     "sources": [
+      "duble",
+      "turfsel"
+     ]
+    },
+    {
+     "text": "Sandy, acid East Texas soil or very wet sites.",
+     "sources": [
+      "tpwd_buf",
+      "duble"
+     ]
+    },
+    {
+     "text": "Bermuda you cannot clear first, or a lawn you plan to water and feed heavily.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "buffalo_blue_grama",
+   "name": "Buffalograss + blue grama",
+   "light": [
+    {
+     "text": "Full sun (seller).",
+     "sources": [
+      "ss_sun"
+     ]
+    },
+    {
+     "text": "Blue grama does not tolerate shade.",
+     "sources": [
+      "usda_grama"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Blue grama grows on sand to clay but less vigorously on true sand or clay; it dislikes acid soil and frequent flooding.",
+     "sources": [
+      "usda_grama"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Low traffic tolerance. Buffalograss is for low use areas and does not persist where use is heavy.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Not found: anything on dog urine or digging.",
+     "sources": []
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Mix reaches 5 to 8 inches unmown (seller).",
+     "sources": [
+      "ss_sun"
+     ]
+    },
+    {
+     "text": "Sources disagree. AgriLife: 2.5 to 3 inches every 7 to 14 days if mowed. Duble: 2 to 3 inches, weekly at the shorter heights. TPWD: no need, or 2 to 3 inches. The seller mows buffalograss once a year in late February.",
+     "sources": [
+      "turfsel",
+      "duble",
+      "tpwd_buf",
+      "ss_buf"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "Both are warm season grasses; expect a tan, dormant winter (buffalograss source; our extension to the mix).",
+     "sources": [
+      "ss_buf",
+      "usda_grama"
+     ]
+    }
+   ],
+   "seed_rate": [
+    {
+     "lb_per_1000_sqft": "about 2.9 (1 lb per 340 sq ft)",
+     "use": "lawn and garden, total mix",
+     "who_says": "seller",
+     "sources": [
+      "ss_sun"
+     ],
+     "note": "Seller lawn rate is for the whole mix; the page gives no buffalograss share."
+    },
+    {
+     "lb_per_1000_sqft": "about 0.76 (33 lb per acre)",
+     "use": "open space (field)",
+     "who_says": "seller",
+     "sources": [
+      "ss_sun"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "0.2 (1 lb per 5,000 sq ft)",
+     "use": "lawn and garden, blue grama ALONE, for reference",
+     "who_says": "seller",
+     "sources": [
+      "ss_grama"
+     ]
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Spring to late summer, in full sun (seller).",
+     "sources": [
+      "ss_sun"
+     ]
+    },
+    {
+     "text": "Seed once soil has had 10 nights in a row above 55 F, and allow 60 to 75 days before first frost (seller advice, stated for buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "April and May are best for treated buffalograss seed; with irrigation, July and August also work. Untreated seed sown in fall mostly waits until spring or summer.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Give a good soaking, then frequent shallow watering until leaf blades show (seller, buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Keep the seeded surface from drying out; buffalograss emerges in 7 to 21 days.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "No extra watering once established.",
+     "sources": [
+      "ss_sun",
+      "ss_buf"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Seller says its lawn rate gives a full native lawn in one season.",
+     "sources": [
+      "ss_sun"
+     ]
+    },
+    {
+     "text": "A full stand can come in 90 days with good rain or steady irrigation; on rain alone it may take a while.",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Broadcast at 4 to 6 lb with moisture covers in several months; 1 to 2 lb with no irrigation may take several seasons.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "Firm, weed free seedbed first; no nitrogen on new seed until the stand is established.",
+      "sources": [
+       "usda_buf"
+      ]
+     },
+     {
+      "text": "Skip nitrogen if Bermuda is unwanted; extra water and fertilizer let Bermuda in.",
+      "sources": [
+       "duble"
+      ]
+     }
+    ],
+    "year_2": {
+     "text": "Not found: a source that gives a separate year 2 schedule.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: a source that gives a separate year 3 schedule.",
+     "sources": []
+    },
+    "established": [
+     {
+      "text": "Feeding is optional. Duble: none needed, never over 2 lb nitrogen per 1,000 sq ft a year. USDA: 1 to 2 lb in late spring with a July follow up. The seller says none.",
+      "sources": [
+       "duble",
+       "usda_buf",
+       "ss_sun"
+      ]
+     }
+    ]
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Shade: AgriLife says little tolerance; Duble says not adapted to shaded sites.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Heavy foot traffic or play areas.",
+     "sources": [
+      "duble",
+      "turfsel"
+     ]
+    },
+    {
+     "text": "Sandy, acid East Texas soil or very wet sites.",
+     "sources": [
+      "tpwd_buf",
+      "duble"
+     ]
+    },
+    {
+     "text": "Bermuda you cannot clear first, or a lawn you plan to water and feed heavily.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "buffalo_grama_curly",
+   "name": "Buffalograss + blue grama + curly mesquite",
+   "light": [
+    {
+     "text": "Lawns that get plenty of sun (seller).",
+     "sources": [
+      "ss_thunder"
+     ]
+    },
+    {
+     "text": "Curly mesquite does not tolerate shade.",
+     "sources": [
+      "usda_curly"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Curly mesquite grows on many soils, best on loam to clay loam at pH 6.8 to 7.4; it is not a vigorous competitor.",
+     "sources": [
+      "usda_curly"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Low traffic tolerance. Buffalograss is for low use areas and does not persist where use is heavy.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Not found: anything on dog urine or digging.",
+     "sources": []
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Does not need frequent mowing (seller).",
+     "sources": [
+      "ss_thunder"
+     ]
+    },
+    {
+     "text": "Sources disagree. AgriLife: 2.5 to 3 inches every 7 to 14 days if mowed. Duble: 2 to 3 inches, weekly at the shorter heights. TPWD: no need, or 2 to 3 inches. The seller mows buffalograss once a year in late February.",
+     "sources": [
+      "turfsel",
+      "duble",
+      "tpwd_buf",
+      "ss_buf"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "All three are warm season grasses; expect a tan, dormant winter (our extension from the buffalograss source).",
+     "sources": [
+      "ss_buf",
+      "usda_curly"
+     ]
+    }
+   ],
+   "seed_rate": [
+    {
+     "lb_per_1000_sqft": "about 2.9 (1 lb per 340 sq ft)",
+     "use": "lawn and garden, total mix",
+     "who_says": "seller",
+     "sources": [
+      "ss_thunder"
+     ],
+     "note": "Seller lawn rate is for the whole mix; the page gives no buffalograss share."
+    },
+    {
+     "lb_per_1000_sqft": "about 0.73 (32 lb per acre)",
+     "use": "open space (field)",
+     "who_says": "seller",
+     "sources": [
+      "ss_thunder"
+     ]
+    },
+    {
+     "lb_per_1000_sqft": "0.4 (1 lb per 2,500 sq ft)",
+     "use": "lawn and garden, curly mesquite ALONE, for reference",
+     "who_says": "seller",
+     "sources": [
+      "ss_curly"
+     ]
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Seed once soil has had 10 nights in a row above 55 F, and allow 60 to 75 days before first frost (seller advice, stated for buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "April and May are best for treated buffalograss seed; with irrigation, July and August also work. Untreated seed sown in fall mostly waits until spring or summer.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Give a good soaking, then frequent shallow watering until leaf blades show (seller, buffalograss).",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Keep the seeded surface from drying out; buffalograss emerges in 7 to 21 days.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "No extra watering once established.",
+     "sources": [
+      "ss_sun",
+      "ss_buf"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Seller says the three species fill better than one alone; no time given on that line.",
+     "sources": [
+      "ss_thunder"
+     ]
+    },
+    {
+     "text": "A full stand can come in 90 days with good rain or steady irrigation; on rain alone it may take a while.",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "Broadcast at 4 to 6 lb with moisture covers in several months; 1 to 2 lb with no irrigation may take several seasons.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "Firm, weed free seedbed first; no nitrogen on new seed until the stand is established.",
+      "sources": [
+       "usda_buf"
+      ]
+     },
+     {
+      "text": "Skip nitrogen if Bermuda is unwanted; extra water and fertilizer let Bermuda in.",
+      "sources": [
+       "duble"
+      ]
+     }
+    ],
+    "year_2": {
+     "text": "Not found: a source that gives a separate year 2 schedule.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: a source that gives a separate year 3 schedule.",
+     "sources": []
+    },
+    "established": [
+     {
+      "text": "Feeding is optional. Duble: none needed, never over 2 lb nitrogen per 1,000 sq ft a year. USDA: 1 to 2 lb in late spring with a July follow up. The seller says none.",
+      "sources": [
+       "duble",
+       "usda_buf",
+       "ss_sun"
+      ]
+     }
+    ]
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Shade: AgriLife says little tolerance; Duble says not adapted to shaded sites.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Heavy foot traffic or play areas.",
+     "sources": [
+      "duble",
+      "turfsel"
+     ]
+    },
+    {
+     "text": "Sandy, acid East Texas soil or very wet sites.",
+     "sources": [
+      "tpwd_buf",
+      "duble"
+     ]
+    },
+    {
+     "text": "Bermuda you cannot clear first, or a lawn you plan to water and feed heavily.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "meadow",
+   "name": "Short wildflower and grass meadow (seed)",
+   "light": [
+    {
+     "text": "Best germination with at least six hours of sun a day.",
+     "sources": [
+      "tfs_wf"
+     ]
+    },
+    {
+     "text": "Rockwall County Master Gardeners say wildflowers need a minimum of eight hours. Sources disagree.",
+     "sources": [
+      "rock_ann"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Most wildflowers tolerate a wide range of soil and pH; drainage matters and varies by species.",
+     "sources": [
+      "txdot"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Little foot traffic.",
+     "sources": [
+      "tfs_wf"
+     ]
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Let flowers set and drop seed before mowing, usually late June or early July.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    },
+    {
+     "text": "Mow high, leaving at least 8 to 12 inches, and only outside the nesting season (mid March through late August).",
+     "sources": [
+      "tfs_wf"
+     ]
+    },
+    {
+     "text": "Not found: a Texas first year mowing height and trigger for a home meadow.",
+     "sources": []
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "TPWD suggests leaving dead stems, which house solitary bees.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    },
+    {
+     "text": "Not found: a source describing how a young meadow looks in winter.",
+     "sources": []
+    }
+   ],
+   "seed_rate": [
+    {
+     "lb_per_1000_sqft": "0.4 (1 lb per 2,500 sq ft)",
+     "use": "lawn and garden, short meadow or pocket prairie mix",
+     "who_says": "seller",
+     "sources": [
+      "ss_trail",
+      "ss_pocket"
+     ],
+     "note": "Two short mixes from one seller. Rates depend on the species in the mix."
+    },
+    {
+     "lb_per_1000_sqft": "about 0.2 (9 lb per acre)",
+     "use": "open space (field), same mixes",
+     "who_says": "seller",
+     "sources": [
+      "ss_trail",
+      "ss_pocket"
+     ]
+    },
+    {
+     "seeds_per_sqft": "20",
+     "use": "general wildflower planting",
+     "who_says": "TxDOT, citing the Soil Conservation Service",
+     "sources": [
+      "txdot"
+     ]
+    },
+    {
+     "seeds_per_sqft": "20 pure live seeds",
+     "use": "rangeland reseeding, South Texas",
+     "who_says": "AgriLife",
+     "sources": [
+      "erm_rate"
+     ]
+    }
+   ],
+   "seeding_method": [
+    {
+     "text": "Mix seed with sand, broadcast, press or rake in shallow (about 1/8 inch) so it gets light.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    },
+    {
+     "text": "Scalp any grass or thatch first so seed touches soil.",
+     "sources": [
+      "txdot",
+      "ss_howto"
+     ]
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Fall. TxDOT: September 1 to the end of November for most of Texas (the page says 'November 31st').",
+     "sources": [
+      "txdot"
+     ]
+    },
+    {
+     "text": "Rockwall County: October 1 to December 1.",
+     "sources": [
+      "rock_ann"
+     ]
+    },
+    {
+     "text": "TPWD: fall is ideal.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Sources differ. TxDOT: water gently, then every three days for about three weeks.",
+     "sources": [
+      "txdot"
+     ]
+    },
+    {
+     "text": "TPWD: keep moist several days, then every 2 to 3 weeks in long dry spells over winter.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    },
+    {
+     "text": "Rockwall County: keep moist 4 to 6 weeks.",
+     "sources": [
+      "rock_ann"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Some seeds germinate in 10 to 20 days, others not until the next spring.",
+     "sources": [
+      "tfs_wf",
+      "txdot"
+     ]
+    },
+    {
+     "text": "For native reseeding, expect at least a year to reach full potential, at least 3 in drought (South Texas rangeland).",
+     "sources": [
+      "erm_post"
+     ]
+    },
+    {
+     "text": "It may look weedy at first; give succession time.",
+     "sources": [
+      "erm_post"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "Weed control in the first two years is critical.",
+      "sources": [
+       "tfs_wf"
+      ]
+     },
+     {
+      "text": "Do not use pre-emergent weed killer where you seed.",
+      "sources": [
+       "rock_ann"
+      ]
+     }
+    ],
+    "year_2": [
+     {
+      "text": "Keep weeding.",
+      "sources": [
+       "tfs_wf"
+      ]
+     }
+    ],
+    "year_3": [
+     {
+      "text": "Can be maintained by mowing after the first two years.",
+      "sources": [
+       "tfs_wf"
+      ]
+     }
+    ],
+    "established": [
+     {
+      "text": "Extra fertilizer gives leaves at the expense of blooms.",
+      "sources": [
+       "txdot"
+      ]
+     }
+    ]
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json.",
+    "meadow_note": [
+     {
+      "text": "Cool season grasses such as rye and fescue must be removed first.",
+      "sources": [
+       "ss_howto"
+      ]
+     },
+     {
+      "text": "Choose a spot without St. Augustine or Bermuda, or remove the turf.",
+      "sources": [
+       "tpwd_wf"
+      ]
+     }
+    ]
+   },
+   "when_not_to": [
+    {
+     "text": "Less than six hours of sun, or regular foot traffic.",
+     "sources": [
+      "tfs_wf"
+     ]
+    },
+    {
+     "text": "Where a city or HOA caps plant height. Example: Round Rock limits weeds and vegetation to 12 inches, with a spring exception up to 24 inches for wildflower areas. Check your own city.",
+     "sources": [
+      "roundrock"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "buffalo_plugs_sod",
+   "name": "Buffalograss plugs or sod",
+   "light": [
+    {
+     "text": "Same as seeded buffalograss: full sun (AgriLife); TPWD says 4 to 6 hours can work.",
+     "sources": [
+      "turfsel",
+      "tpwd_buf"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Heavy clay suits it; not East Texas sand.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Low traffic tolerance. Buffalograss is for low use areas and does not persist where use is heavy.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Not found: anything on dog urine or digging.",
+     "sources": []
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Sources disagree. AgriLife: 2.5 to 3 inches every 7 to 14 days if mowed. Duble: 2 to 3 inches, weekly at the shorter heights. TPWD: no need, or 2 to 3 inches. The seller mows buffalograss once a year in late February.",
+     "sources": [
+      "turfsel",
+      "duble",
+      "tpwd_buf",
+      "ss_buf"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "Dormant buffalograss is pale yellow or straw colored.",
+     "sources": [
+      "ss_buf"
+     ]
+    },
+    {
+     "text": "TPWD calls the winter color a golden flax.",
+     "sources": [
+      "tpwd_buf"
+     ]
+    },
+    {
+     "text": "Named female plug and sod varieties make no pollen or seed heads.",
+     "sources": [
+      "tpwd_buf",
+      "duble"
+     ]
+    }
+   ],
+   "spacing": [
+    {
+     "text": "USDA: 12 by 18 inch centers.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "Duble: 6 inches to 2 feet; closer covers faster. Do not bury the green parts.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "seed_rate": [],
+   "planting_window": [
+    {
+     "text": "After the last spring frost, or 6 or more weeks before the first fall frost.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "Early fall, spring or early summer, when moisture is favorable.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Keep plugs' soil surface moist for 7 to 10 days, then until roots are well established.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "Water sod to keep it moist, not saturated.",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "Water well after planting and as needed for several weeks.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Plugs can spread within 8 to 12 weeks of planting (spread, not full cover).",
+     "sources": [
+      "usda_buf"
+     ]
+    },
+    {
+     "text": "Sod gives the fastest cover.",
+     "sources": [
+      "usda_buf"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "USDA suggests 1 lb nitrogen per 1,000 sq ft at plugging and again 6 to 7 weeks later, and allows a pre-emergent. Duble advises no nitrogen where Bermuda is a worry.",
+      "sources": [
+       "usda_buf",
+       "duble"
+      ]
+     }
+    ],
+    "year_2": {
+     "text": "Not found: a source that gives a separate year 2 schedule.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: a source that gives a separate year 3 schedule.",
+     "sources": []
+    },
+    "established": [
+     {
+      "text": "Feeding is optional. Duble: none needed, never over 2 lb nitrogen per 1,000 sq ft a year. USDA: 1 to 2 lb in late spring with a July follow up. The seller says none.",
+      "sources": [
+       "duble",
+       "usda_buf",
+       "ss_sun"
+      ]
+     }
+    ]
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Shade: AgriLife says little tolerance; Duble says not adapted to shaded sites.",
+     "sources": [
+      "turfsel",
+      "duble"
+     ]
+    },
+    {
+     "text": "Heavy foot traffic or play areas.",
+     "sources": [
+      "duble",
+      "turfsel"
+     ]
+    },
+    {
+     "text": "Sandy, acid East Texas soil or very wet sites.",
+     "sources": [
+      "tpwd_buf",
+      "duble"
+     ]
+    },
+    {
+     "text": "Bermuda you cannot clear first, or a lawn you plan to water and feed heavily.",
+     "sources": [
+      "duble"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "sedge_shade",
+   "name": "Native sedge cover for shade (Texas sedge and relatives, plugs)",
+   "light": [
+    {
+     "text": "Full sun to part shade; in full sun it needs moist soil (Southeast advice).",
+     "sources": [
+      "nc_sedge"
+     ]
+    },
+    {
+     "text": "Part to full shade: California and eastern sedge lawns thin in deep shade, depending on species.",
+     "sources": [
+      "bbg"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Prefers sand but grows in many soils; good drainage listed.",
+     "sources": [
+      "nc_sedge"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Light foot traffic; add stepping stones where people walk a lot.",
+     "sources": [
+      "nc_sedge"
+     ]
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Mow high a few times a year if you want a turf look.",
+     "sources": [
+      "nc_sedge"
+     ]
+    },
+    {
+     "text": "Catlin (Texas) sedge can be mowed or left.",
+     "sources": [
+      "bbg"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "NC State: goes dormant and straw colored in late winter and early spring.",
+     "sources": [
+      "nc_sedge"
+     ]
+    },
+    {
+     "text": "BBG calls sedge lawns evergreen in all but the coldest climates (not all species). Sources differ.",
+     "sources": [
+      "bbg"
+     ]
+    }
+   ],
+   "seed_rate": [],
+   "spacing": [
+    {
+     "text": "Plugs 6 inches on center for Carex texensis (out of state).",
+     "sources": [
+      "bbg"
+     ]
+    },
+    {
+     "text": "Oklahoma trial: plugs may need very close spacing to cover.",
+     "sources": [
+      "osu_sedge"
+     ]
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Plugs planted in spring or fall establish quickly (Northeast and California advice).",
+     "sources": [
+      "bbg"
+     ]
+    },
+    {
+     "text": "Not found: a North Texas sedge planting window from an extension source.",
+     "sources": []
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Not found: a Texas watering schedule for sedge plugs. Drought tolerance comes only once established.",
+     "sources": []
+    },
+    {
+     "text": "Drought tolerance comes once established.",
+     "sources": [
+      "nc_sedge"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Slow grower that colonizes by rhizomes. In Oklahoma trials, plugs struggled to cover.",
+     "sources": [
+      "nc_sedge",
+      "osu_sedge"
+     ]
+    }
+   ],
+   "upkeep": {
+    "year_1": [
+     {
+      "text": "Start with weed free soil; monthly mowing helps plugs fill in (out of state).",
+      "sources": [
+       "bbg"
+      ]
+     }
+    ],
+    "year_2": {
+     "text": "Not found: year 2 guidance.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: year 3 guidance.",
+     "sources": []
+    }
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Play areas or heavy traffic.",
+     "sources": [
+      "nc_sedge"
+     ]
+    },
+    {
+     "text": "Where you need a dense lawn quickly: the Oklahoma trial found coverage hard to get.",
+     "sources": [
+      "osu_sedge"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "frogfruit_horseherb",
+   "name": "Frogfruit (sun to part shade) or horseherb (shade) groundcover",
+   "light": [
+    {
+     "text": "Frogfruit: full sun to partial shade.",
+     "sources": [
+      "nc_frog",
+      "hcmg_frog"
+     ]
+    },
+    {
+     "text": "Horseherb: a North Texas option for part shade to shade, under trees.",
+     "sources": [
+      "aud_tx"
+     ]
+    },
+    {
+     "text": "Horseherb: shade to dappled shade; adapts to more sun.",
+     "sources": [
+      "nc_horse"
+     ]
+    }
+   ],
+   "soil": [
+    {
+     "text": "Frogfruit: tolerates most soils, including poor drainage.",
+     "sources": [
+      "nc_frog",
+      "aus_frog"
+     ]
+    },
+    {
+     "text": "Horseherb: prefers well drained soil; too much wet causes root rot, and heavy leaf litter is a problem.",
+     "sources": [
+      "nc_horse"
+     ]
+    }
+   ],
+   "traffic": [
+    {
+     "text": "Frogfruit can be walked on.",
+     "sources": [
+      "hcmg_frog"
+     ]
+    },
+    {
+     "text": "Horseherb tolerates some foot traffic.",
+     "sources": [
+      "aus_horse",
+      "nc_horse"
+     ]
+    }
+   ],
+   "mowing": [
+    {
+     "text": "Frogfruit: mow after it flowers (Henderson County); cut back to 3 inches in winter (Austin).",
+     "sources": [
+      "hcmg_frog",
+      "aus_frog"
+     ]
+    },
+    {
+     "text": "Horseherb: mow as needed to hold a height.",
+     "sources": [
+      "aus_horse"
+     ]
+    }
+   ],
+   "winter_look": [
+    {
+     "text": "Horseherb is semi-evergreen.",
+     "sources": [
+      "nc_horse"
+     ]
+    },
+    {
+     "text": "Not found: a source on how frogfruit looks in a North Texas winter.",
+     "sources": []
+    }
+   ],
+   "seed_rate": [],
+   "spacing": [
+    {
+     "text": "Not found: an extension or society spacing for lawn-scale plugs.",
+     "sources": []
+    }
+   ],
+   "planting_window": [
+    {
+     "text": "Not found: a North Texas extension planting window.",
+     "sources": []
+    }
+   ],
+   "watering_establishment": [
+    {
+     "text": "Frogfruit: water regularly until established, then about once a week (East Texas).",
+     "sources": [
+      "hcmg_frog"
+     ]
+    }
+   ],
+   "time_to_fill": [
+    {
+     "text": "Both spread by creeping stems; frogfruit spreads fast.",
+     "sources": [
+      "nc_frog",
+      "nc_horse",
+      "aus_frog"
+     ]
+    },
+    {
+     "text": "Not found: months to full cover.",
+     "sources": []
+    }
+   ],
+   "upkeep": {
+    "year_1": {
+     "text": "Not found: a year by year schedule.",
+     "sources": []
+    },
+    "year_2": {
+     "text": "Not found: a year by year schedule.",
+     "sources": []
+    },
+    "year_3": {
+     "text": "Not found: a year by year schedule.",
+     "sources": []
+    }
+   },
+   "kill_existing_grass_first": {
+    "bermuda": [
+     {
+      "text": "Bermuda spreads by seed, runners and underground stems. If tilled or chopped and not fully removed, the pieces regrow.",
+      "sources": [
+       "ss_thunder",
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Glyphosate route (UC Yolo): spray actively growing grass, leave it 7 days, wait 2 weeks, water, respray new growth; the full cycle may be needed three times. Re-sprouts may need spot spraying for a year or more. Follow the label.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Sheet mulch route: Bermuda and other warm season grasses may need 6 to 8 months before planting.",
+      "sources": [
+       "ucyolo"
+      ]
+     },
+     {
+      "text": "Clear plastic (solarization) in hot summer: UC IPM says keep it intact 4 to 6 weeks for Bermuda, extending about 2 feet past the runners; black plastic left 6 to 8 weeks in summer also controls established plants. Neither works in winter, when Bermuda is dormant. Shade weakens solarization.",
+      "sources": [
+       "ucipm"
+      ]
+     },
+     {
+      "text": "Oklahoma State tested 13 sprays over a year; only 3 had any lasting suppression, two of them glyphosate products.",
+      "sources": [
+       "okbg"
+      ]
+     },
+     {
+      "text": "Fall glyphosate generally controls Bermuda better than summer spraying.",
+      "sources": [
+       "uga"
+      ]
+     },
+     {
+      "text": "NPSOT methods for beds: overlapped cardboard under 3 inches of shredded mulch, or plastic for a couple of months (stated for turf generally, not Bermuda).",
+      "sources": [
+       "np_start"
+      ]
+     }
+    ],
+    "st_augustine": [
+     {
+      "text": "St. Augustine sod is more easily converted than Bermuda, using a sod cutter or similar tool. Rake up and remove surface runners.",
+      "sources": [
+       "ss_thunder"
+      ]
+     },
+     {
+      "text": "Not found: a Texas extension timeline for killing St. Augustine before native planting.",
+      "sources": []
+     }
+    ],
+    "more": "Full method steps are already in research/bed-prep.json."
+   },
+   "when_not_to": [
+    {
+     "text": "Next to beds you want to stay tidy: frogfruit is aggressive and horseherb can be weedy.",
+     "sources": [
+      "hcmg_frog",
+      "nc_horse"
+     ]
+    },
+    {
+     "text": "Turfgrass alternatives are suggested for spots under 5 hours of sun; no source rates these for play areas.",
+     "sources": [
+      "wia"
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Seller rate: 1 lb per 340 sq ft and 32 lb per acre",
+   "explanation": "They are two different products of the same page, not a contradiction. 'Lawn and Garden' (1 lb per 340 sq ft, about 128 lb per acre) is a high density rate for faster fill and fewer weeds. 'Open Space' (32 lb per acre, about 0.73 lb per 1,000 sq ft) is an economical rangeland density for larger acreage that takes longer to establish. A homeowner lawn uses the first.",
+   "sources": [
+    "ss_thunder",
+    "ss_sun"
+   ]
+  },
+  {
+   "topic": "Buffalograss lawn rate",
+   "explanation": "Duble 2 to 4 (no water) or 4 to 6 (with water); USDA 3 to 5; seller about 3.3 alone and 2.9 for mixes.",
+   "sources": [
+    "duble",
+    "usda_buf",
+    "ss_buf",
+    "ss_thunder"
+   ]
+  },
+  {
+   "topic": "Sun needed",
+   "explanation": "AgriLife full sun; TPWD 4 to 6 hours.",
+   "sources": [
+    "turfsel",
+    "tpwd_buf"
+   ]
+  },
+  {
+   "topic": "Mowing",
+   "explanation": "From never or once a year to weekly, depending on the look wanted.",
+   "sources": [
+    "turfsel",
+    "duble",
+    "tpwd_buf",
+    "ss_buf"
+   ]
+  },
+  {
+   "topic": "Solarizing time",
+   "explanation": "UC IPM 4 to 6 weeks; Texas A&M sheet 4 weeks (not tested on Bermuda); research/bed-prep.json settles on longer for Bermuda by judgment.",
+   "sources": [
+    "ucipm",
+    "solar"
+   ]
+  }
+ ],
+ "sources": {
+  "duble": {
+   "title": "Buffalo Grass (R. L. Duble)",
+   "publisher": "Texas Cooperative Extension, on plantanswers.com",
+   "url": "https://plantanswers.com/turf/publications/buffalo.html",
+   "area": "Texas",
+   "checked": "2026-12-23",
+   "note": "Undated, older."
+  },
+  "usda_buf": {
+   "title": "Buffalograss Plant Guide",
+   "publisher": "USDA NRCS",
+   "url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_boda2.pdf",
+   "area": "US",
+   "checked": "2026-12-23",
+   "note": "Lawn advice is credited to Colorado State and Missouri."
+  },
+  "turfsel": {
+   "title": "Turfgrass Selection for Texas",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/06/Turfgrass-Selection-for-Texas.pdf",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "tpwd_buf": {
+   "title": "Buffalograss (Wildscapes)",
+   "publisher": "Texas Parks and Wildlife",
+   "url": "https://tpwd.texas.gov/wildlife/wildlife-diversity/wildscapes/buffalograss/",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "ss_thunder": {
+   "title": "Thunder Turf (3-species short grass mix) page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/thunder-turf/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_sun": {
+   "title": "Native Sun Turf (2-species mix) page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/native-sun-turf/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_buf": {
+   "title": "Buffalograss page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/buffalograss/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_grama": {
+   "title": "Blue Grama page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/blue-grama/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_curly": {
+   "title": "Curly Mesquite page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/curly-mesquite/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "usda_grama": {
+   "title": "Blue Grama Plant Guide",
+   "publisher": "USDA NRCS",
+   "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_bogr2.pdf",
+   "area": "US (written in Kansas)",
+   "checked": "2026-12-23"
+  },
+  "usda_curly": {
+   "title": "Curly-mesquite Plant Fact Sheet",
+   "publisher": "USDA NRCS",
+   "url": "https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_hibe.pdf",
+   "area": "US",
+   "checked": "2026-12-23"
+  },
+  "ss_pocket": {
+   "title": "Pocket prairie mix page",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/pocket-prairie-mix/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_trail": {
+   "title": "Short meadow mix page (Native Trail)",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/native-trail-mix/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "ss_howto": {
+   "title": "How to Grow Native Seeds",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/how-to-grow-native-seeds/",
+   "area": "Texas seller",
+   "checked": "2026-12-23"
+  },
+  "txdot": {
+   "title": "Planting wildflowers",
+   "publisher": "Texas Department of Transportation",
+   "url": "https://www.txdot.gov/about/campaigns-outreach/bluebonnets-wildflowers/wildflower-program/planting-wildflowers.html",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "tpwd_wf": {
+   "title": "Spring Into Action by Planting Native Wildflower Seeds in the Fall (2024 news release)",
+   "publisher": "Texas Parks and Wildlife",
+   "url": "https://tpwd.texas.gov/newsmedia/releases/?req=20241016a",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "tfs_wf": {
+   "title": "Wildflower Establishment",
+   "publisher": "Texas A&M Forest Service",
+   "url": "https://tfsweb.tamu.edu/wp-content/uploads/2024/05/Wildflower_Establishment.pdf",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "rock_ann": {
+   "title": "Annuals That Reseed",
+   "publisher": "Rockwall County Master Gardeners",
+   "url": "https://txmg.org/rockwall/annuals-that-reseed/",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "erm_rate": {
+   "title": "Reseeding Natives in South Texas: Planting Techniques and Equipment (ERM-005)",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://climatesmart.tamu.edu/wp-content/uploads/2024/02/ERM-005.pdf",
+   "area": "South Texas, rangeland scale",
+   "checked": "2026-12-23"
+  },
+  "erm_post": {
+   "title": "Reseeding Natives in South Texas: Post-Planting Management (ERM-007)",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://climatesmart.tamu.edu/wp-content/uploads/2024/02/ERM-007.pdf",
+   "area": "South Texas, rangeland scale",
+   "checked": "2026-12-23"
+  },
+  "nc_sedge": {
+   "title": "Carex texensis",
+   "publisher": "NC State Extension",
+   "url": "https://plants.ces.ncsu.edu/plants/carex-texensis/",
+   "area": "Out of state (North Carolina)",
+   "checked": "2026-12-23"
+  },
+  "bbg": {
+   "title": "Sedge Lawns",
+   "publisher": "Brooklyn Botanic Garden",
+   "url": "https://www.bbg.org/article/sedge_lawns",
+   "area": "Out of state (Northeast and California plants)",
+   "checked": "2026-12-23"
+  },
+  "osu_sedge": {
+   "title": "Carex Sedges and Other Alternative Plant Materials for Shaded Lawns",
+   "publisher": "Oklahoma State University Extension",
+   "url": "https://extension.okstate.edu/programs/turfgrass-science/carex-sedges-and-other-alternative-plant-materials-for-shaded-lawns",
+   "area": "Oklahoma",
+   "checked": "2026-12-23"
+  },
+  "wia": {
+   "title": "Landscape Basics: Guide to Gardening in North Texas",
+   "publisher": "Water Is Awesome (Dallas, NTMWD, Tarrant water utilities)",
+   "url": "https://waterisawesome.com/wp-content/uploads/2025/06/Landscape-Basics_Guide-to-Gardening-in-North-Texas.pdf",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_frog": {
+   "title": "Frogfruit",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/frogfruit",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_horse": {
+   "title": "Horseherb",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/horseherb",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "nc_frog": {
+   "title": "Phyla nodiflora",
+   "publisher": "NC State Extension",
+   "url": "https://plants.ces.ncsu.edu/plants/phyla-nodiflora/",
+   "area": "Out of state (North Carolina)",
+   "checked": "2026-12-23"
+  },
+  "nc_horse": {
+   "title": "Calyptocarpus vialis",
+   "publisher": "NC State Extension",
+   "url": "https://plants.ces.ncsu.edu/plants/calyptocarpus-vialis/",
+   "area": "Out of state (North Carolina)",
+   "checked": "2026-12-23"
+  },
+  "hcmg_frog": {
+   "title": "Have you heard of Texas Frog fruit?",
+   "publisher": "Henderson County Master Gardeners",
+   "url": "https://txmg.org/hendersonmg/publicity/have-you-heard-of-texas-frog-fruit/",
+   "area": "East Texas",
+   "checked": "2026-12-23"
+  },
+  "aud_tx": {
+   "title": "Rethinking Your Lawn (Without Overthinking It)",
+   "publisher": "Audubon Texas",
+   "url": "https://www.audubon.org/texas/news/rethinking-your-lawn-without-overthinking-it",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "ucipm": {
+   "title": "Bermudagrass Pest Notes",
+   "publisher": "UC IPM",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/bermudagrass/",
+   "area": "Out of state (California)",
+   "checked": "2026-12-23"
+  },
+  "ucyolo": {
+   "title": "How to Remove a Lawn",
+   "publisher": "UC Cooperative Extension, Yolo County",
+   "url": "https://class.ucanr.edu/sites/default/files/2014-03/187332.pdf",
+   "area": "Out of state (California)",
+   "checked": "2026-12-23"
+  },
+  "okbg": {
+   "title": "Bermudagrass Suppression Methods for Oklahoma Home Gardens",
+   "publisher": "Oklahoma State University Extension",
+   "url": "https://extension.okstate.edu/fact-sheets/bermudagrass-suppression-methods-for-oklahoma-home-gardens.html",
+   "area": "Oklahoma",
+   "checked": "2026-12-23"
+  },
+  "uga": {
+   "title": "Bermudagrass Control in Southern Lawns",
+   "publisher": "University of Georgia Extension",
+   "url": "https://fieldreport.caes.uga.edu/publications/B1393/bermudagrass-control-in-southern-lawns/",
+   "area": "Out of state (Georgia)",
+   "checked": "2026-12-23"
+  },
+  "solar": {
+   "title": "Soil Solarization",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://aggie-horticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2013/09/soil_solarization.pdf",
+   "area": "Texas",
+   "checked": "2026-12-23",
+   "note": "Vegetable beds; does not mention Bermuda."
+  },
+  "roundrock": {
+   "title": "The Water Spot: Changing your landscape",
+   "publisher": "City of Round Rock",
+   "url": "https://www.roundrocktexas.gov/water-spot/2024/08/changing-your-landscape/",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "np_start": {
+   "title": "Start a Native Plant Garden",
+   "publisher": "Native Plant Society of Texas",
+   "url": "https://www.npsot.org/resources/start-a-native-garden/",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  }
+ }
+}

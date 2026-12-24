@@ -1,0 +1,486 @@
+{
+ "rainlily": {
+  "sym": "CODR2",
+  "zones": null,
+  "ground": null,
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "KS",
+   "LA",
+   "MS",
+   "NM",
+   "OK",
+   "TX"
+  ]
+ },
+ "horseherb": {
+  "sym": "CAVI2",
+  "zones": [
+   7,
+   10
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "FL",
+   "GA",
+   "IL",
+   "LA",
+   "MS",
+   "NM",
+   "OK",
+   "SC",
+   "TX"
+  ]
+ },
+ "wildrye": {
+  "sym": "ELVI3",
+  "zones": null,
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "likes",
+  "holds": "holds",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "VA",
+   "VT",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ },
+ "buffalograss": {
+  "sym": "BODA2",
+  "zones": [
+   4,
+   8
+  ],
+  "ground": [
+   "clay",
+   "loam"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "takes",
+  "holds": "holds",
+  "thin": "unknown",
+  "states": [
+   "AR",
+   "AZ",
+   "CO",
+   "GA",
+   "IA",
+   "IL",
+   "KS",
+   "LA",
+   "MN",
+   "MO",
+   "MT",
+   "ND",
+   "NE",
+   "NM",
+   "NV",
+   "OK",
+   "SD",
+   "TX",
+   "UT",
+   "VA",
+   "WI",
+   "WY"
+  ]
+ },
+ "bigbluestem": {
+  "sym": "ANGE",
+  "zones": [
+   4,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "short",
+  "holds": "holds",
+  "thin": "yes",
+  "states": [
+   "AL",
+   "AR",
+   "AZ",
+   "CO",
+   "CT",
+   "DC",
+   "DE",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "MT",
+   "NC",
+   "ND",
+   "NE",
+   "NH",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "SD",
+   "TN",
+   "TX",
+   "UT",
+   "VA",
+   "VT",
+   "WI",
+   "WV",
+   "WY"
+  ]
+ },
+ "blackhaw": {
+  "sym": "VIRU",
+  "zones": [
+   5,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "29",
+   "30",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "FL",
+   "GA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MO",
+   "MS",
+   "NC",
+   "OH",
+   "OK",
+   "SC",
+   "TN",
+   "TX",
+   "VA"
+  ]
+ },
+ "evesnecklace": {
+  "sym": "STAF4",
+  "zones": [
+   7,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "29",
+   "30",
+   "32",
+   "33",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "LA",
+   "OK",
+   "TX"
+  ]
+ },
+ "elbowbush": {
+  "sym": "FOPU2",
+  "zones": null,
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "26",
+   "27",
+   "29",
+   "30",
+   "32"
+  ],
+  "wet": "unknown",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AZ",
+   "CA",
+   "CO",
+   "NM",
+   "NV",
+   "OK",
+   "TX",
+   "UT"
+  ]
+ },
+ "mexbuckeye": {
+  "sym": "UNSP",
+  "zones": [
+   7,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "NM",
+   "TX"
+  ]
+ },
+ "chinquapin": {
+  "sym": "QUMU",
+  "zones": null,
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "29",
+   "30",
+   "31",
+   "32",
+   "35"
+  ],
+  "wet": "no",
+  "holds": "unknown",
+  "thin": "unknown",
+  "states": [
+   "AL",
+   "AR",
+   "CT",
+   "DC",
+   "FL",
+   "GA",
+   "IA",
+   "IL",
+   "IN",
+   "KS",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "MI",
+   "MN",
+   "MO",
+   "MS",
+   "NC",
+   "NE",
+   "NJ",
+   "NM",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "VT",
+   "WI",
+   "WV"
+  ]
+ },
+ "soapberry": {
+  "sym": "SASAD",
+  "zones": [
+   6,
+   9
+  ],
+  "ground": [
+   "clay",
+   "loam",
+   "sand"
+  ],
+  "tx": [
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "wet": "takes",
+  "holds": "unknown",
+  "thin": "yes",
+  "states": [
+   "AR",
+   "AZ",
+   "CO",
+   "KS",
+   "LA",
+   "MO",
+   "NM",
+   "OK",
+   "TX"
+  ]
+ }
+}

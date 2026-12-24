@@ -1,0 +1,1278 @@
+{
+ "generated": "2026-12-23",
+ "about": "Care calendar by plant type, North Texas. 'Not found' means no source opened; 'our judgment' is not sourced. Austin guide lines are Central Texas, so North Texas cuts may run a bit later (our judgment).",
+ "general": {
+  "zones": {
+   "text": "North Texas spans hardiness zones 7b to 8b; most of it is 8a.",
+   "sources": [
+    "wia"
+   ]
+  },
+  "leaves": {
+   "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+   "sources": [
+    "xleaves"
+   ]
+  },
+  "general": [
+   {
+    "text": "Stop routine trimming about August.",
+    "sources": [
+     "prune"
+    ]
+   }
+  ]
+ },
+ "by_type": {
+  "perennial_flowers": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Rule of thumb: plant summer and fall bloomers in spring, and spring bloomers in late summer or fall (Houston guide).",
+     "sources": [
+      "harris"
+     ]
+    },
+    {
+     "text": "Allow time to establish before bloom or cold.",
+     "sources": [
+      "harris"
+     ]
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    },
+    {
+     "text": "One Round Rock city note: after about three weeks new natives survive on minimal watering. Not a schedule; don't stop checking.",
+     "sources": [
+      "roundrock"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "About once a week in summer at most; adjust for rain.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "NPSOT: cut back dead growth in late February or early March; prune woody shrubs in winter while dormant.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Leave dead flower stalks standing over winter. In spring cut them to varying heights of 8 to 24 inches and leave the stubble; new growth hides it and bees nest in it.",
+     "sources": [
+      "xstems"
+     ]
+    },
+    {
+     "text": "Don't cut that stubble during the growing season; it holds nests.",
+     "sources": [
+      "xstems"
+     ]
+    },
+    {
+     "text": "Some Mexican bush sage may be hardier if old stems stay until spring.",
+     "sources": [
+      "rock_per"
+     ]
+    },
+    {
+     "text": "Texas lantana: cut back in winter as wanted to keep in bounds.",
+     "sources": [
+      "aus_lantana"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Leave dead flower stalks standing over winter. In spring cut them to varying heights of 8 to 24 inches and leave the stubble; new growth hides it and bees nest in it.",
+     "sources": [
+      "xstems"
+     ]
+    },
+    {
+     "text": "Don't cut that stubble during the growing season; it holds nests.",
+     "sources": [
+      "xstems"
+     ]
+    },
+    {
+     "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+     "sources": [
+      "xleaves"
+     ]
+    },
+    {
+     "text": "Leave seed heads for birds and leaves for overwintering insects.",
+     "sources": [
+      "np_start"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Keep 2 to 4 inches of cedar or hardwood mulch around trees, shrubs and perennials, thinner near the plant.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "TWDB says 3 to 4 inches. Sources differ.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't mound mulch against stems.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "Test soil before fertilizing. Over-fertilizing weakens plants.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "The Houston AgriLife sheet recommends regular fertilizer for perennial beds and fall removal of dead stems. That is general perennial advice and conflicts with the low input and leave-the-stems advice above.",
+     "sources": [
+      "harris"
+     ]
+    }
+   ]
+  },
+  "reseeding_annuals": {
+   "best_planting_months": [
+    {
+     "text": "Sow spring or fall for most; cool season spring bloomers (poppies, larkspur) only in fall.",
+     "sources": [
+      "rock_ann"
+     ]
+    },
+    {
+     "text": "Native wildflower seed: fall.",
+     "sources": [
+      "tpwd_wf",
+      "txdot"
+     ]
+    },
+    {
+     "text": "Rockwall County wildflower window: October 1 to December 1.",
+     "sources": [
+      "rock_ann"
+     ]
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "After sowing keep moist 4 to 6 weeks (Rockwall). TPWD: moist several days, then every 2 to 3 weeks in long dry winter spells. TxDOT: every three days for about three weeks.",
+     "sources": [
+      "rock_ann",
+      "tpwd_wf",
+      "txdot"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "Not found: a schedule for established reseeding annuals.",
+     "sources": []
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Let all bloom, dry and drop seed before mowing or trimming, typically late June to early July.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Seed heads until seed has dropped; consider leaving dead stems for solitary bees.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "Don't mulch over seed at sowing.",
+     "sources": [
+      "rock_ann"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "No pre-emergent weed killer where you want seedlings.",
+     "sources": [
+      "rock_ann"
+     ]
+    },
+    {
+     "text": "Don't bury seed: about 1/8 inch or less.",
+     "sources": [
+      "tpwd_wf"
+     ]
+    },
+    {
+     "text": "Fertilizing established wildflowers gives leaves instead of blooms.",
+     "sources": [
+      "txdot"
+     ]
+    }
+   ]
+  },
+  "warm_season_grasses": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Seed of warm season native turf: April and May (buffalograss).",
+     "sources": [
+      "duble"
+     ]
+    },
+    {
+     "text": "Not found: an AgriLife planting month for container grown ornamental native grasses.",
+     "sources": []
+    },
+    {
+     "text": "Plant in a well drained spot with sun most of the day.",
+     "sources": [
+      "np_grass"
+     ]
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Established: about once a week in summer at most.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Little bluestem: cut to 6 inches in winter, before new spring growth.",
+     "sources": [
+      "aus_bluestem"
+     ]
+    },
+    {
+     "text": "Gulf muhly: cut back in winter.",
+     "sources": [
+      "aus_muhly"
+     ]
+    },
+    {
+     "text": "Only if it looks untidy: cut to 6 or 8 inches in January. Not needed for the plant.",
+     "sources": [
+      "np_grass"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Leave through fall and into winter; cut just before spring growth (little bluestem).",
+     "sources": [
+      "aus_bluestem"
+     ]
+    },
+    {
+     "text": "Not found: a wildlife specific date for grass clumps.",
+     "sources": []
+    },
+    {
+     "text": "Bluestem, muhly and switchgrass give winter color.",
+     "sources": [
+      "np_grass"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Keep 2 to 4 inches of cedar or hardwood mulch around trees, shrubs and perennials, thinner near the plant.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "TWDB says 3 to 4 inches. Sources differ.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't cut grasses down in fall; wait for winter, before new growth.",
+     "sources": [
+      "aus_bluestem"
+     ]
+    },
+    {
+     "text": "Test soil before fertilizing. Over-fertilizing weakens plants.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "No fertilizer; don't add much water once established; skip costly soil amendments.",
+     "sources": [
+      "np_grass"
+     ]
+    }
+   ]
+  },
+  "cool_season_grasses_and_sedges": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Sedge plugs: spring or fall (out of state advice).",
+     "sources": [
+      "bbg"
+     ]
+    },
+    {
+     "text": "Not found: a North Texas month from extension for inland sea oats or sedges.",
+     "sources": []
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Inland sea oats prefers moist areas.",
+     "sources": [
+      "aus_oats"
+     ]
+    },
+    {
+     "text": "Texas sedge is drought tolerant once established.",
+     "sources": [
+      "nc_sedge"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Inland sea oats: cut back to 4 inches in winter.",
+     "sources": [
+      "aus_oats"
+     ]
+    },
+    {
+     "text": "Sedges: no pruning necessary.",
+     "sources": [
+      "aus_sedge"
+     ]
+    },
+    {
+     "text": "Texas sedge can be mowed high a few times a year if wanted.",
+     "sources": [
+      "nc_sedge"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Seed heads feed birds (sedges).",
+     "sources": [
+      "aus_sedge"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Keep 2 to 4 inches of cedar or hardwood mulch around trees, shrubs and perennials, thinner near the plant.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "TWDB says 3 to 4 inches. Sources differ.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't plant inland sea oats where reseeding will bother you; it reseeds easily.",
+     "sources": [
+      "aus_oats"
+     ]
+    }
+   ]
+  },
+  "shrubs": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Fall, September through December, per AgriLife as relayed by TCEQ.",
+     "sources": [
+      "tceq"
+     ]
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Water thoroughly at planting.",
+     "sources": [
+      "tceq"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "About once a week in summer at most.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "NPSOT says prune woody shrubs in winter; for spring bloomers follow the after-bloom rule below so you keep the flowers (our judgment).",
+     "sources": [
+      "np_start",
+      "prune"
+     ]
+    },
+    {
+     "text": "Spring and winter bloomers: prune after they flower.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Summer flowering shrubs: prune January to February while dormant. Check which group a shrub is in on the chart.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Evergreens: trim any time to hold size.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Stop trimming about August so new growth is not caught by freeze.",
+     "sources": [
+      "prune"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Berrying shrubs fruit on older growth; heavy removal of new growth loses berries.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+     "sources": [
+      "xleaves"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Keep 2 to 4 inches of cedar or hardwood mulch around trees, shrubs and perennials, thinner near the plant.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "TWDB says 3 to 4 inches. Sources differ.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't fertilize at planting; wait until early spring and go light. Don't amend the backfill.",
+     "sources": [
+      "tceq"
+     ]
+    },
+    {
+     "text": "Don't fall or winter prune spring bloomers; you cut off the buds.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Don't shear native shrubs into formal shapes.",
+     "sources": [
+      "prune"
+     ]
+    }
+   ]
+  },
+  "trees": {
+   "best_planting_months": [
+    {
+     "text": "Fall, September through December.",
+     "sources": [
+      "tceq"
+     ]
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "Water for two growing seasons. Without rain: month 1, three times a week; month 2, twice; month 3, once; months 4 to 12, one or two times a month.",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "Use 2 to 4 gallons per inch of trunk diameter, more in summer.",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "The Dallas County blog words months 4 to 12 as once a month; the Forest Service handout says 1 to 2 times. Follow the handout.",
+     "sources": [
+      "dal_water",
+      "tfs_water"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "After year 1 water only without rain.",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "Older trees: once a month if soil is dry at 12 to 18 inches; native trees usually manage on rain except in drought.",
+     "sources": [
+      "dal_water"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Shade trees: prune January to February when dormant.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Winter and spring flowering trees (redbud, mountain laurel): light trim after flowering.",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Oaks: avoid pruning or wounding February through June, and paint every oak wound right away.",
+     "sources": [
+      "tfs_oak"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+     "sources": [
+      "xleaves"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "2 to 3 inches, kept away from the trunk (Forest Service).",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "3 inches, at least 3 feet out, about 3 inches clear of the trunk.",
+     "sources": [
+      "dal_water"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't prune oaks February to June.",
+     "sources": [
+      "tfs_oak"
+     ]
+    },
+    {
+     "text": "Don't pile mulch on the trunk or spray water on it.",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "Don't over-water.",
+     "sources": [
+      "tfs_water"
+     ]
+    },
+    {
+     "text": "No fertilizer at planting.",
+     "sources": [
+      "tceq"
+     ]
+    }
+   ]
+  },
+  "vines": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Not found: a vine specific planting month from a Texas source. Treating woody vines like shrubs (fall) is our judgment.",
+     "sources": []
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "About once a week in summer at most.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Coral honeysuckle and crossvine: prune to direct and control growth.",
+     "sources": [
+      "aus_honey",
+      "aus_cross"
+     ]
+    },
+    {
+     "text": "Spring flowering woody plants: prune after bloom (general rule; wisteria is in the chart).",
+     "sources": [
+      "prune"
+     ]
+    },
+    {
+     "text": "Not found: a Texas pruning month for coral honeysuckle or crossvine.",
+     "sources": []
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Coral honeysuckle fruit feeds birds.",
+     "sources": [
+      "aus_honey"
+     ]
+    },
+    {
+     "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+     "sources": [
+      "xleaves"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Keep 2 to 4 inches of cedar or hardwood mulch around trees, shrubs and perennials, thinner near the plant.",
+     "sources": [
+      "wia"
+     ]
+    },
+    {
+     "text": "TWDB says 3 to 4 inches. Sources differ.",
+     "sources": [
+      "twdb"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Crossvine is a very aggressive climber and attaches to walls; choose the spot with that in mind.",
+     "sources": [
+      "aus_cross"
+     ]
+    }
+   ]
+  },
+  "groundcovers": {
+   "best_planting_months": [
+    {
+     "text": "NPSOT: plan in summer and plant in fall; summer and even late spring are too hot.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Not found: a North Texas month from extension for native groundcovers.",
+     "sources": []
+    }
+   ],
+   "water_first_year": [
+    {
+     "text": "NPSOT: water new plants deeply once or twice a week the first year, especially in dry spells.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Frogfruit: water regularly until established (East Texas).",
+     "sources": [
+      "hcmg_frog"
+     ]
+    },
+    {
+     "text": "New plantings need more frequent watering while roots grow; established plants do well with about once a week in summer, especially mulched.",
+     "sources": [
+      "twdb"
+     ]
+    },
+    {
+     "text": "Water deeply and infrequently. North Texas utilities say no more than twice a week, even in peak summer. Winter watering is rarely needed except in long dry spells.",
+     "sources": [
+      "wia",
+      "twdb"
+     ]
+    }
+   ],
+   "water_later": [
+    {
+     "text": "NPSOT: after establishment water less and less; many natives can live on rain.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Frogfruit: about once a week.",
+     "sources": [
+      "hcmg_frog"
+     ]
+    }
+   ],
+   "cut_back": [
+    {
+     "text": "Frogfruit: cut back to 3 inches in winter; or mow after it flowers.",
+     "sources": [
+      "aus_frog",
+      "hcmg_frog"
+     ]
+    },
+    {
+     "text": "Horseherb: mow as needed.",
+     "sources": [
+      "aus_horse"
+     ]
+    }
+   ],
+   "leave_standing": [
+    {
+     "text": "Frogfruit hosts butterfly caterpillars, so leave part of a patch if you can (the part-patch idea is our judgment).",
+     "sources": [
+      "aus_frog"
+     ]
+    },
+    {
+     "text": "Leave fallen leaves in beds or rake them there; a couple of inches shelters insects. Don't shred them. If you must clean up, wait until late in spring. Thick leaves can kill lawn grass.",
+     "sources": [
+      "xleaves"
+     ]
+    }
+   ],
+   "mulch": [
+    {
+     "text": "NPSOT: 1 to 2 inches of mulch.",
+     "sources": [
+      "np_start"
+     ]
+    },
+    {
+     "text": "Mulch new plugs' bare soil; too much leaf litter smothers horseherb.",
+     "sources": [
+      "nc_horse",
+      "wia"
+     ]
+    }
+   ],
+   "do_not": [
+    {
+     "text": "Don't let thick leaf litter sit on horseherb.",
+     "sources": [
+      "nc_horse"
+     ]
+    },
+    {
+     "text": "Don't overwater horseherb; roots rot.",
+     "sources": [
+      "nc_horse"
+     ]
+    }
+   ]
+  }
+ },
+ "conflicts": [
+  {
+   "topic": "First year watering",
+   "explanation": "NPSOT once or twice a week; Forest Service tree taper starts at three times a week; North Texas utilities cap advice at twice a week. Trees follow the Forest Service.",
+   "sources": [
+    "np_start",
+    "tfs_water",
+    "wia"
+   ]
+  },
+  {
+   "topic": "When to cut back",
+   "explanation": "Xerces: spring, leaving 8 to 24 inch stems. NPSOT: late February or early March. Austin guide: winter. NPSOT grass article: January if at all.",
+   "sources": [
+    "xstems",
+    "np_start",
+    "aus_bluestem",
+    "np_grass"
+   ]
+  },
+  {
+   "topic": "Mulch depth",
+   "explanation": "NPSOT 1 to 2; Forest Service 2 to 3 (trees); Water Is Awesome 2 to 4; TWDB 3 to 4.",
+   "sources": [
+    "np_start",
+    "tfs_water",
+    "wia",
+    "twdb"
+   ]
+  },
+  {
+   "topic": "Fall cleanup and fertilizer for perennials",
+   "explanation": "Houston AgriLife sheet: remove dead stems in fall and fertilize. Xerces: leave stems and leaves. For a native wildlife bed follow Xerces (our judgment).",
+   "sources": [
+    "harris",
+    "xstems",
+    "xleaves"
+   ]
+  },
+  {
+   "topic": "Tree watering months 4 to 12",
+   "explanation": "1 to 2 times a month (Forest Service) vs once a month (Dallas County blog).",
+   "sources": [
+    "tfs_water",
+    "dal_water"
+   ]
+  }
+ ],
+ "sources": {
+  "xstems": {
+   "title": "How to Create Habitat for Stem-Nesting Bees",
+   "publisher": "Xerces Society",
+   "url": "https://xerces.org/sites/default/files/publications/22-005_01_web-press.pdf",
+   "area": "US",
+   "checked": "2026-12-23"
+  },
+  "xleaves": {
+   "title": "Leave the Leaves",
+   "publisher": "Xerces Society",
+   "url": "https://xerces.org/leave-the-leaves",
+   "area": "US",
+   "checked": "2026-12-23"
+  },
+  "wia": {
+   "title": "Landscape Basics: Guide to Gardening in North Texas",
+   "publisher": "Water Is Awesome (Dallas, NTMWD, Tarrant water utilities)",
+   "url": "https://waterisawesome.com/wp-content/uploads/2025/06/Landscape-Basics_Guide-to-Gardening-in-North-Texas.pdf",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "twdb": {
+   "title": "Texas Landscape Water Guide",
+   "publisher": "Texas Water Development Board",
+   "url": "https://www.twdb.texas.gov/publications/brochures/conservation/doc/Texas-Landscape-Water-Guide-2505_eBook.pdf",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "harris": {
+   "title": "Gardening with Perennials in Harris County",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://harris.agrilife.org/files/2025/02/perennials-2025.pdf",
+   "area": "Houston area",
+   "checked": "2026-12-23"
+  },
+  "roundrock": {
+   "title": "The Water Spot: Changing your landscape",
+   "publisher": "City of Round Rock",
+   "url": "https://www.roundrocktexas.gov/water-spot/2024/08/changing-your-landscape/",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "rock_per": {
+   "title": "Perennials for Rockwall County",
+   "publisher": "Rockwall County Master Gardeners",
+   "url": "https://txmg.org/rockwall/perennials/",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_lantana": {
+   "title": "Texas lantana",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/lantana-texas",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "rock_ann": {
+   "title": "Annuals That Reseed",
+   "publisher": "Rockwall County Master Gardeners",
+   "url": "https://txmg.org/rockwall/annuals-that-reseed/",
+   "area": "North Texas",
+   "checked": "2026-12-23"
+  },
+  "tpwd_wf": {
+   "title": "Spring Into Action by Planting Native Wildflower Seeds in the Fall (2024 news release)",
+   "publisher": "Texas Parks and Wildlife",
+   "url": "https://tpwd.texas.gov/newsmedia/releases/?req=20241016a",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "txdot": {
+   "title": "Planting wildflowers",
+   "publisher": "Texas Department of Transportation",
+   "url": "https://www.txdot.gov/about/campaigns-outreach/bluebonnets-wildflowers/wildflower-program/planting-wildflowers.html",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "duble": {
+   "title": "Buffalo Grass (R. L. Duble)",
+   "publisher": "Texas Cooperative Extension, on plantanswers.com",
+   "url": "https://plantanswers.com/turf/publications/buffalo.html",
+   "area": "Texas",
+   "checked": "2026-12-23",
+   "note": "Undated, older."
+  },
+  "aus_bluestem": {
+   "title": "Little bluestem",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/bluestem-little",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_muhly": {
+   "title": "Gulf muhly",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/muhly-gulf",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "bbg": {
+   "title": "Sedge Lawns",
+   "publisher": "Brooklyn Botanic Garden",
+   "url": "https://www.bbg.org/article/sedge_lawns",
+   "area": "Out of state (Northeast and California plants)",
+   "checked": "2026-12-23"
+  },
+  "aus_oats": {
+   "title": "Inland sea oats",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/inland-seaoats",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "nc_sedge": {
+   "title": "Carex texensis",
+   "publisher": "NC State Extension",
+   "url": "https://plants.ces.ncsu.edu/plants/carex-texensis/",
+   "area": "Out of state (North Carolina)",
+   "checked": "2026-12-23"
+  },
+  "aus_sedge": {
+   "title": "Sedges",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/sedges",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "tceq": {
+   "title": "Fall is Ideal for Planting Trees and Shrubs in Texas",
+   "publisher": "TCEQ newsletter relaying AgriLife",
+   "url": "https://content.govdelivery.com/accounts/TXTCEQ/bulletins/11cf412",
+   "area": "Texas",
+   "checked": "2026-12-23",
+   "note": "Secondhand, older."
+  },
+  "prune": {
+   "title": "Pruning with a Purpose (2006)",
+   "publisher": "Texas AgriLife Extension, Travis County",
+   "url": "https://aggie-horticulture.tamu.edu/wp-content/uploads/2013/06/Pruning-with-a-Purpose.pdf",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "tfs_water": {
+   "title": "Watering Newly Planted Trees",
+   "publisher": "Texas A&M Forest Service",
+   "url": "https://tfsweb.tamu.edu/wp-content/uploads/2025/03/Watering-Newly-Planted-Trees.pdf",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "dal_water": {
+   "title": "How to water trees",
+   "publisher": "Dallas County AgriLife blog (Master Gardener author)",
+   "url": "https://www.dallascounty.org/departments/tx-agrilife/blog/smith/2025/how-to-water.php",
+   "area": "Dallas County",
+   "checked": "2026-12-23"
+  },
+  "tfs_oak": {
+   "title": "Prevent the spread of oak wilt in Texas",
+   "publisher": "Texas A&M Forest Service",
+   "url": "https://tfsweb.tamu.edu/prevent-the-spread-of-oak-wilt-in-texas-2/",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_honey": {
+   "title": "Coral honeysuckle",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/honeysuckle-coral",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_cross": {
+   "title": "Crossvine",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/crossvine",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "hcmg_frog": {
+   "title": "Have you heard of Texas Frog fruit?",
+   "publisher": "Henderson County Master Gardeners",
+   "url": "https://txmg.org/hendersonmg/publicity/have-you-heard-of-texas-frog-fruit/",
+   "area": "East Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_frog": {
+   "title": "Frogfruit",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/frogfruit",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "aus_horse": {
+   "title": "Horseherb",
+   "publisher": "City of Austin plant guide",
+   "url": "https://www.austintexas.gov/watershed-protection/plant-guide/horseherb",
+   "area": "Central Texas",
+   "checked": "2026-12-23"
+  },
+  "nc_horse": {
+   "title": "Calyptocarpus vialis",
+   "publisher": "NC State Extension",
+   "url": "https://plants.ces.ncsu.edu/plants/calyptocarpus-vialis/",
+   "area": "Out of state (North Carolina)",
+   "checked": "2026-12-23"
+  },
+  "np_start": {
+   "title": "Start a Native Plant Garden",
+   "publisher": "Native Plant Society of Texas",
+   "url": "https://www.npsot.org/resources/start-a-native-garden/",
+   "area": "Texas",
+   "checked": "2026-12-23"
+  },
+  "np_grass": {
+   "title": "Using native grasses in the landscape",
+   "publisher": "Native Plant Society of Texas",
+   "url": "https://www.npsot.org/posts/using-native-grasses-in-the-landscape/",
+   "area": "Texas",
+   "checked": "2026-12-23",
+   "note": "A member article."
+  }
+ }
+}

@@ -1,0 +1,292 @@
+{
+"app": "yard-map",
+"v": 1,
+"origin": {
+"lat": 32.78,
+"lon": -96.8
+},
+"objs": [
+{
+"type": "house",
+"name": "House",
+"tall": 18,
+"pts": [
+[
+-20,
+-44
+],
+[
+30,
+-44
+],
+[
+30,
+-14
+],
+[
+4,
+-14
+],
+[
+4,
+-6
+],
+[
+-20,
+-6
+]
+]
+},
+{
+"type": "house",
+"name": "Building 2",
+"tall": 18,
+"pts": [
+[
+60,
+-40
+],
+[
+90,
+-40
+],
+[
+90,
+-10
+],
+[
+60,
+-10
+]
+]
+},
+{
+"type": "tree",
+"name": "Live oak",
+"x": -34,
+"y": 44,
+"r": 14,
+"evergreen": true,
+"tall": 28
+},
+{
+"type": "tree",
+"name": "Crape myrtle",
+"x": 34,
+"y": 44,
+"r": 9,
+"tall": 20
+},
+{
+"type": "tree",
+"name": "Cypress",
+"x": 34,
+"y": 70,
+"r": 8,
+"tall": 40
+},
+{
+"type": "tree",
+"name": "Neighbor oak",
+"x": 66,
+"y": 40,
+"r": 16,
+"tall": 35
+},
+{
+"type": "fence",
+"name": "Fence",
+"tall": 6,
+"pts": [
+[
+-50,
+-6
+],
+[
+-50,
+98
+],
+[
+48,
+98
+],
+[
+48,
+-14
+]
+]
+},
+{
+"type": "line",
+"name": "Property line",
+"loop": true,
+"pts": [
+[
+-50,
+-70
+],
+[
+48,
+-70
+],
+[
+48,
+98
+],
+[
+-50,
+98
+]
+]
+},
+{
+"type": "scan",
+"name": "Middle",
+"x": 0,
+"y": 40,
+"sun": 7.5,
+"out": 1,
+"placed": true,
+"key": "Middle",
+"date": "2026-11-20",
+"months": [
+4.5,
+5.5,
+6.5,
+7.5,
+8.5,
+9.5,
+9.5,
+8.5,
+7.5,
+6.5,
+5.5,
+4.5
+]
+},
+{
+"type": "scan",
+"name": "By the house",
+"x": 0,
+"y": 2,
+"sun": 5,
+"out": 1,
+"placed": true,
+"key": "By the house",
+"date": "2026-11-20",
+"months": [
+2,
+3,
+4,
+5,
+6,
+7,
+7,
+6,
+5,
+4,
+3,
+2
+]
+},
+{
+"type": "scan",
+"name": "East side",
+"x": 40,
+"y": 10,
+"sun": 4,
+"out": 1,
+"placed": true,
+"key": "East side",
+"date": "2026-11-20",
+"months": [
+1,
+2,
+3,
+4,
+5,
+6,
+6,
+5,
+4,
+3,
+2,
+1
+]
+},
+{
+"type": "scan",
+"name": "Back fence",
+"x": 0,
+"y": 78,
+"sun": 6,
+"out": 1,
+"placed": true,
+"key": "Back fence",
+"date": "2026-11-20",
+"months": [
+3,
+4,
+5,
+6,
+7,
+8,
+8,
+7,
+6,
+5,
+4,
+3
+]
+},
+{
+"type": "scan",
+"name": "Corner",
+"x": -44,
+"y": 76,
+"sun": 3,
+"out": 1,
+"placed": true,
+"key": "Corner",
+"date": "2026-11-20",
+"months": [
+0,
+1,
+2,
+3,
+4,
+5,
+5,
+4,
+3,
+2,
+1,
+0
+]
+},
+{
+"type": "bed",
+"name": "Bed 1",
+"mulch": 3,
+"soil": 0,
+"pts": [
+[
+-12,
+83
+],
+[
+12,
+83
+],
+[
+12,
+93
+],
+[
+-12,
+93
+]
+]
+}
+]
+}

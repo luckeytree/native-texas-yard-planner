@@ -1,0 +1,958 @@
+{
+ "milkweed": {
+  "wet": "no",
+  "wet_why": "crown can rot in wet, poorly drained soil",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/"
+   ]
+  ],
+  "quote_place": "NC State: diseases note, Resistance To Challenges, Soil Texture"
+ },
+ "coneflower": {
+  "wet": "no",
+  "wet_why": "sources ask for drained soil",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/echinacea-purpurea/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/echinacea-purpurea/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance. NC State: description, Soil Texture"
+ },
+ "susan": {
+  "wet": "no",
+  "wet_why": "doesn't take poorly drained wet soil",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rudbeckia-hirta/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/rudbeckia-hirta/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance and Light Requirement. NC State: description (slope or bank)"
+ },
+ "sage": {
+  "wet": "no",
+  "wet_why": "needs drained soil",
+  "dry_shade": false,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/salvia-farinacea/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/salvia-farinacea/"
+   ]
+  ],
+  "quote_place": "NPSOT: Light Requirement, Maintenance (thin limestone). NC State: description"
+ },
+ "zexmenia": {
+  "wet": "no",
+  "wet_why": "listed only for well drained soil",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/wedelia-acapulcensis-var-hispida/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s) (caliche, limestone)"
+ },
+ "aster": {
+  "wet": "no",
+  "wet_why": "poorly drained clay invites mildew and wilt",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/symphyotrichum-oblongifolium/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/symphyotrichum-oblongifolium/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native habitat. NC State: disease note"
+ },
+ "bluestem": {
+  "wet": "no",
+  "wet_why": "wants well drained ground",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/schizachyrium-scoparium/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/schizachyrium-scoparium/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native habitat. NC State: description, Soil Texture"
+ },
+ "muhly": {
+  "wet": "no",
+  "wet_why": "any soil as long as it drains",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/muhlenbergia-capillaris/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/muhlenbergia-capillaris/"
+   ]
+  ],
+  "quote_place": "NC State: description, Resistance To Challenges (erosion)"
+ },
+ "oats": {
+  "wet": "likes",
+  "wet_why": "grows in moist to wet soil, takes poor drainage",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/chasmanthium-latifolium/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Maintenance (stream erosion), Native habitat (rocky cliffs). NC State: description"
+ },
+ "turkscap": {
+  "wet": "no",
+  "wet_why": "moist is fine but sources say drained",
+  "dry_shade": true,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/malvaviscus-arboreus-var-drummondii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/malvaviscus-arboreus-var-drummondii/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Light Requirement, Native habitat (limestone slopes). NC State: Soil Drainage"
+ },
+ "bluebonnet": {
+  "wet": "no",
+  "wet_why": "poorly drained heavy clay is a problem",
+  "dry_shade": false,
+  "slope": "unknown",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/lupinus-texensis/"
+   ],
+   [
+    "Texas Parks and Wildlife newsletter, March 2013 (PDF)",
+    "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_w7000_1674_03_13.pdf"
+   ]
+  ],
+  "quote_place": "TPWD: planting notes on soils. NPSOT: Light Requirement"
+ },
+ "honeysuckle": {
+  "wet": "no",
+  "wet_why": "wants good drainage",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/lonicera-sempervirens/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/lonicera-sempervirens/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s) (caliche), Maintenance. NC State: Landscape Location (Slope/Bank)"
+ },
+ "beautyberry": {
+  "wet": "short",
+  "wet_why": "wet soil tolerant, grows at swamp edges",
+  "dry_shade": false,
+  "slope": "ok",
+  "thin": "no",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/callicarpa-americana/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (moisture and deep soil), Native habitat. NC State: Resistance To Challenges"
+ },
+ "coralberry": {
+  "wet": "no",
+  "wet_why": "sources ask for drained soil",
+  "dry_shade": true,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/symphoricarpos-orbiculatus/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/symphoricarpos-orbiculatus/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=f730"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (erosion). NC State: description, Soil Texture. Missouri: Tolerate, Uses"
+ },
+ "sumac": {
+  "wet": "no",
+  "wet_why": "not for poorly drained spots",
+  "dry_shade": true,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rhus-aromatica/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/rhus-aromatica/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Maintenance. NC State: description, Resistance To Challenges"
+ },
+ "yaupon": {
+  "wet": "short",
+  "wet_why": "wild yaupon takes wet; dwarf form needs drainage",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ilex-vomitoria/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/ilex-vomitoria-dwarf/"
+   ],
+   [
+    "University of Arkansas Extension",
+    "https://www.uaex.uada.edu/yard-garden/resource-library/plant-database/shrubs/dwarf-yaupon-holly.aspx"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance. NC State dwarf page: Soil Drainage. Arkansas: care answer"
+ },
+ "autumnsage": {
+  "wet": "no",
+  "wet_why": "comes from well drained rocky slopes",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/salvia-greggii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/salvia-greggii/"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat. NC State: description (slopes and banks)"
+ },
+ "cenizo": {
+  "wet": "no",
+  "wet_why": "wet roots lead to root rot",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/leucophyllum-frutescens/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/leucophyllum-frutescens/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=287024"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance. NC State: disease note. Missouri: Culture, native range"
+ },
+ "redyucca": {
+  "wet": "no",
+  "wet_why": "roots rot in damp, heavy soil",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/hesperaloe-parviflora/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/hesperaloe-parviflora/"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat. NC State: Problems, Resistance To Challenges"
+ },
+ "acanthus": {
+  "wet": "no",
+  "wet_why": "best in well drained soil",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/anisacanthus-quadrifidus-var-wrightii/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=275348"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native habitat (rocky banks). Missouri: Tolerate, Culture"
+ },
+ "pigeonberry": {
+  "wet": "unknown",
+  "wet_why": "grows in moist soil; flooding not addressed",
+  "dry_shade": true,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rivina-humilis/"
+   ],
+   [
+    "Henderson County Master Gardeners, Texas A&M AgriLife",
+    "https://txmg.org/hendersonmg/plant-library/pigeonberry/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Light Requirement, Native habitat. Henderson County: Sun and Water"
+ },
+ "lyreleaf": {
+  "wet": "short",
+  "wet_why": "takes periodic flooding",
+  "dry_shade": true,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/salvia-lyrata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/salvia-lyrata/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (dry shade, flooding). NC State: description, Soil Texture"
+ },
+ "sedge": {
+  "wet": "no",
+  "wet_why": "listed for soil that drains",
+  "dry_shade": true,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/carex-planostachys/"
+   ],
+   [
+    "Native Plant Society of Texas, North Texas sedges",
+    "https://www.npsot.org/posts/hardy-and-humble-gems-of-north-texas-native-sedges/"
+   ]
+  ],
+  "quote_place": "NPSOT plant page: Soil Type(s), Maintenance. NPSOT sedge article: erosion control"
+ },
+ "groundsel": {
+  "wet": "short",
+  "wet_why": "likes moisture, in soil that drains",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/packera-obovata/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=292089&isprofile=1&basic=packera+obovata"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native habitat. Missouri: Water, Culture"
+ },
+ "mistflower": {
+  "wet": "no",
+  "wet_why": "root rot in soggy soil",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/conoclinium-dissectum/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (slopes, root rot), Native habitat"
+ },
+ "frogfruit": {
+  "wet": "takes",
+  "wet_why": "flood tolerant and takes poor drainage",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/phyla-nodiflora/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/phyla-nodiflora/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance. NC State: Soil Drainage, Soil Texture"
+ },
+ "penstemon": {
+  "wet": "likes",
+  "wet_why": "wetland plant that takes poor drainage",
+  "dry_shade": false,
+  "slope": "unknown",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/penstemon-tenuis/"
+   ],
+   [
+    "Grayson County Master Gardeners, Texas A&M AgriLife",
+    "https://txmg.org/grayson/gulf-coast-penstemon/"
+   ],
+   [
+    "Karen Beaty, Fine Gardening",
+    "https://www.finegardening.com/article/penstemons-thrive-southern-plains"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native Habitat. Grayson County: Water and Soil. Fine Gardening: Gulf Coast species note"
+ },
+ "cedarsage": {
+  "wet": "no",
+  "wet_why": "crown rots with poor drainage",
+  "dry_shade": true,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/salvia-roemeriana/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/salvia-roemeriana/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance, Native habitat. NC State: Landscape Location (Slope/Bank)"
+ },
+ "winecup": {
+  "wet": "no",
+  "wet_why": "crown rot in wet soil",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/callirhoe-involucrata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/callirhoe-involucrata/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=282616"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat (rocky hills). NC State: diseases. Missouri: Tolerate"
+ },
+ "rockrose": {
+  "wet": "no",
+  "wet_why": "listed for well drained soil",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/pavonia-lasiopetala/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Native habitat (rocky slopes)"
+ },
+ "blackfoot": {
+  "wet": "no",
+  "wet_why": "doesn't like wet feet",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/melampodium-leucanthum/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/melampodium-leucanthum/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance. NC State: Landscape Location (Slope/Bank)"
+ },
+ "fournerve": {
+  "wet": "no",
+  "wet_why": "needs well drained soil",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/tetraneuris-scaposa/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Maintenance, Native habitat"
+ },
+ "sideoats": {
+  "wet": "short",
+  "wet_why": "fairly tolerant of spring flooding",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=g730"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_bocu.pdf"
+   ]
+  ],
+  "quote_place": "USDA plant guide: Erosion Control, Adaptation. Missouri: Tolerate"
+ },
+ "lindheimer": {
+  "wet": "no",
+  "wet_why": "roots rot in wet, packed soil",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/muhlenbergia-lindheimeri/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/muhlenbergia-lindheimeri/"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat. NC State: description, Resistance To Challenges"
+ },
+ "indianblanket": {
+  "wet": "no",
+  "wet_why": "won't live in waterlogged soil",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/gaillardia-pulchella/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/gaillardia-pulchella/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s). NC State: description"
+ },
+ "sunflower": {
+  "wet": "no",
+  "wet_why": "prefers well drained soil",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/helianthus-maximiliani/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_hema2.pdf"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/maximilian-sunflower/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance, Native habitat. USDA plant guide: Erosion control. San Antonio: Soil Types (thin)"
+ },
+ "crossvine": {
+  "wet": "short",
+  "wet_why": "can withstand brief flooding",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/bignonia-capreolata/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_bica.pdf"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance, Native habitat. USDA plant guide: Adaptation"
+ },
+ "passionflower": {
+  "wet": "no",
+  "wet_why": "roots can rot in wet soil, mostly in winter",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_pain6.pdf"
+   ]
+  ],
+  "quote_place": "NC State: diseases note. USDA plant guide: Habitat (rocky slopes)"
+ },
+ "indiangrass": {
+  "wet": "short",
+  "wet_why": "takes poor drainage and occasionally wet soil",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/sorghastrum-nutans/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/sorghastrum-nutans/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Maintenance. NC State: description, Soil Texture"
+ },
+ "switchgrass": {
+  "wet": "short",
+  "wet_why": "takes poor drainage and occasional flooding",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/panicum-virgatum/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/panicum-virgatum/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_pavi2.pdf"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s). NC State: description. USDA plant guide: Erosion Control"
+ },
+ "coreopsis": {
+  "wet": "no",
+  "wet_why": "doesn't tolerate wet feet",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/coreopsis-tinctoria/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277179"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat (moist spots). NC State: description. Missouri: Tolerate"
+ },
+ "liveoak": {
+  "wet": "short",
+  "wet_why": "takes short floods",
+  "dry_shade": false,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/quercus-virginiana/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_quvi.pdf"
+   ],
+   [
+    "Native Plant Society of Texas, escarpment live oak",
+    "https://www.npsot.org/posts/native-plant/quercus-fusiformis/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/escarpment-live-oak/"
+   ]
+  ],
+  "quote_place": "NC State: description. USDA plant guide: Adaptation. NPSOT escarpment live oak: Soil Type(s). San Antonio: description (thin soils)"
+ },
+ "shumard": {
+  "wet": "short",
+  "wet_why": "takes short-term flooding",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "unknown",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/quercus-shumardii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/quercus-shumardii/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_qush.pdf"
+   ],
+   [
+    "Neil Sperry, Shumard red oak",
+    "https://neilsperry.com/2016/11/trees-for-fall-color-shumard-red-oak/"
+   ]
+  ],
+  "quote_place": "NPSOT: Soil Type(s), Maintenance. NC State: description. USDA plant guide: Adaptation. Neil Sperry: native habitat (caliche)"
+ },
+ "buroak": {
+  "wet": "no",
+  "wet_why": "doesn't take flooding in the growing season",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "no",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/quercus-macrocarpa/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_quma2.pdf"
+   ],
+   [
+    "USDA fact sheet (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_quma2.pdf"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (deep soil), Native habitat. USDA plant guide and fact sheet: Adaptation"
+ },
+ "cypress": {
+  "wet": "likes",
+  "wet_why": "native to swamps, takes standing water",
+  "dry_shade": false,
+  "slope": "holds",
+  "thin": "no",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/taxodium-distichum/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/taxodium-distichum/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_tadi2.pdf"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (deep soil or poor drainage). NC State: description, Resistance To Challenges. USDA plant guide: Uses"
+ },
+ "cedarelm": {
+  "wet": "short",
+  "wet_why": "takes poorly drained clay",
+  "dry_shade": false,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ulmus-crassifolia/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/cedar-elm/"
+   ],
+   [
+    "City of Austin",
+    "https://www.austintexas.gov/watershed-protection/plant-guide/elm-cedar"
+   ]
+  ],
+  "quote_place": "NPSOT: Native habitat. San Antonio: description (thin rocky, poorly drained). Austin: comments"
+ },
+ "pecan": {
+  "wet": "short",
+  "wet_why": "takes passing floods, not long ones",
+  "dry_shade": false,
+  "slope": "unknown",
+  "thin": "no",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/carya-illinoinensis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/carya-illinoinensis/"
+   ],
+   [
+    "Texas A&M AgriLife, pecan problems",
+    "https://aggie-horticulture.tamu.edu/fruit-nut/fact-sheets/evaluating-pecan-problems"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_cail2.pdf"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (deep soil). NC State: Soil Drainage. Texas A&M: Poor Soil Drainage. USDA plant guide: Adaptation"
+ },
+ "redbud": {
+  "wet": "no",
+  "wet_why": "doesn't like wet soil",
+  "dry_shade": null,
+  "slope": "ok",
+  "thin": "yes",
+  "cites": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/cercis-canadensis/"
+   ],
+   [
+    "Native Plant Society of Texas, Texas redbud",
+    "https://www.npsot.org/posts/native-plant/cercis-canadensis-var-texensis/"
+   ],
+   [
+    "NC State Extension, Texas redbud",
+    "https://plants.ces.ncsu.edu/plants/cercis-canadensis-subsp-texensis/"
+   ]
+  ],
+  "quote_place": "NC State: description (both pages). NPSOT Texas redbud: Soil Type(s), Native habitat"
+ },
+ "mexplum": {
+  "wet": "no",
+  "wet_why": "needs good drainage",
+  "dry_shade": null,
+  "slope": "unknown",
+  "thin": "no",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/prunus-mexicana/"
+   ],
+   [
+    "Friends of Hagerman National Wildlife Refuge",
+    "https://friendsofhagermannwr.blogspot.com/2017/06/june-plant-of-month-mexican-plum-prunus.html"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance (good drainage, deep soil). Hagerman blog: description"
+ },
+ "possumhaw": {
+  "wet": "short",
+  "wet_why": "takes poor drainage and occasional flooding",
+  "dry_shade": null,
+  "slope": "holds",
+  "thin": "yes",
+  "cites": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ilex-decidua/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/ilex-decidua/"
+   ],
+   [
+    "Native Plant Society of Texas, Boerne",
+    "https://www.npsot.org/posts/possumhaw-ilex-decidua-native-holly-of-texas/"
+   ]
+  ],
+  "quote_place": "NPSOT: Maintenance, Soil Type(s). NC State: description. NPSOT article: stream banks"
+ }
+}

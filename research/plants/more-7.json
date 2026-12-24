@@ -1,0 +1,1827 @@
+{
+ "commonsunflower": {
+  "also": [
+   "Annual sunflower",
+   "Mirasol",
+   "Girasol"
+  ],
+  "habitat": "It grows in open, disturbed places, prairies and roadsides.{1,2}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer sometimes eat the leaves, especially on young plants.{1,2}"
+  },
+  "scent": "The small flowers in the center have a musty smell.{2}",
+  "fruit": "In fall the center fills with flattened seeds that birds take.{2}",
+  "grow": [
+   "Sow seed in spring once the soil warms up, right where you want it.{3}",
+   "On heavy clay that warms slowly, you can start it in pots and plant it out.{3}"
+  ],
+  "look": "Run a finger over a leaf. Short stiff hairs make it feel like sandpaper.{2}",
+  "src": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/helianthus-annuus/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/an_sunflowerx.htm"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_hean3.pdf"
+   ]
+  ]
+ },
+ "wildonion": {
+  "also": [
+   "Meadow garlic",
+   "Wild garlic"
+  ],
+  "habitat": "It grows in open woods, prairies and disturbed ground.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1,2",
+   "butterflies": "1",
+   "hummingbirds": "3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer tend to avoid onions, though they may nibble the early spring leaves.{1,2}"
+  },
+  "scent": "The crushed or mowed leaves smell like onion.{2,3}",
+  "fruit": "It can make small capsules of dark seeds, and often little greenish to reddish bulbs where flowers would be.{2}",
+  "grow": [
+   "Dig up a clump and gently pull the bulbs apart to make more, wearing gloves.{1}",
+   "The little bulbs from the flower head can be planted.{1}"
+  ],
+  "look": "Look at the top of a flower stalk for a thin papery cover that splits open to show the buds or tiny bulbs.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/allium-canadense/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/wild_garlicx.htm"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/allium-canadense/"
+   ]
+  ]
+ },
+ "barbarasbuttons": {
+  "also": [
+   "White Barbara's buttons",
+   "Tufted marshallia"
+  ],
+  "habitat": "It grows in grassland, on rocky slopes and limestone outcrops, and in sandy soil.{1,2,3}",
+  "wildlife": {
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": null,
+  "scent": "The flower heads are fragrant.{1}",
+  "fruit": "Each tiny flower leaves a small, dry, one-seeded fruit.{1}",
+  "grow": [
+   "Let seed ripen on the plant. It can self-sow where conditions suit it.{2}"
+  ],
+  "look": "Look closely at one round head. It's made of many tiny tube-shaped flowers, with no petals ringing the outside.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/marshallia-caespitosa/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277450&isprofile=0&n=1"
+   ],
+   [
+    "University of Texas, Wildflowers of Texas",
+    "https://w3.biosci.utexas.edu/prc/wildflowers/flower/marshallia-caespitosa-var-signata"
+   ]
+  ]
+ },
+ "phlox": {
+  "also": [
+   "Annual phlox",
+   "Pride of Texas"
+  ],
+  "habitat": "It grows in open woods, sandy prairies, roadsides and disturbed ground.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "hummingbirds": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "The flowers are fragrant.{1,2}",
+  "fruit": "The seed pods are small dry capsules that split open when ripe.{2}",
+  "grow": [
+   "Scatter seed in late summer or fall.{3}",
+   "Let some plants drop seed, and you may get new ones next spring.{1,2}"
+  ],
+  "look": "Look into the center of a flower. There's often an eye in a different, lighter color.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/phlox-drummondii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/phlox-drummondii/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/garden-tips-blog/plant/phlox"
+   ]
+  ]
+ },
+ "babyblueeyes": {
+  "also": [
+   "Texas baby blue eyes",
+   "Flannel breeches"
+  ],
+  "habitat": "It grows along woodland edges and openings, often in sandy soil.{1,4}",
+  "wildlife": {
+   "bees": "1,4",
+   "butterflies": "1,4",
+   "moths": "1,4"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "The fruit is a small seed capsule.{1}",
+  "grow": [
+   "Give it a shady spot if you want to grow it at home.{3}",
+   "Hold the mower through winter so the young plants can grow.{3}"
+  ],
+  "look": "Look at the middle of a flower. The color can run from sky blue to lavender, but the center is always pale.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/nemophila-phacelioides/"
+   ],
+   [
+    "University of Texas, Wildflowers of Texas",
+    "https://w3.biosci.utexas.edu/prc/wildflowers/flower/nemophila-phacelioides"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/baby-blue-eyes"
+   ],
+   [
+    "US Geological Survey, Plants of Louisiana",
+    "https://warcapps.usgs.gov/PlantID/Species/Details/2675"
+   ]
+  ]
+ },
+ "bluecurls": {
+  "also": [
+   "Spike phacelia"
+  ],
+  "habitat": "It grows in prairies, meadows, woodland edges and ditches, often in gravelly or sandy soil.{1,3}",
+  "wildlife": {
+   "bees": "1",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "The fruit is a small seed capsule.{1}",
+  "grow": [
+   "Sow seed where you want it in late winter or early spring, cover it lightly and keep it damp until it sprouts.{1}",
+   "Or let plants drop their own seed.{1}"
+  ],
+  "look": "Watch a flower cluster over a few weeks. It starts as a tight coil and unwinds as the buds open.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/phacelia-congesta/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/blue-curls"
+   ],
+   [
+    "University of Texas, Wildflowers of Texas",
+    "https://w3.biosci.utexas.edu/prc/wildflowers/flower/phacelia-congesta"
+   ]
+  ]
+ },
+ "goldenwave": {
+  "also": [
+   "Golden-mane coreopsis",
+   "Goldenmane tickseed",
+   "Dye flower"
+  ],
+  "habitat": "It grows in prairies, meadows, pastures and roadsides, often on sandy or limestone soil.{1,2,3}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "The flowers leave small, dry, one-seeded fruits.{1}",
+  "grow": [
+   "Sow in late summer or early fall on firm soil, no deeper than about 1/8 inch.{2}",
+   "Keep a fall sowing watered while it sprouts.{2}"
+  ],
+  "look": "Look at where each yellow ray meets the center. There's a dark red spot there, bold on some flowers and faint on others.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/coreopsis-basalis/"
+   ],
+   [
+    "University of Florida Extension (PDF)",
+    "https://edis.ifas.ufl.edu/publication/EP139/pdf"
+   ],
+   [
+    "University of Texas, Wildflowers of Texas",
+    "https://w3.biosci.utexas.edu/prc/wildflowers/flower/coreopsis-basalis"
+   ]
+  ]
+ },
+ "narrowconeflower": {
+  "also": [
+   "Black Samson",
+   "Narrowleaf purple coneflower"
+  ],
+  "habitat": "It grows on open, rocky prairies and plains, and along woodland edges.{1,2}",
+  "wildlife": {
+   "birds": "3",
+   "bees": "1,3",
+   "butterflies": "1,3",
+   "caterpillars": "3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{3}"
+  },
+  "scent": null,
+  "fruit": "The center cone ripens into small, dark, four-sided seeds that birds like.{2,3}",
+  "grow": [
+   "Sow seed outdoors in fall or early winter and barely cover it. It needs a long cold spell to sprout.{2}",
+   "Or chill the seed in damp material in the refrigerator for two to four months, then sow.{1,2}"
+  ],
+  "look": "Feel a stem or a leaf. Both are covered in rough hairs.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/echinacea-angustifolia/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_ecan2.pdf"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/echinacea-angustifolia/"
+   ]
+  ]
+ },
+ "scarletpea": {
+  "also": [
+   "Texas indigo",
+   "Coastal indigo",
+   "Western indigo"
+  ],
+  "habitat": "It grows on rocky or sandy prairies, dunes, stream valleys and roadsides.{1,2}",
+  "wildlife": {
+   "butterflies": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "often",
+   "text": "Deer like to eat it, so expect browsing.{2,3}"
+  },
+  "scent": null,
+  "fruit": "The pods are slim, four-sided, light brown and about an inch long, with a few hard seeds.{4}",
+  "grow": [
+   "Collect seed in late summer or fall, when the pods turn brown.{1}",
+   "Sow in early spring. Nicking the hard seed coat can help it sprout.{3}"
+  ],
+  "look": "Look at the top petal of a flower for the pair of cream patches at its base.{4}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/indigofera-miniata/"
+   ],
+   [
+    "US Geological Survey, Plants of Louisiana",
+    "https://warcapps.usgs.gov/PlantID/Species/Details/625"
+   ],
+   [
+    "USDA fact sheet, western indigo (PDF, archived)",
+    "https://webarchive.library.unt.edu/eot2008/20090115175159id_/http://www.plant-materials.nrcs.usda.gov/pubs/txpmcfs6494.pdf"
+   ],
+   [
+    "University of Texas, Vascular Plants of Williamson County (PDF)",
+    "https://w3.biosci.utexas.edu/prc/K12/pdf/Indigofera%20miniata%20miniata"
+   ]
+  ]
+ },
+ "snakeherb": {
+  "also": [
+   "Polkadots",
+   "Narrowleaf dyschoriste"
+  ],
+  "habitat": "It grows on rocky, grassy slopes and silty flats.{1}",
+  "wildlife": {
+   "butterflies": "1,2"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "The seed capsule stays mostly hidden inside the dried base of the flower.{3}",
+  "grow": [
+   "It spreads on its own by underground runners, so give a few plants time to fill in.{1}"
+  ],
+  "look": "Look into the throat of a flower for deep purple blotches on the lower lip.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/dyschoriste-linearis/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/snakeherb"
+   ],
+   [
+    "University of Texas, Vascular Plants of Williamson County",
+    "https://w3.biosci.utexas.edu/prc/K12/pages/Dyschoriste%20linearis.html"
+   ]
+  ]
+ },
+ "hibiscus": {
+  "also": [
+   "Halberd-leaved rose mallow",
+   "Scarlet rose mallow"
+  ],
+  "habitat": "It grows in marshes, swamps, low ground along rivers and pond edges.{1,3}",
+  "wildlife": {
+   "bees": "1,3",
+   "birds": "1",
+   "butterflies": "1,2",
+   "hummingbirds": "1,2",
+   "moths": "1",
+   "caterpillars": "1,2,3"
+  },
+  "deer": {
+   "level": "often",
+   "text": "Deer readily eat the leaves.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Large, finely hairy seeds ripen in capsules from August to October, and water carries them off.{2}",
+  "grow": [
+   "Soak the seeds in water for 12 to 24 hours before you sow them, about 1/4 inch deep.{1}",
+   "Keep the soil moist. A young plant may not send up a flower stalk until its second year.{1}"
+  ],
+  "look": "Look at a three-pointed leaf. The long middle point and two short side points make the shape of an old spear called a halberd, which is where the name comes from.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/hibiscus-laevis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/hibiscus-laevis/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://illinoiswildflowers.info/wetland/plants/halberd_mallow.htm"
+   ]
+  ]
+ },
+ "bluemistflower": {
+  "also": [
+   "Wild ageratum",
+   "Hardy ageratum"
+  ],
+  "habitat": "It grows at woodland edges, on stream banks and in wet meadows.{1}",
+  "wildlife": {
+   "bees": "1,3",
+   "birds": "1,2",
+   "butterflies": "1,2,3",
+   "moths": "3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone because the leaves are bitter.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Each flower head turns into small dry seeds with tufts of hair that ride the wind.{3}",
+  "grow": [
+   "Divide a clump in early spring.{2}",
+   "Stand a 4 to 6 inch stem cutting in water until it roots.{1}",
+   "Chill seed for three weeks or more, then press it onto moist soil without covering it.{1}"
+  ],
+  "look": "Look closely at one puff. Fine threads with forked tips stick out of each tiny flower, which makes the whole cluster look fuzzy.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/conoclinium-coelestinum/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/conoclinium-coelestinum/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://illinoiswildflowers.info/wetland/plants/mistflower.htm"
+   ]
+  ]
+ },
+ "texasaster": {
+  "also": [
+   "Drummond's aster"
+  ],
+  "habitat": "It grows in open woods, woodland edges and bottomlands.{1,2}",
+  "wildlife": {
+   "bees": "1,2",
+   "birds": "1,2",
+   "butterflies": "1,2",
+   "moths": "2",
+   "caterpillars": "2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may eat the leaves.{2}"
+  },
+  "scent": null,
+  "fruit": "Small brown seeds with tufts of white hair follow the flowers, and the wind carries them.{2}",
+  "grow": [
+   "Sow seed in pots, cover it thinly and keep it moist but not soggy.{1}",
+   "Move young plants out once they have two sets of true leaves.{1}"
+  ],
+  "look": "Look at the center of a flower. The tiny tubes there start out cream to yellow and turn reddish purple with age.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/symphyotrichum-drummondii/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://illinoiswildflowers.info/woodland/plants/drum_aster.html"
+   ]
+  ]
+ },
+ "gaura": {
+  "also": [
+   "Lindheimer's beeblossom",
+   "White gaura"
+  ],
+  "habitat": "It grows in prairies, pinelands and along pond edges.{1,2}",
+  "wildlife": {
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "hummingbirds": "1,2",
+   "moths": "1,2",
+   "caterpillars": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "Some people say the smell is like cat pee.{1}",
+  "fruit": "Small nut-like fruits turn from green to gray-brown, with reddish brown seeds inside.{2}",
+  "grow": [
+   "Root a cutting from a firm green stem low on the plant, and keep it moist and out of the sun and wind.{1}",
+   "You can also sow seed or divide a plant.{2}"
+  ],
+  "look": "Visit in the morning, when new flowers open. Look for the long threads hanging out below the four petals.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/oenothera-lindheimeri/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/oenothera-lindheimeri/"
+   ]
+  ]
+ },
+ "prairieblazingstar": {
+  "also": [
+   "Prairie gayfeather",
+   "Kansas gayfeather",
+   "Cat-tail blazing star"
+  ],
+  "habitat": "It grows in moist to dry prairies, open woods and on bluffs.{1,5}",
+  "wildlife": {
+   "bees": "1,3",
+   "birds": "2,4",
+   "butterflies": "1,3,4",
+   "hummingbirds": "2",
+   "moths": "3,4",
+   "caterpillars": "3,4"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may eat it.{3,4}"
+  },
+  "scent": null,
+  "fruit": "Small dry seeds with light brown tufts follow the flowers and blow away on the wind.{2,3}",
+  "grow": [
+   "Collect seed once the whole spike turns fluffy and tan.{1}",
+   "Chill the seed in damp material for 8 to 12 weeks, then sow it shallow.{5}",
+   "Divide a clump in spring or fall, with roots on every piece.{1}"
+  ],
+  "look": "Look at the little scales under each flower head. Their tips curl sharply backward, which most other blazing stars don't do.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/liatris-pycnostachya/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/liatris-pycnostachya/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://illinoiswildflowers.info/prairie/plantx/pr_blazingstarx.htm"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/prairie-blazing-star-prairie-gayfeather"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_lipy.pdf"
+   ]
+  ]
+ },
+ "giantspiderwort": {
+  "also": [],
+  "habitat": "It grows in prairies, meadows, woodland edges, rocky limestone ground and roadsides.{1}",
+  "wildlife": {
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer eat it.{1}"
+  },
+  "scent": null,
+  "fruit": "Small hairy capsules turn brown and split into three parts to drop their seeds.{2}",
+  "grow": [
+   "Divide a clump, or root stem cuttings. Spiderworts root easily where leaves join the stem.{3}"
+  ],
+  "look": "Look in the middle of a fresh flower for the tufts of violet hairs on the thin stalks that hold the yellow tips.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/tradescantia-gigantea/"
+   ],
+   [
+    "University of Texas, Plants of Williamson County (PDF)",
+    "https://w3.biosci.utexas.edu/prc/K12/pdf/Tradescantia%20gigantea"
+   ],
+   [
+    "NC State Extension, spiderworts",
+    "https://plants.ces.ncsu.edu/plants/tradescantia/"
+   ]
+  ]
+ },
+ "giantrainlily": {
+  "also": [
+   "Prairie lily",
+   "Prairie rain lily",
+   "Hill Country rain lily"
+  ],
+  "habitat": "It grows in prairies, open woods, roadsides and hillsides.{1,3}",
+  "wildlife": {
+   "bees": "1,2",
+   "butterflies": "1,2"
+  },
+  "deer": null,
+  "scent": "The flowers are lightly sweet-scented.{1,3}",
+  "fruit": "A three-lobed capsule full of seeds follows each flower.{1,2}",
+  "grow": [
+   "Plant bulbs 2 inches deep.{1,2}",
+   "It also spreads on its own by side bulbs and seed.{1,3}"
+  ],
+  "look": "Catch a flower the evening it opens, then check it again the next day. It starts white and turns a silky pink.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/zephyranthes-drummondii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/zephyranthes-drummondii/"
+   ],
+   [
+    "Texas A&M AgriLife, Plants of Texas Rangelands",
+    "https://rangeplants.tamu.edu/plant/rainlily/"
+   ]
+  ]
+ },
+ "heartskullcap": {
+  "also": [
+   "Heartleaf skullcap"
+  ],
+  "habitat": "It grows in open woods, on brushy slopes and along roads.{1}",
+  "wildlife": {
+   "bees": "2",
+   "butterflies": "1,3",
+   "hummingbirds": "1,3",
+   "moths": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave the bitter leaves alone.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Each small seed case has two halves. The top one falls off to release the seeds and the scoop-shaped bottom stays on the plant.{2}",
+  "grow": [
+   "Press seed onto moist potting mix without burying it, and keep it out of harsh sun.{1}",
+   "Root a 4 to 6 inch stem cutting in moist potting mix.{1}"
+  ],
+  "look": "Roll a stem between your fingers. It's square and covered in whitish hairs.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/scutellaria-ovata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/scutellaria-ovata/"
+   ],
+   [
+    "Victoria County Master Gardeners (PDF)",
+    "https://txmg.org/victoria/files/2023/06/2023.06.16-Skullcap-C.-Neumeyer.pdf"
+   ]
+  ]
+ },
+ "bushyskullcap": {
+  "also": [
+   "Wright's skullcap"
+  ],
+  "habitat": "It grows in prairies, on bluffs and in open woods.{1}",
+  "wildlife": {
+   "bees": "1,2",
+   "butterflies": "1",
+   "hummingbirds": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Each flower leaves small nutlets, which are dry one-seeded fruits.{1}",
+  "grow": [
+   "Let it seed. Seedlings 3 to 4 inches tall can be moved to a new spot.{2}"
+  ],
+  "look": "Look where the upper leaves join the stem for the small two-lipped flowers.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/scutellaria-wrightii/"
+   ],
+   [
+    "Victoria County Master Gardeners (PDF)",
+    "https://txmg.org/victoria/files/2023/06/2023.06.16-Skullcap-C.-Neumeyer.pdf"
+   ]
+  ]
+ },
+ "chocolatedaisy": {
+  "also": [
+   "Chocolate flower",
+   "Lyreleaf greeneyes"
+  ],
+  "habitat": "It grows on plains, mesas, roadsides and dry grassland.{1,2}",
+  "wildlife": {
+   "bees": "2",
+   "birds": "2",
+   "butterflies": "2",
+   "hummingbirds": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may or may not leave it alone.{1,2}"
+  },
+  "scent": "The flowers really do smell like chocolate, most on warm days.{1,2}",
+  "fruit": "When the yellow rays drop, a flat green disk stays behind, holding flat, single-seeded fruits.{2}",
+  "grow": [
+   "Sow seed after the last frost in a sunny spot with sharp drainage, cover it lightly and keep it moist, not soggy.{1}",
+   "Don't try to divide it. The long taproot gets damaged.{1,2}"
+  ],
+  "look": "Turn a flower over and look for the red to maroon veins on the underside of the yellow petals.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/berlandiera-lyrata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/berlandiera-lyrata/"
+   ]
+  ]
+ },
+ "columbine": {
+  "also": [
+   "Eastern red columbine",
+   "Wild columbine"
+  ],
+  "habitat": "It grows in rocky open woods, wooded slopes, bluffs and cliffs.{1}",
+  "wildlife": {
+   "birds": "3",
+   "hummingbirds": "1,3",
+   "bees": "1,3",
+   "butterflies": "2,3",
+   "moths": "2,3",
+   "caterpillars": "1,3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone, though they sometimes browse it.{4,5}"
+  },
+  "scent": null,
+  "fruit": "Clusters of five beaked pods follow the flowers and split open to show shiny black seeds.{1,4}",
+  "grow": [
+   "Collect seed when it turns black in the pods.{5}",
+   "Keep seed cold and moist for 3 to 4 weeks, then sow it outdoors in spring.{3}",
+   "Or sow fresh seed outdoors in fall.{3}"
+  ],
+  "look": "Peek behind a nodding flower at the five long, hollow spurs that hold the nectar.{1}",
+  "src": [
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/woodland/plants/wild_columbine.htm"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/columbine"
+   ],
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/aquilegia-canadensis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/"
+   ],
+   [
+    "USDA NRCS plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_aqca.pdf"
+   ]
+  ]
+ },
+ "riverfern": {
+  "also": [
+   "Southern shield fern",
+   "Kunth's maiden fern"
+  ],
+  "habitat": "It grows in swamps, canyons, along stream banks, in low woods and on dripping limestone.{1}",
+  "wildlife": {},
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "No flowers or fruit. It makes spores, tiny specks that do the job of seeds.{1,2}",
+  "grow": [
+   "Divide a clump in spring. Gently pull apart the underground stems, keeping roots and fronds on each piece.{1}",
+   "Set each piece with its crown, where the fronds come out, level with the soil, then water and mulch.{1}"
+  ],
+  "look": "Turn a frond over and look for two rows of small, kidney-shaped spore dots along the middle of each leaflet.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/thelypteris-kunthii/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/thelypteris-kunthii/"
+   ]
+  ]
+ },
+ "ponyfoot": {
+  "also": [
+   "Silver ponysfoot",
+   "Silver nickel vine"
+  ],
+  "habitat": "It grows in deserts, on rocky outcrops, in canyons and on south-facing slopes.{1}",
+  "wildlife": {
+   "birds": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Small two-part seed pods follow the flowers.{1}",
+  "grow": [
+   "Cut off a piece of stem that has rooted and move it to a new spot.{3}",
+   "You can also grow it from seed.{3}"
+  ],
+  "look": "Look closely at one small rounded leaf and find the fine hairs on it.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/dichondra-argentea/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/silver-ponyfoot/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=259475"
+   ]
+  ]
+ },
+ "chilepequin": {
+  "also": [
+   "Chile petin",
+   "Chiltepin",
+   "Bird pepper"
+  ],
+  "habitat": "It grows on river ledges, along dry creek beds and in thickets and groves.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Tiny round or oval peppers turn from green to bright red from late spring into fall.{1,2}",
+  "grow": [
+   "Start seed indoors 6 to 8 weeks before the last frost.{1}",
+   "Keep the soil warm and moist until it sprouts, then move the seedlings out.{1}"
+  ],
+  "look": "Follow a branch with your eyes and notice how it zigzags.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/capsicum-annuum/"
+   ],
+   [
+    "Master Gardeners, in the Odessa American",
+    "https://www.oaoa.com/local-news/master-gardeners-spice-things-up-with-native-peppers/"
+   ]
+  ]
+ },
+ "wildpoinsettia": {
+  "also": [
+   "Fire on the mountain",
+   "Painted leaf"
+  ],
+  "habitat": "It grows on roadsides, creek banks, fields, dunes and bottomland woods.{1}",
+  "wildlife": {
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "moths": "2",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Small three-lobed pods turn brown and pop open to scatter seed in summer and fall.{2}",
+  "grow": [
+   "Seed sprouts in spring, and the plant sows itself freely.{1,2}",
+   "It can also be grown from stem cuttings. Wear gloves for the sap.{2}"
+  ],
+  "look": "Look at the top leaves, which seem to have been painted by hand. No need to touch.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/euphorbia-cyathophora/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/euphorbia-cyathophora/"
+   ]
+  ]
+ },
+ "goldeneye": {
+  "also": [
+   "Toothleaf goldeneye",
+   "Sunflower goldeneye",
+   "Chimalacate"
+  ],
+  "habitat": "It grows in grassland, prairies, meadows and at the edges of woods.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1",
+   "butterflies": "1,2",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Small dry seeds follow the flowers and feed finches into winter.{1}",
+  "grow": [
+   "Sow seed in fall or early spring.{1}",
+   "Root a stem cutting in well-drained potting soil, kept moist.{1}"
+  ],
+  "look": "Feel a leaf. It's rough with stiff hairs and toothed around the edge.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/viguiera-dentata/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/plateau-goldeneye/"
+   ]
+  ]
+ },
+ "greeneyes": {
+  "also": [
+   "Green eyes"
+  ],
+  "habitat": "It grows in open woods, glades and thickets on dry, rocky or sandy ground.{1}",
+  "wildlife": {
+   "bees": "2",
+   "butterflies": "2"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "After the petals drop, stiff green cups stay behind holding the small dry seeds.{1,2}",
+  "grow": [
+   "Collect seed once the heads turn brown and dry.{2}",
+   "Sow it under a thin layer of soil and keep it moist.{2}",
+   "Divide a clump in early spring, before new growth starts.{2}"
+  ],
+  "look": "Find a flower that has lost its petals and look at the round green \"eye\" left in its cup.{1}",
+  "src": [
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277406"
+   ],
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/berlandiera-betonicifolia/"
+   ]
+  ]
+ },
+ "boneset": {
+  "also": [
+   "White mistflower",
+   "Fragrant mistflower"
+  ],
+  "habitat": "It grows on rocky hillsides, limestone ledges and in oak and juniper woods.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "hummingbirds": "1,2",
+   "butterflies": "1,2",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "The white flowers are very fragrant.{1,3}",
+  "fruit": "Small dry seeds with tufts of fine hairs follow the flowers.{1}",
+  "grow": [
+   "Collect seed in late fall, then scatter it on top of the soil in spring.{3}",
+   "Root cuttings taken in summer.{3}"
+  ],
+  "look": "On a warm fall day, lean in to smell the fuzzy white clusters and see who else is visiting.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ageratina-havanensis/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/plants/white-mistflower/"
+   ],
+   [
+    "Texas Discovery Gardens, in Neil Sperry's Gardens",
+    "https://neilsperry.com/2007/10/texas-natives-october-2007-122"
+   ]
+  ]
+ },
+ "lizardtail": {
+  "also": [
+   "Water dragon"
+  ],
+  "habitat": "It grows in shallow water at the edges of ponds, streams and swamps.{1}",
+  "wildlife": {
+   "birds": "1",
+   "caterpillars": "1,3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "The flowers are fragrant.{1,3} Crushed leaves have a pleasant smell, like citrus or sassafras.{1,2}",
+  "fruit": "Small warty seed clusters turn from green to brown in late summer and fall.{2}",
+  "grow": [
+   "Divide off side shoots and plant them in wet soil.{1}",
+   "It can also be grown from seed or root divisions.{2}"
+  ],
+  "look": "Look at a flower spike. It opens from the bottom up, and the tip nods over like its namesake.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/saururus-cernuus/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/saururus-cernuus/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/wetland/plants/lizard_tail.htm"
+   ]
+  ]
+ },
+ "dewberry": {
+  "also": [
+   "Dewberry"
+  ],
+  "habitat": "It grows along roadsides, fencerows, stream banks and in thickets and swampy ground.{1,2}",
+  "wildlife": {
+   "birds": "1,3",
+   "bees": "1,3",
+   "butterflies": "3"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer browse the leaves, though they don't favor it heavily.{3}"
+  },
+  "scent": null,
+  "fruit": "Small clustered fruit ripens to black in spring and early summer.{2,3}",
+  "grow": [
+   "Plants form on their own where stem tips touch the soil. Dig one up once it has rooted.{2}",
+   "Seed needs a spell of cold before it will sprout. Sow it in early fall.{1}"
+  ],
+  "look": "Without touching, look along a stem for red bristles with tiny beads on their tips, mixed with curved prickles.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rubus-trivialis/"
+   ],
+   [
+    "Texas A&M AgriLife, southern dewberry",
+    "https://rangeplants.tamu.edu/plant/southern-dewberry/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/rubus-trivialis/"
+   ]
+  ]
+ },
+ "texasgrama": {
+  "also": [
+   "Bell grama"
+  ],
+  "habitat": "It grows on dry plains, rocky hills, grasslands, open woods and roadsides.{2}",
+  "wildlife": {
+   "birds": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Bell-shaped seeds, purplish outside, dry to a wheat color.{1}",
+  "grow": [],
+  "look": "Look along a stem for the six to eight little spikes, often all on one side, with purplish seeds that dry to a wheat color.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/bouteloua-rigidiseta/"
+   ],
+   [
+    "Texas A&M AgriLife, Plants of Texas Rangelands: Texas grama",
+    "https://rangeplants.tamu.edu/plant/texas-grama/"
+   ]
+  ]
+ },
+ "texasbluegrass": {
+  "also": [],
+  "habitat": "It grows on prairies and in open woods, often under trees and along roadsides.{2}",
+  "wildlife": {
+   "birds": "1",
+   "butterflies": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": null,
+  "grow": [
+   "Seeds made in spring sprout in fall, so fall is the time to sow.{3}",
+   "It also spreads itself by runners.{3}"
+  ],
+  "look": "In spring, compare the seed heads. Some clumps have soft, fuzzy ones and others have smooth ones.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/poa-arachnifera/"
+   ],
+   [
+    "Texas A&M AgriLife, Plants of Texas Rangelands: Texas bluegrass",
+    "https://rangeplants.tamu.edu/plant/texas-bluegrass/"
+   ],
+   [
+    "USDA fact sheet (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_poar.pdf"
+   ]
+  ]
+ },
+ "creeksedge": {
+  "also": [
+   "Common wood sedge",
+   "Eastern woodland sedge",
+   "Common woodland sedge"
+  ],
+  "habitat": "It grows in moist woods and on creek and river terraces.{1}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{1,3}"
+  },
+  "scent": null,
+  "fruit": null,
+  "grow": [],
+  "look": "Look low on a flowering stem. It has three sharp sides.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/carex-blanda/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/grasses/plants/cm_wdsedge.htm"
+   ],
+   [
+    "Chicago Botanic Garden",
+    "https://www.chicagobotanic.org/plant-information/plant-finder/carex-blanda-common-wood-sedge"
+   ]
+  ]
+ },
+ "hairygrama": {
+  "also": [
+   "Eyelash grass"
+  ],
+  "habitat": "It grows on rocky hills and plains with soil that drains.{2}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "One to four small comb-like spikes on a stalk, purplish before they ripen.{4}",
+  "grow": [
+   "It grows from seed and from short runners.{4}"
+  ],
+  "look": "Find a seed head and look at its tip. A stiff little point sticks out past the last seed.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/bouteloua-hirsuta/"
+   ],
+   [
+    "Texas A&M AgriLife, Plants of Texas Rangelands: Hairy grama",
+    "https://rangeplants.tamu.edu/plant/hairy-grama/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/hairy-grama"
+   ],
+   [
+    "USDA fact sheet (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/factsheet/pdf/fs_bohi2.pdf"
+   ]
+  ]
+ },
+ "bluegrama": {
+  "also": [
+   "Mosquito grass"
+  ],
+  "habitat": "It grows on dry prairies, sand hills and open rocky slopes.{1}",
+  "wildlife": {
+   "birds": "1,4",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{3}"
+  },
+  "scent": null,
+  "fruit": "One to four curved, one-sided spikes that turn tan.{2}",
+  "grow": [
+   "Sow seed in late fall, winter or early spring, no deeper than a quarter inch.{1}"
+  ],
+  "look": "Look for the seed heads that hang flat off one side of the stalk and curl like an eyebrow as they age.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/bouteloua-gracilis/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/blue-grama"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System: Blue grama",
+    "https://www.gardenstylesanantonio.com/plants/blue-grama/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
+   ]
+  ]
+ },
+ "feathergrass": {
+  "also": [
+   "Finestem needlegrass",
+   "Ponytail grass",
+   "Texas tussock",
+   "Mexican wiregrass"
+  ],
+  "habitat": "It grows on rocky slopes and open grasslands in far West Texas and Mexico.{1,2}",
+  "wildlife": {
+   "birds": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Feathery seed heads with thin bristles, blond when ripe in late spring.{1,3}",
+  "grow": [
+   "Collect seed in May or June, when it's blond and pulls away easily.{1}",
+   "Scatter it on prepared soil in late fall or winter and rake it in lightly.{1}"
+  ],
+  "look": "Watch it in a light wind. The thread-thin leaves ripple long before anything else moves.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/nassella-tenuissima/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System: Mexican feathergrass",
+    "https://www.gardenstylesanantonio.com/plants/mexican-feathergrass/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/nassella-tenuissima/"
+   ]
+  ]
+ },
+ "purpletop": {
+  "also": [
+   "Grease grass",
+   "Purpletop tridens"
+  ],
+  "habitat": "It grows in open woods, old fields and roadsides, often in shady, sandy spots.{1,3,4}",
+  "wildlife": {
+   "birds": "1,2",
+   "butterflies": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may eat the young growth.{1}"
+  },
+  "scent": null,
+  "fruit": "Open, drooping sprays of purple spikelets that fade to tan or gray.{3}",
+  "grow": [
+   "Sow seed in fall, or in late winter and spring.{5}",
+   "You can also divide a clump.{2}"
+  ],
+  "look": "In late summer, look at the hanging seed heads in low sun. They're reddish purple and shiny.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/tridens-flavus/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/tridens-flavus/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://illinoiswildflowers.info/grasses/plants/purpletop.htm"
+   ],
+   [
+    "Texas A&M AgriLife, Plants of Texas Rangelands: Purpletop",
+    "https://rangeplants.tamu.edu/plant/purpletop/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_trfl2.pdf"
+   ]
+  ]
+ },
+ "trumpetcreeper": {
+  "also": [
+   "Trumpet vine",
+   "Cow-itch vine"
+  ],
+  "habitat": "It grows in thickets, open woods, old fields and along fence rows.{1,3}",
+  "wildlife": {
+   "bees": "1",
+   "hummingbirds": "1,2",
+   "moths": "1",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may eat the leaves.{2}"
+  },
+  "scent": null,
+  "fruit": "Long pods that turn brown and split to release flat, winged seeds in fall.{2,3}",
+  "grow": [
+   "Cuttings of half-ripe stems root easily from May to October.{1}",
+   "Sow ripe seed outdoors in fall.{1}"
+  ],
+  "look": "Without touching it, look for the long, cigar-shaped seed pods that hang on into winter.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/campsis-radicans/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/campsis-radicans/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_cara2.pdf"
+   ]
+  ]
+ },
+ "yellowpassion": {
+  "also": [
+   "Eastern yellow passionflower",
+   "Dwarf passionflower"
+  ],
+  "habitat": "It grows in moist, rocky woods, thickets and along streams.{1,3}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "hummingbirds": "2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Small round berries, about half an inch, that turn from green to dark purple or black.{3}",
+  "grow": [
+   "Underground stems spread it, so shoots that come up nearby are new plants.{2}"
+  ],
+  "look": "Look closely at an open flower, only about an inch across, for its ring of thin fringe.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/passiflora-lutea/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/yellow-passion-flower"
+   ]
+  ]
+ },
+ "jessamine": {
+  "also": [
+   "Yellow jessamine",
+   "Evening trumpetflower"
+  ],
+  "habitat": "It grows in woods, thickets and fence rows, climbing small trees.{1,3}",
+  "wildlife": {
+   "hummingbirds": "1",
+   "bees": "1",
+   "butterflies": "1",
+   "moths": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "The yellow flowers are sweetly scented.{2,3}",
+  "fruit": "Flat capsules about an inch long turn brown in fall and split open.{3}",
+  "grow": [
+   "Wearing gloves, pin a long runner to the soil with a brick. It can root in a month or two, then cut it free.{1}"
+  ],
+  "look": "From a step back, enjoy the sweet smell and look for the five lobes on each yellow trumpet. Leave the flowers on the vine.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/gelsemium-sempervirens/"
+   ],
+   [
+    "Clemson Cooperative Extension",
+    "https://hgic.clemson.edu/factsheet/carolina-jessamine/"
+   ],
+   [
+    "NC State Extension Plant Toolbox",
+    "https://plants.ces.ncsu.edu/plants/gelsemium-sempervirens/"
+   ]
+  ]
+ },
+ "arkansasyucca": {
+  "also": [
+   "Softleaf yucca",
+   "Soapweed"
+  ],
+  "habitat": "It grows in prairies, glades and rocky hillsides, on ground that drains.{1,2}",
+  "wildlife": {
+   "moths": "1,2",
+   "caterpillars": "2"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Upright pods turn papery and split in late fall, shaking out flat black seeds.{2}",
+  "grow": [
+   "Gather pods as they start to dry, before they split.{1}",
+   "Soak seed in hot water for a day, or nick it with a file, then sow in sandy mix. It can take 1 to 12 weeks.{1}"
+  ],
+  "look": "Look along the leaf edges for the white rim and the loose, curly white threads.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/yucca-arkansana/"
+   ],
+   [
+    "Arkansas Native Plant Society",
+    "https://anps.org/know-your-natives-arkansas-yucca/"
+   ]
+  ]
+ },
+ "mountainlaurel": {
+  "also": [
+   "Mescal bean",
+   "Frijolillo",
+   "Frijolito"
+  ],
+  "habitat": "It grows on brushy, rocky limestone slopes and open plains.{1}",
+  "wildlife": {
+   "butterflies": "1",
+   "hummingbirds": "1",
+   "moths": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": "The flowers smell strongly like grape bubble gum.{1}",
+  "fruit": "Woody gray to brown pods hold hard, bright red seeds that are poisonous.{1,2}",
+  "grow": [
+   "Wear gloves and nick or sand the hard seed coat, then soak the seed until it swells before sowing.{1} A cracked seed is the most dangerous kind, so keep the seeds and the soaking water away from children and pets.",
+   "Be patient. Seedlings are slow, and flowers can take many years.{1}"
+  ],
+  "look": "In early spring, smell a flower cluster from close by without picking it. It's like grape candy.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/sophora-secundiflora/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/dermatophyllum-secundiflorum/"
+   ]
+  ]
+ },
+ "waferash": {
+  "also": [
+   "Hoptree",
+   "Common hoptree",
+   "Stinking ash"
+  ],
+  "habitat": "It grows in woods, woodland edges, rocky slopes and thickets.{1,3}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "3",
+   "butterflies": "1",
+   "caterpillars": "1,3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer probably don't browse it much, since the leaves smell and taste bad to them.{3}"
+  },
+  "scent": "Crushed leaves have a strong smell. Some call it citrus and some call it unpleasant.{1,2}",
+  "fruit": "Flat, round, papery winged fruits hang in clusters, turning from green to tan, and can stay into winter.{2,3}",
+  "grow": [
+   "Collect the ripe winged seeds in fall.{1}",
+   "Chill them damp in the refrigerator for 60 to 90 days, then sow in spring and barely cover them.{1}"
+  ],
+  "look": "Hold a fruit up to the light and look at the fine net of veins in its round wing.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ptelea-trifoliata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/trees/plants/wafer_ash.htm"
+   ]
+  ]
+ },
+ "redbuckeye": {
+  "also": [
+   "Scarlet buckeye",
+   "Red horse chestnut"
+  ],
+  "habitat": "It grows in woods, along streams and on rocky hillsides.{3}",
+  "wildlife": {
+   "hummingbirds": "2",
+   "butterflies": "2",
+   "bees": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Smooth, light brown husks open to show one to three shiny brown seeds, each with a pale spot, in fall. The seeds are poisonous.{2}",
+  "grow": [
+   "Collect seeds when they're firm and golden brown, and sow them fresh. Wear gloves and keep them away from children and pets.{1}"
+  ],
+  "look": "Look at one leaf and count the leaflets spreading from a single point, usually five.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/aesculus-pavia/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/aesculus-pavia/"
+   ],
+   [
+    "Texas A&M AgriLife, red buckeye",
+    "https://rangeplants.tamu.edu/plant/red-buckeye-pale-buckeye/"
+   ]
+  ]
+ },
+ "blackdalea": {
+  "also": [
+   "Black prairie clover",
+   "Black indigo bush"
+  ],
+  "habitat": "It grows on dry, brushy limestone hills.{1}",
+  "wildlife": {
+   "bees": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Browsing animals may eat it.{1}"
+  },
+  "scent": null,
+  "fruit": "Small, hard-to-see bean pods follow the flowers.{1,2}",
+  "grow": [
+   "Soak seed in warm water for a day, then sow it 1/8 inch deep and keep it damp until it sprouts.{1}",
+   "Root soft new cuttings in spring or early summer.{1,2}"
+  ],
+  "look": "Look closely at one leaf. It's really a row of tiny oval leaflets.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/dalea-frutescens/"
+   ],
+   [
+    "Arizona State University",
+    "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/daleafrutescens.html"
+   ]
+  ]
+ },
+ "waxmyrtle": {
+  "also": [
+   "Southern wax myrtle",
+   "Southern bayberry",
+   "Candleberry"
+  ],
+  "habitat": "It grows in moist woods, marshes, stream banks and coastal dunes.{1,3}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "2",
+   "butterflies": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2,3}"
+  },
+  "scent": "Crushed leaves smell like a bayberry candle, and the small flowers are fragrant too.{2,3}",
+  "fruit": "Clusters of tiny waxy blue-gray berries hug the twigs of female plants from late summer into winter.{2,3}",
+  "grow": [
+   "Collect fruit in September or October. Wash the wax off in warm soapy water, chill the seed damp for 40 to 90 days, then sow in spring.{1}",
+   "Root 6 inch soft tip cuttings in late spring or early summer, and keep them moist and out of hot sun.{1}"
+  ],
+  "look": "Turn a leaf over and look for tiny yellow dots. Crush it and smell your fingers.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/morella-cerifera/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/morella-cerifera/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=366364"
+   ]
+  ]
+ },
+ "osageorange": {
+  "also": [
+   "Bois d'arc",
+   "Bodark",
+   "Horse apple",
+   "Hedge apple"
+  ],
+  "habitat": "It grows in rich woods along streams, on rocky hillsides, in pastures and along fence rows.{1,3}",
+  "wildlife": {
+   "moths": "2",
+   "birds": "3",
+   "caterpillars": "2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": null,
+  "fruit": "Female trees drop wrinkled, yellow-green balls 3 to 6 inches across in fall. Their milky sap is sticky.{2,3}",
+  "grow": [
+   "Let a fruit rot in a damp spot for a few months, then wash out the seeds.{3}",
+   "Chill seed for 30 to 45 days before a spring sowing.{3}",
+   "Root cuttings in June or January.{3}"
+  ],
+  "look": "Look at the bark on an older trunk for its orange-brown color and deep ridges.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/maclura-pomifera/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/maclura-pomifera/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_mapo.pdf"
+   ]
+  ]
+ },
+ "mesquite": {
+  "also": [
+   "Mesquite"
+  ],
+  "habitat": "It grows on dry plains, rangeland and along stream beds.{1,3}",
+  "wildlife": {
+   "bees": "1",
+   "birds": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Long, flat, yellow-brown to reddish bean pods hang in loose clusters in summer.{1,2}",
+  "grow": [
+   "Gather pods when the seeds rattle. Nick the seed or pour hot water over it, then sow in soil that drains.{3}",
+   "Think first about where seedlings can go, because it spreads easily.{1}"
+  ],
+  "look": "Look at a leaf to see its many small leaflets in feathery rows, and the light shade they cast. Mind the thorns.{1,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/prosopis-glandulosa/"
+   ],
+   [
+    "Texas A&M AgriLife, honey mesquite",
+    "https://rangeplants.tamu.edu/plant/honey-mesquite/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_prgl2.pdf"
+   ]
+  ]
+ },
+ "postoak": {
+  "also": [
+   "Iron oak",
+   "Cross oak"
+  ],
+  "habitat": "It grows on dry, rocky or sandy uplands and prairie edges.{1,3}",
+  "wildlife": {
+   "birds": "2,3",
+   "butterflies": "1,2",
+   "moths": "2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may browse it, though it has some resistance.{2}"
+  },
+  "scent": null,
+  "fruit": "Small acorns, alone or in pairs, with a scaly cap over about a third, ripen in fall.{2,3}",
+  "grow": [
+   "Collect acorns in fall and sow them fresh, or chill them damp for a few months and sow in spring.{1}"
+  ],
+  "look": "Find a leaf with two big square side lobes and see the cross shape. Feel its rough top side.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/quercus-stellata/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/quercus-stellata/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/species/post-oak"
+   ]
+  ]
+ },
+ "cherrylaurel": {
+  "also": [
+   "Cherry laurel",
+   "Laurel cherry",
+   "Carolina laurelcherry"
+  ],
+  "habitat": "It grows in low woods, thickets, fields and coastal forests.{1}",
+  "wildlife": {
+   "bees": "1,2",
+   "butterflies": "1,2",
+   "birds": "1,2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "White-tailed deer browse the leaves.{2}"
+  },
+  "scent": "The small flowers are fragrant.{2}",
+  "fruit": "Small round fruits turn black in fall. The seeds inside are poisonous.{1,2}",
+  "grow": [
+   "Remove the pulp, keep the seed damp and warm for one to two months, then cold for two to three, and sow in spring. Wear gloves and keep seeds from children and pets.{1}"
+  ],
+  "look": "Turn a leaf over and look for two small glands, little dots near the base close to the edges.{2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/prunus-caroliniana/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/prunus-caroliniana/"
+   ]
+  ]
+ },
+ "texasredoak": {
+  "also": [
+   "Spanish oak",
+   "Buckley oak",
+   "Rock oak",
+   "Texas oak"
+  ],
+  "habitat": "It grows on limestone ridges, slopes and creek bottoms, and does well in rocky soil.{1,3}",
+  "wildlife": {
+   "birds": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Egg-shaped acorns ripen in their second year.{1}",
+  "grow": [
+   "Collect sound acorns in fall and drop them in water. Keep the ones that sink.{1}",
+   "Chill them damp for about 60 days, or until a root shows, then plant.{1}"
+  ],
+  "look": "In late fall, watch the deeply cut leaves turn red.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/quercus-buckleyi/"
+   ],
+   [
+    "Texas A&M Forest Service, tree selector",
+    "https://texastreeplanting.tamu.edu/Display_Onetree.aspx?tid=75"
+   ],
+   [
+    "City of Austin plant guide",
+    "https://www.austintexas.gov/watershed-protection/plant-guide/oak-texas-red"
+   ]
+  ]
+ }
+}

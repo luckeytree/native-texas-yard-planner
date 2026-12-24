@@ -1,0 +1,181 @@
+[
+ {
+  "id": "mix",
+  "fact": "Use a bagged soilless potting mix, not yard soil. Soil from the ground often holds too much water, has too little air and is heavy in a pot.",
+  "src": [
+   "NC State Extension Gardener Handbook, containers",
+   "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+  ],
+  "also": []
+ },
+ {
+  "id": "drainage",
+  "fact": "Every pot needs drainage holes. Skip the gravel layer at the bottom; it does not help drainage.",
+  "src": [
+   "NC State Extension Gardener Handbook, containers",
+   "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+  ],
+  "also": [
+   [
+    "Texas A&M AgriLife, Bexar County",
+    "https://bexar-tx.tamu.edu/earth-kind-horticulture/best-plants-for-bexar-county-south-texas/container-gardening-or-porta-growing/"
+   ]
+  ]
+ },
+ {
+  "id": "size",
+  "fact": "Go big and deep. Roots that run out of room grow and flower less, and bigger pots dry out more slowly. Many natives root deeply and want a pot a foot or more deep.",
+  "src": [
+   "NC State Extension Gardener Handbook, containers",
+   "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+  ],
+  "also": [
+   [
+    "National Wildlife magazine",
+    "https://www.nwf.org/Magazines/National-Wildlife/2025/Spring/Gardening/Container-Gardening-Native-Plants"
+   ]
+  ]
+ },
+ {
+  "id": "water",
+  "fact": "In a Texas summer, expect to water every day or every other day. Mature plants in small, dark or sunny pots may need water at least once a day.",
+  "src": [
+   "Texas A&M AgriLife Extension column, Denton Record-Chronicle",
+   "https://dentonrc.com/life/argrilife_extension/how-to-to-help-your-garden-survive-a-north-texas-summer/article_5111dea1-7057-4c5d-9f6e-32158c90aa15.html"
+  ],
+  "also": [
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ]
+  ]
+ },
+ {
+  "id": "check",
+  "fact": "Check before you water. Push a finger into the mix past the top layer; if it is dry about an inch down, water until it drains. If it is still moist, wait. Do not let pots dry out completely.",
+  "src": [
+   "National Wildlife magazine",
+   "https://www.nwf.org/Magazines/National-Wildlife/2025/Spring/Gardening/Container-Gardening-Native-Plants"
+  ],
+  "also": [
+   [
+    "Texas A&M AgriLife Extension column, Denton Record-Chronicle",
+    "https://dentonrc.com/life/argrilife_extension/how-to-to-help-your-garden-survive-a-north-texas-summer/article_5111dea1-7057-4c5d-9f6e-32158c90aa15.html"
+   ],
+   [
+    "Texas A&M AgriLife, Bexar County",
+    "https://bexar-tx.tamu.edu/earth-kind-horticulture/best-plants-for-bexar-county-south-texas/container-gardening-or-porta-growing/"
+   ],
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ]
+  ]
+ },
+ {
+  "id": "cold",
+  "fact": "Roots in a pot can get as cold as the air. A cautious rule is to pick plants hardy two zones colder than yours (zone 5 or 6 for North Texas zones 7b to 8b). It is a general rule, not one written for Texas.",
+  "src": [
+   "Penn State Extension, overwintering containers",
+   "https://extension.psu.edu/overwintering-plants-in-containers"
+  ],
+  "also": [
+   [
+    "National Wildlife Federation",
+    "https://www.nwf.org/ContainerGarden"
+   ]
+  ]
+ },
+ {
+  "id": "freeze",
+  "fact": "Before a hard freeze, water your pots, then move them somewhere sheltered or cluster them against the house and cover them. In winter, water now and then so the mix never dries out completely.",
+  "src": [
+   "Texas A&M AgriLife advice, via My Neighborhood News",
+   "https://myneighborhoodnews.com/texas-am-agrilife-extension-offers-expert-tips-on-protecting-your-garden-from-winter-freeze"
+  ],
+  "also": [
+   [
+    "National Wildlife Federation",
+    "https://www.nwf.org/ContainerGarden"
+   ]
+  ]
+ },
+ {
+  "id": "fertilizer",
+  "fact": "Most natives need little or no fertilizer. Watering does wash nutrients out of pots, so if a plant looks starved, feed it lightly.",
+  "src": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ],
+  "also": [
+   [
+    "National Wildlife magazine",
+    "https://www.nwf.org/Magazines/National-Wildlife/2025/Spring/Gardening/Container-Gardening-Native-Plants"
+   ],
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ]
+  ]
+ },
+ {
+  "id": "saucers",
+  "fact": "Empty saucers after watering. Standing water can breed mosquitoes, and a pot sitting in runoff can rot roots or take salts back up.",
+  "src": [
+   "Illinois DNR container plant list",
+   "https://dnr.illinois.gov/education/plantlists/plantlistcontainer.html"
+  ],
+  "also": [
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ]
+  ]
+ },
+ {
+  "id": "weight",
+  "fact": "Wet pots are heavy. Plan on roughly 60 lb per cubic foot of saturated potting mix (estimates vary), plus the pot; a 20 inch pot can weigh 100 lb. Ask your building manager what your balcony can hold before adding large pots.",
+  "src": [
+   "Invictus Urban Farms, balcony weight limits (a vendor guide)",
+   "https://invictusurbanfarms.com/guides/balcony-weight-limits/"
+  ],
+  "also": [
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ]
+  ]
+ },
+ {
+  "id": "wind",
+  "fact": "Balconies are windy. Use heavier, stable pots for tall plants, and check water more often, since wind dries pots faster.",
+  "src": [
+   "National Wildlife magazine",
+   "https://www.nwf.org/Magazines/National-Wildlife/2025/Spring/Gardening/Container-Gardening-Native-Plants"
+  ],
+  "also": [
+   [
+    "NC State Extension Gardener Handbook, containers",
+    "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+   ],
+   [
+    "Texas A&M AgriLife, Bexar County",
+    "https://bexar-tx.tamu.edu/earth-kind-horticulture/best-plants-for-bexar-county-south-texas/container-gardening-or-porta-growing/"
+   ]
+  ]
+ },
+ {
+  "id": "repot",
+  "fact": "Move a plant up a size when roots push out of the pot or circle the root ball; early spring is best. Leave taprooted plants in their first pot.",
+  "src": [
+   "NC State Extension Gardener Handbook, containers",
+   "https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers"
+  ],
+  "also": [
+   [
+    "Missouri Botanical Garden, butterfly weed",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=276924"
+   ]
+  ]
+ }
+]

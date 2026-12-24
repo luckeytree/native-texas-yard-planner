@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Learn about native plants</title>
+<meta name="description" content="Short reads for Texas yards: why native plants, keeping them tidy, living with deer, making a new bed, and working with your HOA. Plus a plant quiz.">
+<style>
+/*TOKENS*/
+:root { --v-lawn: #6d8f45; }
+* { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 28px 56px; } a { color: var(--accent); } sup { font-size: 12px; line-height: 0; } sup a { text-decoration: none; padding: 9px 6px; margin: 0 -4px; } :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 15px; margin: 0 0 16px; } h1 { margin: 0 0 14px; font-size: 36px; line-height: 1.12; } h2 { font-size: 24px; line-height: 1.2; margin: 0; text-wrap: balance; } h3 { font-size: 18px; line-height: 1.3; margin: 22px 0 6px; } p { margin: 0 0 12px; max-width: 66ch; } ul, ol { margin: 0 0 14px; padding-left: 22px; max-width: 66ch; } li { margin: 0 0 9px; }
+.jump { list-style: none; padding: 0; margin: 0; max-width: none; } .jump li { margin: 0; } .jump a { display: block; padding: 7px 0; font-size: 19px; }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 40px; align-items: start; } .quiz { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; } .quiz canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; background: var(--v-lawn); } .quiz div { padding: 18px 20px 20px; } .quiz h2 { margin-bottom: 6px; } .quiz .also { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); }
+.btn { font: inherit; font-weight: 600; min-height: 46px; padding: 9px 18px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none; display: inline-block; } .btn:hover { border-color: var(--accent); } .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.read { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 40px; padding: 34px 0 26px; border-top: 1px solid var(--border); } .top + .read { margin-top: 40px; border-top-width: 2px; } .first { font-size: 20px; line-height: 1.45; }
+.grid { list-style: none; margin: 14px 0; padding: 0; max-width: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .grid li { margin: 0; } .grid a { color: inherit; text-decoration: none; display: block; line-height: 1.3; font-weight: 600; font-size: 16px; } .grid a:hover { text-decoration: underline; } .grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 6px; background: var(--surface-2); }
+details { margin: 0 0 14px; } summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 6px 0; } .names { column-width: 190px; column-gap: 24px; list-style: none; padding: 0; max-width: none; } .names li { margin: 0; break-inside: avoid; } .names a { display: block; padding: 4px 0; }
+.note { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; white-space: pre-line; max-width: 66ch; margin: 0 0 12px; } .copy { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; } .src { font-size: 15px; } .src li { margin-bottom: 5px; }
+@media (max-width: 800px) { main { padding: 16px 16px 40px; } h1 { font-size: 30px; } .top, .read { grid-template-columns: minmax(0, 1fr); gap: 22px; } .read { gap: 12px; padding: 28px 0 18px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style></head><body><main>
+<p class="nav"><a href="yard-map.html">Yard map</a><a href="plant.html">Plant list</a></p>
+<div class="top"><div><h1>Learn about native plants</h1><ul class="jump"><li><a href="#why">Why grow native plants?</a></li><li><a href="#tidy">Can native plants look tidy?</a></li><li><a href="#deer">What about deer?</a></li><li><a href="#bed">How do I start a new bed?</a></li><li><a href="#hoa">What if I have an HOA?</a></li></ul></div>
+<section class="quiz" aria-labelledby="h-quiz"><canvas id="art" width="288" height="96" aria-hidden="true"></canvas><div><h2 id="h-quiz">Name that plant</h2><p>We show a photo and you pick the name. Get it right and the plant grows in a little garden on your screen.</p><p id="mineSay" hidden></p><a class="btn primary" href="quiz.html">Start the quiz</a><h2 class="also">Which plant goes here?</h2><p>Six little yards, each with a catch. Pick the plant that would do well there, and see why.</p><a class="btn" href="spot.html">Find the right plant</a></div></section></div>
+
+<section class="read" id="why"><h2>Why grow native plants?</h2><div>
+<p class="first">Native plants were growing here before European settlers came.{1} They already suit our heat and soil, and local wildlife already uses them.</p>
+<ul><li><strong>They need less from you.</strong> Once their roots are settled, they handle Texas weather better than most plants.{2} They don't need much fertilizer or fuss.{1}</li>
+<li><strong>They feed wildlife.</strong> Birds feed caterpillars to their young, and caterpillars need the right leaves to eat.{2} <span id="cats"></span></li>
+<li><strong>They can save water.</strong> A plant that's used to your area needs less watering than one that isn't.{3}</li></ul>
+<h3>New plants still need you</h3><p>New plants of every kind need regular water while their roots grow.{3} You'll also have weeds to pull until the plants fill in. Some natives spread fast, so check the plant's page before you buy.</p>
+<p><a href="plant.html">See all the plants</a></p></div></section>
+
+<section class="read" id="tidy"><h2>Can native plants look tidy?</h2><div>
+<p class="first">Yes. A clear edge does most of the work. It shows that someone planned the bed.</p>
+<ul><li><strong>Give each bed a border.</strong>{4,5} Stone or edging works. So does a strip of mowed grass, but Bermuda can creep into the bed.</li>
+<li><strong>Keep the front low.</strong> Put short plants where people walk by, and let the wilder ones grow where the street can't see them.{4}</li>
+<li><strong>Cut tall plants back early.</strong> Turk's cap and Indiangrass can be cut to about knee height early in the season. They'll branch out and stay shorter.{5}</li>
+<li><strong>Watch the spreaders.</strong> Plants that spread fast take more work to keep in place.{2}</li>
+<li><strong>Put up a small sign.</strong> It tells the neighbors what you're growing and why.{2}</li></ul>
+<p>When the map suggests plants for a bed, it puts the tall ones at the back.</p></div></section>
+
+<section class="read" id="deer"><h2>What about deer?</h2><div>
+<p class="first">There are plenty of plants that deer usually leave alone. But when food is short, they'll eat many of those too.{6}</p>
+<ul><li>Deer mostly eat weeds, flowers and the soft leaves of shrubs and trees. They eat very little grass.{6}</li>
+<li>In a drought there's less for them to eat in the wild, so more of them come into yards.{6}</li>
+<li>A tall fence works best. Sprays and other repellents help some of the time, but not when food is short.{6}</li>
+<li>Roses, pansies, petunias and hibiscus are some of their favorites.{6}</li></ul>
+<h3>Natives deer usually leave alone</h3><ul class="grid" id="deerPics"></ul><details><summary id="deerSum"></summary><ul class="names" id="deerAll"></ul></details><p>Each plant's page says more about deer and lists where that came from.</p></div></section>
+
+<section class="read" id="bed"><h2>How do I start a new bed?</h2><div>
+<p class="first">Get rid of the old grass first. If any Bermuda grass is left alive, it can grow back through your new plants.</p>
+<ul><li><strong>Cardboard and wood chips.</strong> You don't have to dig, but it's slow. Overlap the cardboard, wet it, and cover it with chips. Most lawns take several months. For Bermuda, use four layers of cardboard and five inches of chips. You may need to wait six to eight months.{7}</li>
+<li><strong>Clear plastic in summer.</strong> Mow low, soak the soil, cover it with clear plastic and bury the edges. The sun cooks what's under it. Leave it on for six to eight weeks, in a sunny spot.{7,8}</li>
+<li><strong>Digging it out.</strong> This is the quickest and the hardest work. With Bermuda, you'll have to pull every root you can find.{9}</li></ul>
+<p>Bermuda often comes back at least once, whichever way you choose. Watch for green sprouts and pull them while they're small.</p>
+<p>Call 811 at least two business days before you dig. It's the law, it's free, and they'll mark your utility lines.{10,11} They usually don't mark sprinkler lines, so find those yourself.</p>
+<p>Plant in the fall if you can. Summer is too hot for new plants.{12}</p>
+<h3>Get dates for your own bed</h3><p>Draw a bed on the map and answer "What's growing here now?" You'll get steps with months, and a list of what to buy.</p><p><a class="btn" href="yard-map.html">Open the yard map</a></p></div></section>
+
+<section class="read" id="hoa"><h2>What if I have an HOA?</h2><div>
+<p class="first">In Texas, most HOAs can't ban drought-resistant landscaping. They can ask to see your plan first.{13}</p>
+<h3>What the law says</h3><ul><li>Your HOA can make you send a detailed plan and get it approved, so it fits in with the neighborhood.{13}</li><li>It can't turn the plan down without a good reason. The law says it can't "unreasonably deny" it.{13}</li><li>It can have rules about upkeep, as long as they don't stop landscaping that saves water.{13}</li><li>It can also have rules about gravel, rocks and cacti.{13}</li><li>A few very large developments are exempt.{13}</li></ul>
+<p>This is a short summary, and it isn't legal advice. If you're in a dispute, read the law itself or talk to a lawyer.</p>
+<h3>What to do</h3><ol><li>Read your HOA's rules on landscaping.</li><li>Send your plan, and wait for approval before you start. Include a drawing and a list of plants, and point out the ones that are drought-resistant.{5} The map's printed plan has the drawing, the plants and how tall they get. Check what else your HOA asks for.</li><li>Keep the bed trimmed and weeded.{5}</li><li>If they send you a letter, answer it. Ignoring it makes things worse.{2}</li></ol>
+<h3>A note you can send</h3><p>Change the parts in brackets first. Only list plants you know are drought-resistant.</p><div class="note" id="note">Hello,
+
+I'd like to turn part of my [front] lawn into a planting bed. My plan is attached. It shows the layout, the plants and how tall each one gets.
+
+These plants are drought-resistant: [list them]
+
+The bed will have a clear edge and mulch, and I'll keep it trimmed and weeded.
+
+Texas Property Code 202.007 covers drought-resistant landscaping. Please let me know if you need anything else to review this, and when I can expect an answer.
+
+Thank you,
+[Your name and address]</div><p class="copy"><button type="button" class="btn" id="copy">Copy the note</button><span id="copied" role="status"></span></p></div></section>
+
+<section class="read src" id="sources"><h2>Sources</h2><ol id="srcs"></ol></section>
+</main>
+<!--DATA-->
+<script>
+(function () {
+  'use strict';
+  var D = window.PlantData, X = window.PlantMore, F = window.PlantPhotos, P = window.YardPlants, $ = function (i) { return document.getElementById(i); };
+  var S = [['Native Plant Society of Texas, why native plants?', 'https://www.npsot.org/resources/native-plants/'], ['Native Plant Society of Texas, working with your HOA (page and guide)', 'https://www.npsot.org/resources/wildscaping-and-your-hoa/'], ['Texas Water Development Board, a watering guide for Texas landscapes (PDF)', 'https://www.twdb.texas.gov/publications/brochures/conservation/doc/Texas-Landscape-Water-Guide-2505_eBook.pdf'], ['Native Plant Society of Texas, having it your way in an HOA', 'https://www.npsot.org/posts/having-it-your-way-in-an-hoa/'], ['Native Plant Society of Texas, tips for working with your HOA', 'https://www.npsot.org/posts/tips-for-working-with-your-hoa/'], ['Texas A&amp;M AgriLife Extension, protecting landscapes from deer (PDF)', 'https://agrilifeextension.tamu.edu/wp-content/uploads/2026/03/Protecting-Landscapes-from-White-Tailed-Deer-Damage.pdf'],
+    ['University of California Extension, removing a lawn (PDF)', 'https://class.ucanr.edu/sites/default/files/2014-03/187332.pdf'], ['Texas A&amp;M AgriLife, solarizing soil (PDF)', 'https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/soil_solarization.pdf'], ['University of California, Bermuda grass', 'https://ipm.ucanr.edu/home-and-landscape/bermudagrass/'], ['Texas Utilities Code 251.151, when to call before you dig', 'https://texas.public.law/statutes/tex._util._code_section_251.151'], ['Railroad Commission of Texas, call 811', 'https://rrc.texas.gov/news/081120-811-day'], ['Native Plant Society of Texas, starting a native garden', 'https://npsot.org/resources/start-a-native-garden'], ['Texas Property Code 202.007, full text', 'https://texas.public.law/statutes/tex._prop._code_section_202.007']];
+  $('srcs').innerHTML = S.map(function (s, i) { return '<li id="s' + (i + 1) + '"><a href="' + s[1] + '" target="_blank" rel="noopener">' + s[0] + '</a></li>'; }).join('');
+  document.querySelectorAll('.read p, .read li').forEach(function (e) { if (/\{[\d,]+\}/.test(e.innerHTML)) e.innerHTML = e.innerHTML.replace(/\{([\d,]+)\}/g, function (_, n) { return '<sup>' + n.split(',').map(function (i) { return '<a href="#s' + i + '" aria-label="Source ' + i + '">' + i + '</a>'; }).join(', ') + '</sup>'; }); });
+  var N = D.filter(function (p) { return !p.adapted; }), cats = N.filter(function (p) { return X[p.key] && X[p.key].wildlife && X[p.key].wildlife.caterpillars; }).length, calm = N.filter(function (p) { return X[p.key] && X[p.key].deer && X[p.key].deer.level === 'rarely'; });
+  $('cats').textContent = 'At least ' + cats + ' of the ' + N.length + ' natives on our list feed caterpillars.';
+  $('deerPics').innerHTML = ['sage', 'milkweed', 'blackfoot', 'aster', 'turkscap', 'bluestem', 'verbena', 'frostweed'].filter(function (k) { return calm.indexOf(P.any(k)) >= 0; }).map(function (k) { return '<li><a href="plant.html?p=' + k + '"><img loading="lazy" alt="" src="plants/' + k + '-1.jpg">' + P.any(k).name + '</a></li>'; }).join('');
+  $('deerSum').textContent = 'See all ' + calm.length + ' natives deer usually leave alone'; $('deerAll').innerHTML = calm.slice().sort(function (a, b) { return a.name < b.name ? -1 : 1; }).map(function (p) { return '<li><a href="plant.html?p=' + p.key + '">' + p.name + '</a></li>'; }).join('');
+  $('copy').onclick = function () { navigator.clipboard.writeText($('note').textContent).then(function () { $('copied').textContent = 'Copied.'; }, function () { $('copied').textContent = 'Couldn\'t copy. Select the text and copy it yourself.'; }); };
+  // a small bed in bloom, from the same drawings the map uses
+  var c = $('art'), x = c.getContext('2d'), L = ['#6b4a32', '#7a563b', '#5c3f2a', '#8a6445'], s = 7; x.imageSmoothingEnabled = false; for (var j = 80; j < 96; j++) for (var i = 0; i < 288; i += 2) { s = s * 16807 % 2147483647; if (j === 80 && s % 3 === 0) continue; x.fillStyle = L[s % 4]; x.fillRect(i, j, 2, 1); }
+  [['bluestem', -8, 64], ['sunflower', 28, 64], ['sage', 66, 64], ['coneflower', 100, 64], ['muhly', 136, 64], ['susan', 172, 64], ['gayfeather', 200, 64], ['milkweed', 232, 64]].forEach(function (p, i) { x.drawImage(P.draw(p[0], P.best(p[0]), i % 3), p[1], 88 - p[2], p[2], p[2]); });
+  if (location.hash) { var at = $(location.hash.slice(1)); if (at) at.scrollIntoView(); }
+})();
+</script></body></html>

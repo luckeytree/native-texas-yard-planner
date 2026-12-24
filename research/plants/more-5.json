@@ -1,0 +1,358 @@
+{
+ "yellowstar": {
+  "also": [
+   "Texas star",
+   "Lindheimer daisy",
+   "Star daisy"
+  ],
+  "habitat": "It grows in prairies and along roadsides.{1}",
+  "wildlife": {
+   "bees": "1,3",
+   "butterflies": "1,3"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer may eat it.{1}"
+  },
+  "scent": null,
+  "fruit": "Each flower head leaves small, dry, one-seeded fruits.{1}",
+  "grow": [
+   "Collect seed in May.{2}",
+   "Scatter it on bare soil in November, outside the lawn.{2}"
+  ],
+  "look": "Feel the hairy stems, then compare the toothed lower leaves with the smooth-edged ones higher up.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/lindheimera-texana/"
+   ],
+   [
+    "Garden Style San Antonio, San Antonio Water System",
+    "https://www.gardenstylesanantonio.com/garden-articles/plant/lindheimer-daisy/"
+   ],
+   [
+    "Grayson County Master Gardeners",
+    "https://txmg.org/grayson/texas-yellowstar/"
+   ]
+  ]
+ },
+ "squarebud": {
+  "also": [
+   "Berlandier's sundrops",
+   "Squarebud primrose"
+  ],
+  "habitat": "It grows in grassland and along woodland edges.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "The seed pods are dry capsules that turn brown and split open.{1}",
+  "grow": [
+   "Collect pods as they turn brown and start to split. The seed is tiny, so shake them over paper.{1}",
+   "Sow fresh seed outdoors in fall, and mark the spot.{1}",
+   "Root cuttings of new growth in early spring.{1}"
+  ],
+  "look": "Look closely at an open flower for its four broad petals, crinkled like crepe paper.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/oenothera-berlandieri/"
+   ]
+  ]
+ },
+ "mozprimrose": {
+  "also": [
+   "Fluttermill",
+   "Bigfruit evening primrose",
+   "Ozark sundrops"
+  ],
+  "habitat": "It grows on rocky prairies, limestone glades and bluffs.{1,2}",
+  "wildlife": {
+   "bees": "1",
+   "hummingbirds": "1",
+   "moths": "1"
+  },
+  "deer": null,
+  "scent": "The flowers have a mild, sweet fragrance.{2,3}",
+  "fruit": "Winged seed pods 2 to 3 inches long follow the flowers.{2}",
+  "grow": [
+   "Sow seed in spring and keep it moist until it sprouts.{1}",
+   "In good conditions it sows itself.{2}"
+  ],
+  "look": "Around dusk, watch a flower open and find the cross-shaped tip at its center.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/oenothera-macrocarpa/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=283032"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/ms_primrosex.htm"
+   ]
+  ]
+ },
+ "spiderwort": {
+  "also": [
+   "Bluejacket",
+   "Smooth spiderwort"
+  ],
+  "habitat": "It grows in meadows, along roads and at woodland edges.{1}",
+  "wildlife": {
+   "bees": "2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer eat the leaves now and then.{1}"
+  },
+  "scent": null,
+  "fruit": "Small green capsules follow the flowers from May to August. Each splits into three parts and drops brown seeds.{1}",
+  "grow": [
+   "Dig and divide a clump.{1,3}",
+   "Root stem cuttings, or sow seed.{1,3}"
+  ],
+  "look": "In the morning, look for the fine violet hairs around the six bright yellow tips in the middle of a flower.{1}",
+  "src": [
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/tradescantia-ohiensis/"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/prairie/plantx/oh_spiderwortx.htm"
+   ],
+   [
+    "Henderson County Master Gardeners",
+    "https://txmg.org/hendersonmg/publicity/a-blue-native/"
+   ]
+  ]
+ },
+ "goldenrod": {
+  "also": [
+   "Canada goldenrod",
+   "Late goldenrod"
+  ],
+  "habitat": "It grows in prairies, open woods, thickets, roadsides and disturbed ground.{1}",
+  "wildlife": {
+   "birds": "1",
+   "bees": "1",
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2}"
+  },
+  "scent": "NC State lists the flowers as fragrant.{2}",
+  "fruit": "After the flowers come fluffy clusters of small seeds.{3}",
+  "grow": [
+   "Sow seed in early spring or fall. Expect flowers in the second or third year.{1}",
+   "Divide a clump in early spring or late fall, with a growth bud on each piece.{1}"
+  ],
+  "look": "Look for round or bunched swellings on the plant. These galls are where small insects are growing inside.{3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/solidago-altissima/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/solidago-altissima/"
+   ],
+   [
+    "Missouri Department of Conservation",
+    "https://mdc.mo.gov/discover-nature/field-guide/goldenrods"
+   ]
+  ]
+ },
+ "giantconeflower": {
+  "also": [
+   "Great coneflower",
+   "Large coneflower",
+   "Cabbage-leaf coneflower"
+  ],
+  "habitat": "It grows in moist prairies, pastures, open woods and roadside ditches.{1,2}",
+  "wildlife": {
+   "birds": "1,2",
+   "bees": "1",
+   "butterflies": "1,2",
+   "caterpillars": "3"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Chocolate-brown seed heads stand on the stalks into early winter.{3}",
+  "grow": [
+   "Chill the seed for 3 months at about 40 degrees, then rake it into loose soil in spring.{1}",
+   "Divide a clump every 4 years in spring.{4}"
+  ],
+  "look": "Feel one of the big lower leaves. It's smooth and waxy, blue-green, and shaped like a paddle.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/rudbeckia-maxima/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=277464"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/rudbeckia-maxima/"
+   ],
+   [
+    "Henderson County Master Gardeners (PDF)",
+    "https://txmg.org/hendersonmg/files/2020/06/CONEFLOWER-GIANT.pdf"
+   ]
+  ]
+ },
+ "wildpetunia": {
+  "also": [
+   "Violet ruellia",
+   "Violet wild petunia",
+   "Common wild petunia"
+  ],
+  "habitat": "It grows in grassland, at woodland edges, and in sandy washes and ditches.{1}",
+  "wildlife": {
+   "butterflies": "1",
+   "caterpillars": "1"
+  },
+  "deer": null,
+  "scent": null,
+  "fruit": "Fuzzy capsules burst open when ripe and fling the seeds.{1}",
+  "grow": [
+   "Let some pods ripen and it will sow itself.{1}"
+  ],
+  "look": "Look at the gray-green leaves for their curly or wavy edges.{1}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/ruellia-nudiflora/"
+   ]
+  ]
+ },
+ "scarletsage": {
+  "also": [
+   "Tropical sage",
+   "Blood sage"
+  ],
+  "habitat": "It grows in thickets, open woods and edges, often on sandy soil.{1}",
+  "wildlife": {
+   "hummingbirds": "1,2",
+   "bees": "1",
+   "butterflies": "1,2"
+  },
+  "deer": {
+   "level": "rarely",
+   "text": "Deer usually leave it alone.{2,3}"
+  },
+  "scent": "The leaves are aromatic.{1}",
+  "fruit": "Each flower leaves small nutlets.{1,2}",
+  "grow": [
+   "Start seed indoors 6 to 8 weeks before the last frost. Sow it shallow, because it needs light.{1,3}",
+   "Root a 4 to 6 inch cutting in water or moist soil.{1}"
+  ],
+  "look": "Roll a stem gently between your fingers and feel that it's square.{1,2}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/salvia-coccinea/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/salvia-coccinea/"
+   ],
+   [
+    "Missouri Botanical Garden",
+    "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=259588"
+   ]
+  ]
+ },
+ "bushybluestem": {
+  "also": [
+   "Bushy beardgrass",
+   "Brushy bluestem"
+  ],
+  "habitat": "It grows in low, wet places such as swales, marsh edges and roadside ditches.{1,3}",
+  "wildlife": {
+   "birds": "2,3",
+   "butterflies": "1,2",
+   "moths": "2",
+   "caterpillars": "1,2"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "NC State calls it deer resistant, but the USDA says deer browse it.{2,3}"
+  },
+  "scent": null,
+  "fruit": "Fluffy, bushy seed heads in fall that turn coppery orange after a frost.{2}",
+  "grow": [
+   "Move or divide clumps in late winter or early spring, with plenty of soil on the roots, into wet ground.{1,3}",
+   "Press seed onto the soil surface in spring without burying it.{1}"
+  ],
+  "look": "Look at the heads against low sun in fall, when the white fluff stands out on coppery stems.{2,3}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/andropogon-glomeratus/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/andropogon-glomeratus/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_angl2.pdf"
+   ]
+  ]
+ },
+ "canadarye": {
+  "also": [
+   "Canada wild rye",
+   "Nodding wildrye"
+  ],
+  "habitat": "It grows in prairies, open woods, stream banks and fence rows.{1,3}",
+  "wildlife": {
+   "birds": "1,2",
+   "butterflies": "1,2",
+   "caterpillars": "1"
+  },
+  "deer": {
+   "level": "sometimes",
+   "text": "Deer and other browsers may eat it.{1}"
+  },
+  "scent": null,
+  "fruit": "Thick, bristly seed heads that nod and turn tan.{2,3}",
+  "grow": [
+   "Sow seed in late fall, only 1/8 to 1/4 inch deep.{1}",
+   "Use fresh seed. It keeps only 2 or 3 years even in good storage.{3}"
+  ],
+  "look": "Look at a ripe seed head and see how the long whiskers curve outward.{4}",
+  "src": [
+   [
+    "Native Plant Society of Texas",
+    "https://www.npsot.org/posts/native-plant/elymus-canadensis/"
+   ],
+   [
+    "NC State Extension",
+    "https://plants.ces.ncsu.edu/plants/elymus-canadensis/"
+   ],
+   [
+    "USDA plant guide (PDF)",
+    "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_elca4.pdf"
+   ],
+   [
+    "Illinois Wildflowers",
+    "https://www.illinoiswildflowers.info/grasses/plants/canada_rye.htm"
+   ]
+  ]
+ }
+}

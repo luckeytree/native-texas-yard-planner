@@ -1,0 +1,901 @@
+{
+ "methods": [
+  {
+   "key": "solarize",
+   "name": "Solarize with clear plastic",
+   "months": [
+    6,
+    9
+   ],
+   "weeks": [
+    6,
+    10
+   ],
+   "kills_bermuda": "sources disagree",
+   "layers": "One layer of clear, thin (1.5 to 4 mil) UV-treated plastic with edges buried or pinned so no air leaks. Mow low first and soak the soil.",
+   "steps": [
+    "Week 0: mow as short as the mower goes and bag the clippings. Rake out thatch, sticks and rocks so the plastic lies flat.",
+    "Week 0: soak the soil deeply (UC says wet to about 12 inches; Texas A&M says water until the soil is wet). Wet soil makes the steam that does the killing.",
+    "Week 0: lay clear plastic over the bed and 2 feet past any Bermuda runners. Bury the edges in a trench about 4 to 6 inches deep, or weigh them down all the way around.",
+    "Weeks 1 to 6: do not water on top of the plastic. Patch holes with clear tape. Water beads on the underside each morning mean it is working (Texas A&M).",
+    "Week 6 for most lawn grasses, week 8 or more for Bermuda (judgment): peel a corner back and look for green. Leave it longer if anything is alive.",
+    "After removal: do not dig deeper than about 3 inches, so buried weed seed stays buried (UC). Rake out dead grass, add compost (Texas A&M), edge the bed, then mulch or plant.",
+    "Weeks 8 to 14: watch for Bermuda sprouting at the edges and pull or spot-treat it right away."
+   ],
+   "good_for": "Flat or south-facing sunny beds in June to August; fescue and St. Augustine; beds you cannot dig. Texas A&M says it works best on heavy soils like clay and loam because they hold water for steam.",
+   "problems": [
+    "Texas A&M tested it on bare vegetable plots, not on turf, and never mentions Bermuda. Its 4 week figure is for weeds in general.",
+    "UC Yolo says Bermuda needs at least 6 weeks. The UC solarization guide says Bermuda rhizomes may be controlled if not deeply buried but perennial weeds are generally harder. Treat one round on Bermuda as probably partial.",
+    "UC IPM says early spring solarization in weak sun can actually encourage Bermuda. The heat has to be real.",
+    "Shade from trees cuts the heat; north-facing slopes get less.",
+    "Plastic tears and sails in wind; a hole lets Bermuda grow through.",
+    "It kills helpful soil life too, so Texas A&M advises adding compost afterward.",
+    "The bed looks bad for 2 months and the plastic goes to the landfill."
+   ],
+   "slopes": "UC says it works best on level ground or south and southwest slopes. No Texas source on slopes.",
+   "tree_roots": "No source opened. Shade under a tree defeats solarization. Judgment: skip this method inside a tree's drip line.",
+   "clay": "Texas A&M: works best on heavy soils such as clay and loam, which hold more water for daily steam.",
+   "cites": {
+    "months": [
+     1,
+     14,
+     12
+    ],
+    "weeks": [
+     1,
+     13,
+     14,
+     12,
+     15
+    ],
+    "kills_bermuda": [
+     13,
+     14,
+     12,
+     26
+    ],
+    "layers": [
+     1,
+     13,
+     14
+    ],
+    "steps": [
+     1,
+     13,
+     14,
+     12
+    ],
+    "good_for": [
+     1,
+     14
+    ],
+    "problems": [
+     1,
+     13,
+     14,
+     12
+    ],
+    "slopes": [
+     14,
+     12
+    ],
+    "clay": [
+     1
+    ]
+   }
+  },
+  {
+   "key": "black_tarp",
+   "name": "Cover with black plastic or a tarp",
+   "months": [
+    6,
+    9
+   ],
+   "weeks": [
+    6,
+    10
+   ],
+   "kills_bermuda": "partly",
+   "layers": "One layer of opaque plastic or heavy tarp with no gaps and pinned edges. Optional mulch on top for looks.",
+   "steps": [
+    "Week 0: mow low, water the area, and clear sticks so the cover lies flat.",
+    "Week 0: spread the black plastic or tarp 2 feet past the edge of the Bermuda and pin it with landscape staples, bricks or a buried edge. Overlap seams by a foot or more.",
+    "Weeks 1 to 8: check every couple of weeks for holes, flapping edges and light leaks, and fix them at once.",
+    "Week 8 to 10: lift a corner. If stems or rhizomes are still firm and green, put it back for 4 more weeks (judgment).",
+    "After removal: rake out dead turf, edge the bed, plant or mulch. Watch for sprouts for 2 months."
+   ],
+   "good_for": "Large beds, hot months, people who will not dig or spray. Light exclusion works when heat is weak, such as a shaded or north-facing spot, where UC says black plastic is sometimes better than clear.",
+   "problems": [
+    "Texas A&M warns that black plastic does not heat soil enough for solarization, so here the grass is starved of light, not baked.",
+    "UC IPM: leave it 6 to 8 weeks in summer; it does nothing in winter because Bermuda is dormant.",
+    "Any hole, or a planting hole cut in the plastic, lets Bermuda through (UC IPM).",
+    "Iowa State says light-blocking layers left in place after the grass dies can hurt soil health."
+   ],
+   "slopes": "Pin hard against wind; soak first because slopes shed water. No Texas source.",
+   "tree_roots": "No source opened. Judgment: keep the cover off trunk flare and exposed surface roots.",
+   "clay": "No clay-specific source. Water well first (judgment).",
+   "cites": {
+    "months": [
+     12,
+     1
+    ],
+    "weeks": [
+     12,
+     15
+    ],
+    "kills_bermuda": [
+     12,
+     15
+    ],
+    "layers": [
+     12,
+     15
+    ],
+    "steps": [
+     12,
+     15
+    ],
+    "good_for": [
+     14
+    ],
+    "problems": [
+     1,
+     12,
+     15
+    ],
+    "slopes": [
+     12
+    ],
+    "clay": [
+     1
+    ]
+   }
+  },
+  {
+   "key": "sheet_mulch",
+   "name": "Cardboard and mulch (sheet mulching)",
+   "months": [
+    5,
+    9
+   ],
+   "weeks": [
+    12,
+    26
+   ],
+   "kills_bermuda": "sources disagree",
+   "layers": "Texas Native Plant Society: overlapped flat cardboard, then 3 inches of shredded wood mulch. UC Yolo for Bermuda only: 4 layers of cardboard (no newspaper), then 8 inches of straw, leaves or clippings or 5 inches of wood chips, and no compost. Iowa State for ordinary turf: 1 to 2 layers of cardboard or 6 to 8 sheets of newspaper under compost or mulch.",
+   "steps": [
+    "Week 0: mow as low as possible and leave the clippings. Water the area well.",
+    "Week 0: cut an 8 to 12 inch edge away from sidewalks and driveways so mulch stays put (UC Yolo). Flag sprinkler heads.",
+    "Week 0: remove tape, staples and labels from plain brown cardboard. Lay it flat with 6 inches of overlap and no light gaps (4 layers if Bermuda).",
+    "Week 0: soak the cardboard so it stays down, then add mulch: 3 inches of shredded wood (Texas Native Plant Society) or the thicker UC Yolo Bermuda recipe.",
+    "Weeks 1 to 20: keep it damp in dry spells; the layers need moisture to rot. Top up thin spots and pull anything that comes through.",
+    "Week 12 to 26 (judgment from Iowa State's 'several months' and the NPSOT summer-prep, fall-plant timeline): pull mulch back in a spot. If the grass is dead, cut planting holes through the cardboard and plant.",
+    "After planting keep mulch 1 to 2 inches deep around plants (NPSOT); Iowa State says 2 to 4."
+   ],
+   "good_for": "Non-Bermuda lawns of any size, slopes, areas near trees (no digging), people who can wait. Fits the NPSOT timeline: prepare in summer, plant in fall.",
+   "problems": [
+    "Bermuda often pushes through gaps and edges. A Texas gardener calls Bermuda spots a task even with cardboard, while UC Yolo publishes a Bermuda-specific recipe; Austin Water says dig out and repeat after smothering.",
+    "Cardboard can slow water into the soil, and left in place it can block roots (Iowa State: break it up).",
+    "Takes weeks to months; the bed looks like a mulch pile meanwhile.",
+    "Compost under the cardboard is OK for ordinary grass but UC Yolo says leave it out for Bermuda, which compost may feed.",
+    "Wood chips alone do not stop Bermuda (UC IPM)."
+   ],
+   "slopes": "No digging or tilling, so fewer erosion problems than digging. Cardboard may slide on a steep slope; pin it and mulch at once (judgment). TPR advises against clearing the whole yard at once because of mud and erosion.",
+   "tree_roots": "Good option near trees because there is no digging. TPR suggests building beds around trees. Keep mulch off the trunk (judgment, no source opened).",
+   "clay": "No source on clay specifically.",
+   "cites": {
+    "months": [
+     2,
+     15
+    ],
+    "weeks": [
+     15,
+     2
+    ],
+    "kills_bermuda": [
+     13,
+     25,
+     16
+    ],
+    "layers": [
+     2,
+     13,
+     15
+    ],
+    "steps": [
+     2,
+     13,
+     15
+    ],
+    "good_for": [
+     2
+    ],
+    "problems": [
+     13,
+     15,
+     12,
+     25,
+     16
+    ],
+    "slopes": [
+     24
+    ],
+    "tree_roots": [
+     24
+    ],
+    "clay": []
+   }
+  },
+  {
+   "key": "dig_out",
+   "name": "Dig it out (spade or sod cutter)",
+   "months": [
+    4,
+    9
+   ],
+   "weeks": [
+    1,
+    8
+   ],
+   "kills_bermuda": "partly",
+   "layers": "No layers. Slice off the turf with about an inch of roots (Iowa State), then rake out roots, runners and rhizomes by hand.",
+   "steps": [
+    "2 to 3 days before: water, or dig 2 days after a soaking rain. Avoid soggy soil.",
+    "Day 1: cut the sod with a sharp flat spade or a rented sod cutter. Slide the blade about an inch under the grass and lift strips small enough to carry.",
+    "Day 1: for Bermuda, go back with a fork and pull every white rhizome and runner. Bag it; do not compost it (UC IPM says compost lawn waste thoroughly or it spreads).",
+    "Day 2: rake level and mulch right away to block weeds.",
+    "Weeks 2 to 8: check every 2 weeks and pull each Bermuda sprout. Austin Water says to expect 2 or 3 rounds before most Bermuda is gone.",
+    "After two clean checks: plant, or seed a native lawn if the area is going to turf."
+   ],
+   "good_for": "Small beds and edges, buffalograss or St. Augustine, anyone who needs plantable ground in days. Save Tarrant Water accepts it for its rebate (flat shovel, sod cutter, or till and rake) as long as no roots, runners or leaves remain.",
+   "problems": [
+    "Bermuda regrows from small root pieces (Austin Water). UC IPM says rhizomes are usually 1 to 6 inches deep but go deeper where soil has been tilled. LSU says hand removal alone does not work on common Bermuda in beds.",
+    "Cutting or tilling Bermuda in moist soil makes more plants (UC IPM). Cultivating and then drying in summer can kill rhizomes, but rain restarts them.",
+    "Heavy work, and you lose topsoil and organic matter (Iowa State).",
+    "Sod is heavy and needs somewhere to go."
+   ],
+   "slopes": "Bare soil erodes; mulch or seed at once and do slopes in sections (TPR advises against clearing everything at once).",
+   "tree_roots": "Spades and sod cutters can cut shallow roots. No source opened; judgment: hand dig inside the drip line and skip the sod cutter there.",
+   "clay": "Cut a couple of days after a soaking rain; avoid wet soil, which packs down (Iowa State).",
+   "cites": {
+    "months": [
+     17,
+     15
+    ],
+    "weeks": [
+     16,
+     15
+    ],
+    "kills_bermuda": [
+     16,
+     12,
+     23
+    ],
+    "layers": [
+     15
+    ],
+    "steps": [
+     15,
+     16,
+     12
+    ],
+    "good_for": [
+     17,
+     15
+    ],
+    "problems": [
+     16,
+     12,
+     23,
+     15
+    ],
+    "slopes": [
+     24
+    ],
+    "tree_roots": [],
+    "clay": [
+     15
+    ]
+   }
+  },
+  {
+   "key": "herbicide",
+   "name": "Herbicide (glyphosate and similar)",
+   "months": [
+    4,
+    10
+   ],
+   "weeks": [
+    4,
+    10
+   ],
+   "kills_bermuda": "yes",
+   "layers": "None. Spray green, actively growing leaves; Bermuda usually needs more than one spray.",
+   "steps": [
+    "Week 0: let the grass be green and growing. Georgia's guide says glyphosate has to be applied to actively growing Bermuda.",
+    "Week 1: read the label, wear the listed protection, spray on a calm day, and keep it off plants you want to keep.",
+    "Weeks 4 to 6 (judgment): look for regrowth and spray the green sprouts again. UGA says repeat treatments are needed for full control; UF says severe patches may take sequential sprays.",
+    "Wait at least 7 days after the last spray before tilling, scalping or aerating (UGA, UF).",
+    "Week 8 to 10: if the area looks clean, remove or plant through the dead turf, then mulch.",
+    "Timing note: UGA and UF both say fall sprays move into Bermuda's roots better than summer sprays. Those are lawn guides from Georgia and Florida, not Texas beds."
+   ],
+   "good_for": "Large Bermuda areas, or when you have run out of time or energy for plastic. Fast on St. Augustine and weeds.",
+   "problems": [
+    "I could not open a Texas A&M page on herbicide for Bermuda in beds; their pages blocked automated access. Everything here comes from Georgia, Florida and Louisiana and is out of state.",
+    "Many native gardeners avoid it. NPSOT's own list of kill methods offers a home mix of orange oil, 20 percent vinegar and dish soap instead, and says to expect several treatments.",
+    "Glyphosate harms nearly any green plant it touches (UGA, UF), so drift matters near plants you want.",
+    "It does not kill Bermuda seed already in the soil (UGA).",
+    "Grass-only products (fluazifop, sethoxydim) can be sprayed over most non-grass plants (LSU), which helps later in a planted bed."
+   ],
+   "slopes": "No source. Judgment: runoff and drift are worse on slopes; spray only on calm, dry days.",
+   "tree_roots": "No source. Follow the label near trees and shrubs.",
+   "clay": "No clay-specific source.",
+   "cites": {
+    "months": [
+     21,
+     22
+    ],
+    "weeks": [
+     21,
+     22
+    ],
+    "kills_bermuda": [
+     21,
+     22,
+     12
+    ],
+    "layers": [],
+    "steps": [
+     21,
+     22
+    ],
+    "good_for": [
+     21,
+     22,
+     23
+    ],
+    "problems": [
+     2,
+     21,
+     12,
+     23
+    ],
+    "slopes": [],
+    "tree_roots": [],
+    "clay": []
+   }
+  }
+ ],
+ "by_grass": {
+  "bermuda": {
+   "summary": "The hard case. It spreads by stolons above ground, rhizomes below, and seed (UC IPM, Seedsource). One method done once is unlikely to finish it.",
+   "what_changes": [
+    "Plan on follow-up: pull or spot treat sprouts for the first two growing months. Austin Water says most Bermuda is gone after 2 or 3 rounds.",
+    "Solarize longer (6 to 8 weeks or more) and only in peak summer. UC IPM says plastic over dormant winter Bermuda does nothing and weak-sun solarization can help it.",
+    "If you sheet mulch, use the UC Yolo Bermuda recipe: 4 cardboard layers and very thick mulch, no compost.",
+    "Do not till or chop it while the soil is damp; fragments root (UC IPM, Austin Water).",
+    "Georgia and Florida sources say fall glyphosate works better than summer.",
+    "Mow seedheads before they set seed when Bermuda grows nearby (UF)."
+   ],
+   "coming_back": "Austin Water: it regrows from small root pieces, so dig, wait a few weeks, repeat. UC IPM: cultivating plus drying kills plants and rhizomes but not seed in the soil. Central Texas Gardener: stray shoots get pulled with a dandelion puller. Seedsource: it spreads by seed, runners and rhizomes, and chopped or tilled pieces re-root. Duble: water and fertilizer let Bermuda invade buffalograss.",
+   "edging": "Edging that goes at least 6 inches into the soil (UF, for turf-to-bed separation); Austin Water suggests a shallow 6 inch trench or border stones as bed edging but does not promise it stops Bermuda. Judgment: edging slows rhizomes only, since stolons climb over the top, so set it 1 inch above grade and trim the lawn side every month or two.",
+   "cites": [
+    12,
+    13,
+    16,
+    21,
+    22,
+    25,
+    4,
+    6
+   ]
+  },
+  "st_augustine": {
+   "summary": "No opened Texas source describes its roots. Seedsource says it converts more easily than Bermuda with a sod cutter or similar tool.",
+   "what_changes": [
+    "Sod cutter or flat shovel works (Seedsource, Save Tarrant Water).",
+    "A Texas gardener says she has many times banished it with newspaper or cardboard (Central Texas Gardener).",
+    "UC Yolo lumps it with Bermuda and zoysia as warm-season grass with extensive roots that need to be killed, so do not skip follow-up.",
+    "Rake off surface runners (Seedsource)."
+   ],
+   "coming_back": "Left-over runners can re-root; rake them off. Expect fewer rounds than Bermuda (judgment).",
+   "edging": "A standard 4 to 6 inch edge (judgment).",
+   "cites": [
+    6,
+    13,
+    17,
+    25
+   ]
+  },
+  "zoysia": {
+   "summary": "No Texas source opened on zoysia. UC Yolo groups it with Bermuda and St. Augustine as warm-season grass with extensive roots that can survive long dry spells.",
+   "what_changes": [
+    "Judgment: treat it like Bermuda: summer solarize 8 weeks or cover with 4 layers of cardboard and thick mulch, then follow up on sprouts.",
+    "Dig out strips and check for left pieces."
+   ],
+   "coming_back": "Not sourced. Expect regrowth from stolons and rhizomes (judgment).",
+   "edging": "Same 6 inch edge as Bermuda (judgment).",
+   "cites": [
+    13
+   ]
+  },
+  "fescue": {
+   "summary": "Cool-season turf; UC Yolo says it is easy to remove: stop watering in summer and dig it out, or use one of the warm-season methods.",
+   "what_changes": [
+    "Sheet mulch with 1 inch of compost under the mulch is fine for fescue (UC Yolo; compost is the Bermuda exception).",
+    "Judgment: summer plastic or cardboard works well because fescue struggles in North Texas summer heat."
+   ],
+   "coming_back": "Judgment: dig out crowns so clumps do not re-sprout.",
+   "edging": "Standard 4 to 6 inch border (judgment).",
+   "cites": [
+    13,
+    2
+   ]
+  },
+  "buffalograss": {
+   "summary": "Duble (Texas Cooperative Extension) says buffalograss has no rhizomes and is destroyed readily by cultivation, so it can be removed from beds easily. It is already a native lawn, so ask whether the user wants to keep it.",
+   "what_changes": [
+    "Cardboard and mulch or digging both work without the Bermuda caution.",
+    "Check for Bermuda mixed in first; Duble says irrigated, fertilized buffalograss gets invaded."
+   ],
+   "coming_back": "Judgment: seedlings from burs are possible; mulch and watch.",
+   "edging": "Standard border.",
+   "cites": [
+    4
+   ]
+  },
+  "weeds": {
+   "summary": "Depends on the weeds. Annual weeds: cut low, cover with cardboard and mulch. Perennial grasses such as Bermuda or Johnsongrass need the Bermuda plan; Seedsource names Johnsongrass as a particular problem.",
+   "what_changes": [
+    "Identify the main weed first; a county extension office can help (judgment).",
+    "Cultivation brings buried seed up (UC solarization guide: stay shallow)."
+   ],
+   "coming_back": "The seed bank stays in the soil; mulch deeply.",
+   "edging": "Mulch 2 to 4 inches (Iowa State).",
+   "cites": [
+    11,
+    14,
+    15
+   ]
+  },
+  "bare_dirt": {
+   "summary": "Nothing to kill, but weed seed will sprout when you plant. Iowa State's stale seedbed method: till or rake, wait 2 to 4 weeks, hoe or spot spray the first flush, then mulch.",
+   "what_changes": [
+    "Seedsource says wait 2 to 3 weeks, see what sprouts, and lightly till again before seeding natives.",
+    "Mulch at once if you are not seeding."
+   ],
+   "coming_back": "Seed blows in from neighbors; keep 2 to 4 inches of mulch.",
+   "edging": "Border to keep lawn grass out.",
+   "cites": [
+    11,
+    15
+   ]
+  }
+ },
+ "after": {
+  "till": {
+   "answer": "Sources disagree. Austin Water says till the planting bed to 6 inches after turf removal and add compost-amended soil. Iowa State says tilling is fine after clearing, with a 2 to 4 week wait for weeds to sprout. UC says after solarizing stay shallower than about 3 inches. AgriLife advice relayed by TCEQ says use only native soil when backfilling trees and shrubs. For live Bermuda, do not till while soil is moist.",
+   "judgment": "My pick: skip tilling unless the soil is compacted; rake, plant, mulch.",
+   "cites": [
+    16,
+    15,
+    14,
+    19,
+    12
+   ]
+  },
+  "compost": {
+   "answer": "NPSOT says you can mix in a layer of compost if you want to add nutrients; Austin Water says 1 inch of compost improves water holding. AgriLife advice via TCEQ says no amendments when planting large shrubs and trees. UC Yolo says no compost under a Bermuda sheet mulch. TPR's article says natives suited to the soil need no extra soil. I found no Texas source with a compost rate for Blackland clay.",
+   "cites": [
+    2,
+    16,
+    19,
+    13,
+    24
+   ]
+  },
+  "mulch": {
+   "answer": "NPSOT: 1 to 2 inches after planting; 3 inches of wood mulch over cardboard when killing turf. Iowa State: 2 to 4 inches. LSU: 2 to 3 inches around shrubs, 3 to 4 around trees.",
+   "cites": [
+    2,
+    15,
+    23
+   ]
+  },
+  "planting_windows": {
+   "perennials_shrubs_trees": "Fall. NPSOT says it is too hot to plant in summer or late spring, and to prepare in summer and plant in fall. TCEQ relaying AgriLife puts tree and shrub planting in September through December, since roots grow whenever soil is above about 40 F (Bexar County AgriLife says the same, provisional). Austin Water's program allows fall and spring, not summer, with fall best for trees, shrubs and many perennials and spring good for perennials already through one dormancy at the nursery. I found no North Texas first-and-last safe planting dates.",
+   "seed": "Native wildflower seed timing: no source opened. Native lawn grass seed: spring to early summer, see native_lawn.",
+   "cites": [
+    2,
+    19,
+    20,
+    16
+   ]
+  },
+  "first_year_watering": {
+   "answer": "NPSOT: water new plants deeply once or twice a week, especially in dry spells, then taper. TCEQ/AgriLife: water thoroughly at planting to settle soil. No numeric schedule for seed beyond native_lawn.",
+   "cites": [
+    2,
+    19
+   ]
+  },
+  "after_solarizing": "Texas A&M advises adding compost afterward because heat kills helpful microbes along with pests.",
+  "after_solarizing_cites": [
+   1
+  ]
+ },
+ "native_lawn": {
+  "timing": {
+   "answer": "Duble (Texas Cooperative Extension): April and May are best for treated seed; irrigation extends this to July and August; untreated seed in fall will not come up until the next spring or summer. USDA: prepare the seedbed ahead of spring planting. Seedsource: seed once soil has had 10 nights in a row above 55 F and allow 60 to 75 days before first frost; its Native Sun Turf page says plant spring to late summer.",
+   "cites": [
+    4,
+    5,
+    8,
+    7
+   ]
+  },
+  "seed_to_soil": {
+   "answer": "Bare firm soil, then press or lightly rake seed in. Duble: seed broadcast on the surface may sprout when there is no moisture below it, so drilling is safer in dry conditions. USDA: drag or roll after broadcasting for contact. Seedsource: bury seed no deeper than about twice its width, never bury small seed. USDA's depth figure was garbled in my copy.",
+   "cites": [
+    4,
+    5,
+    11
+   ]
+  },
+  "watering": {
+   "answer": "Duble: treated seed planted in May germinates in 7 to 10 days if moist, and sits dormant if dry. USDA: emergence in 7 to 21 days; water to keep the surface from drying. Seedsource: a good soak, then frequent shallow watering until blades show. After that Duble says 1 inch per week keeps it green and unwatered turf goes brown in summer; USDA (citing Colorado State) says 1 to 2 inches every 2 to 4 weeks in summer; Seedsource says no extra water once established.",
+   "cites": [
+    4,
+    5,
+    8
+   ]
+  },
+  "weeds": {
+   "answer": "Seedsource: heavier seeding fills faster and cuts weed chances; remove cool-season turf, wait 2 to 3 weeks, till again. USDA allows a pre-emergent herbicide with plugs. Duble: skip nitrogen and extra water if Bermuda is unwanted.",
+   "cites": [
+    11,
+    6,
+    4,
+    5
+   ]
+  },
+  "mowing": {
+   "answer": "Sources conflict. Duble: 2 to 3 inches, weekly at shorter heights. Seedsource: mows its buffalograss once a year in late February; Native Sun reaches 5 to 8 inches unmown.",
+   "cites": [
+    4,
+    8,
+    7
+   ]
+  },
+  "sun": {
+   "answer": "Full sun. Duble: not adapted to shaded sites. Seedsource's Native Sun Turf page says plant in full sun and Thunder Turf says lawns that get plenty of sun. The Seedsource pages also print Full, Partial and Dappled Shade icons without saying which are active.",
+   "cites": [
+    4,
+    6,
+    7
+   ]
+  },
+  "shade": {
+   "answer": "No source says it survives shade; Duble says it is not adapted to shade.",
+   "cites": [
+    4
+   ]
+  },
+  "traffic_dogs": {
+   "answer": "Duble: low-use turf only, it does not persist where use is intensive. USDA: low-traffic areas. No source on dog urine or digging; gap.",
+   "cites": [
+    4,
+    5
+   ]
+  },
+  "rates": {
+   "independent": [
+    {
+     "source": 4,
+     "statement": "Duble: 2 to 4 lb per 1,000 sq ft broadcast for sites without water, 4 to 6 lb broadcast for cover in a few months with water, 0.5 lb if drilled; irrigated sites can use a reduced rate (the fraction is garbled in my copy). Fall untreated seed: 2 to 4 lb per 1,000 sq ft. All for treated seed in late spring and summer.",
+     "acre_equivalent": "87 to 174 lb/acre (2 to 4); 174 to 261 lb/acre (4 to 6)"
+    },
+    {
+     "source": 5,
+     "statement": "USDA: 3 to 5 lb per 1,000 sq ft broadcast for lawns (credited to Colorado State); pasture 8 to 26 lb per acre of pure live seed; about 50,000 seed per pound.",
+     "acre_equivalent": "131 to 218 lb/acre"
+    }
+   ],
+   "sellers": [
+    {
+     "source": 6,
+     "statement": "Thunder Turf: Lawn and Garden: 1 LB covers 340 sq ft. Open Space: 32 LB per acre. Sizes list 45.2 oz / 1000sf, 5 LB / 1,700 sf, 10 LB / 3,400 sf, 20 LB / 6,800 sf.",
+     "per_1000sf": "2.94 lb (340 sq ft per lb); 2.83 lb (45.2 oz); 2.94 lb (5 lb per 1,700)",
+     "acre_equivalent": "128 lb/acre lawn vs 32 lb/acre open space"
+    },
+    {
+     "source": 7,
+     "statement": "Native Sun Turf: Lawn and Garden: 1 LB covers 340 sq ft. Open Space: 33 LB per acre. Sizes: 3 LB / 1,000 sf, 5 LB / 1,700 sf, 10 LB / 3,400 sf, 20 LB / 6,800 sf.",
+     "per_1000sf": "2.94 lb (340 sq ft per lb); 3.0 lb (3 lb per 1,000)",
+     "acre_equivalent": "128 lb/acre lawn vs 33 lb/acre open"
+    },
+    {
+     "source": 8,
+     "statement": "Buffalograss alone: Lawn and Garden: 1 LB covers 300 sq ft. Open Space: 22 LB per acre.",
+     "per_1000sf": "3.33 lb",
+     "acre_equivalent": "145 lb/acre"
+    },
+    {
+     "source": 9,
+     "statement": "Blue grama alone: Lawn and Garden: 1 LB covers 5000 sq ft. Open Space: 4 LB per acre.",
+     "per_1000sf": "0.2 lb",
+     "acre_equivalent": "9 lb/acre"
+    },
+    {
+     "source": 10,
+     "statement": "Curly mesquite alone: Lawn and Garden: 1 LB covers 2500 sq ft. Open Space: 6 LB per acre.",
+     "per_1000sf": "0.4 lb",
+     "acre_equivalent": "17 lb/acre"
+    }
+   ],
+   "comparison": "The mixes' lawn rate, about 2.9 lb per 1,000 sq ft total, falls inside Duble's 2 to 4 lb broadcast range and just under USDA's 3 to 5 lb. But those independent rates are for buffalograss alone, and the mix has three species with no stated buffalograss share, so its buffalograss rate may be well below them. The sellers' open-space rate is about a quarter of the lawn rate, and they say it needs longer to fill. The pages do not say whether the seed is treated or bur.",
+   "conflicts_inside_seller_pages": "Thunder Turf's size list says 45.2 oz per 1000 sf (2.83 lb) while 340 sq ft per lb works out to 2.94 lb per 1,000, a difference of about 4 percent. Native Sun's 3 lb per 1,000 sq ft against 340 sq ft per lb (2.94) is also slightly off. The tool should quote one figure and say which page.",
+   "cites": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "bermuda_invasion": "Duble and Seedsource both say Bermuda invades native turf, especially with extra water and fertilizer, so kill it first and do not feed the lawn.",
+  "cites": [
+   4,
+   5,
+   6,
+   7,
+   11
+  ]
+ },
+ "safety": [
+  {
+   "text": "Call 811 before any digging, even in your own yard. The Railroad Commission says homeowners, excavators and contractors must call at least two days ahead, and the call is free. Texas811's own homeowner page blocked me, so I did not confirm 'two business days' wording or any depth rule.",
+   "cites": [
+    18
+   ]
+  },
+  {
+   "text": "City permits: no opened source says a permit is needed to remove grass or make a bed. Austin Water and Save Tarrant Water require pre-approval or a pre-application BEFORE you remove turf if you want the rebate. Austin also notes the strip between sidewalk and street is often a public right-of-way or utility easement.",
+   "cites": [
+    16,
+    17
+   ]
+  },
+  {
+   "text": "HOA: NPSOT says deed restrictions often cover upkeep and approved plants, and advises checking the bylaws. TPR says some HOAs and city codes limit tall flowers and grasses in front yards. Whether notice is needed depends on your HOA, so the tool should say 'check', not 'required'.",
+   "cites": [
+    3,
+    24
+   ]
+  },
+  {
+   "text": "Sprinklers: flag heads and lines first. Save Tarrant Water requires capping or removing heads in the new bed and Austin Water recommends drip conversion.",
+   "cites": [
+    17,
+    16
+   ]
+  },
+  {
+   "text": "Herbicide: follow the label; glyphosate harms most green plants it touches.",
+   "cites": [
+    21,
+    22
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "Soil Solarization (EHT-087), Masabni and Franco",
+   "publisher": "Texas A&M AgriLife Extension",
+   "url": "https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/soil_solarization.pdf",
+   "note": "Texas. Saved as solar_aggie.pdf. Vegetable-garden focus; never mentions Bermuda."
+  },
+  {
+   "id": 2,
+   "title": "Start a Native Plant Garden",
+   "publisher": "Native Plant Society of Texas",
+   "url": "https://npsot.org/resources/start-a-native-garden",
+   "note": "Texas. Saved as npsot_start.html."
+  },
+  {
+   "id": 3,
+   "title": "Wildscaping and Your HOA",
+   "publisher": "Native Plant Society of Texas",
+   "url": "https://www.npsot.org/resources/wildscaping-and-your-hoa/",
+   "note": "Texas. Saved as npsot_hoa.html."
+  },
+  {
+   "id": 4,
+   "title": "Buffalo Grass, Richard L. Duble",
+   "publisher": "Texas Cooperative Extension (now AgriLife), hosted on plantanswers.com",
+   "url": "https://plantanswers.com/turf/publications/buffalo.html",
+   "note": "Texas. Undated, older publication. Saved as plant_buffalo.html."
+  },
+  {
+   "id": 5,
+   "title": "Buffalograss Plant Guide (BODA2)",
+   "publisher": "USDA NRCS",
+   "url": "https://plants.usda.gov/DocumentLibrary/plantguide/pdf/pg_boda2.pdf",
+   "note": "Federal. Its lawn rate is credited to Colorado State Extension, not a Texas study. Saved as usda_boda2.pdf."
+  },
+  {
+   "id": 6,
+   "title": "Thunder Turf (item 2863)",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/thunder-turf/",
+   "note": "Seller, New Braunfels TX. Saved as thunder.html."
+  },
+  {
+   "id": 7,
+   "title": "Native Sun Turf (item 2849)",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/native-sun-turf/",
+   "note": "Seller. Saved as nativesun.html."
+  },
+  {
+   "id": 8,
+   "title": "Buffalograss",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/buffalograss/",
+   "note": "Seller. Saved as ss_buffalo.html."
+  },
+  {
+   "id": 9,
+   "title": "Blue Grama",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/blue-grama/",
+   "note": "Seller. Saved as ss_bluegrama.html."
+  },
+  {
+   "id": 10,
+   "title": "Curly Mesquite",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/curly-mesquite/",
+   "note": "Seller. Saved as ss_curly.html."
+  },
+  {
+   "id": 11,
+   "title": "How To Grow Native Seeds",
+   "publisher": "Native American Seed (seller)",
+   "url": "https://seedsource.com/how-to-grow-native-seeds/",
+   "note": "Seller advice on seedbeds and seed contact. Saved as ss_howto.html."
+  },
+  {
+   "id": 12,
+   "title": "Bermudagrass Pest Notes",
+   "publisher": "UC IPM, University of California",
+   "url": "https://ipm.ucanr.edu/home-and-landscape/bermudagrass/",
+   "note": "OUT OF STATE (California), used to fill a Texas gap. Saved as ucipm_bermuda.html. Seedsource itself links to this page for Bermuda management."
+  },
+  {
+   "id": 13,
+   "title": "How to Remove a Lawn (Yolo County Master Gardeners)",
+   "publisher": "University of California Cooperative Extension",
+   "url": "https://class.ucanr.edu/sites/default/files/2014-03/187332.pdf",
+   "note": "OUT OF STATE (California). Only opened source with a separate Bermuda sheet-mulch recipe. Saved as uc_187332.pdf."
+  },
+  {
+   "id": 14,
+   "title": "Soil Solarization for Gardens and Landscapes",
+   "publisher": "UC IPM, University of California",
+   "url": "http://ucanr.edu/sites/Solarization/files/114635.pdf",
+   "note": "OUT OF STATE (California). Named as further reading by the Texas A&M solarization sheet. Saved as uc_114635.pdf."
+  },
+  {
+   "id": 15,
+   "title": "How to Kill Grass to Create a New Garden Bed",
+   "publisher": "Iowa State University Extension",
+   "url": "https://yardandgarden.extension.iastate.edu/how-to/how-kill-grass-create-new-garden-bed",
+   "note": "OUT OF STATE (Iowa). Cool-climate turf assumed. Used for layer depths. Saved as iastate.html."
+  },
+  {
+   "id": 16,
+   "title": "WaterWise Landscape Rebate FAQs",
+   "publisher": "Austin Water (City of Austin)",
+   "url": "https://www.austintexas.gov/water/water-wise-landscaping-rebate-faqs",
+   "note": "Texas city program (Central Texas). Saved as austin_faq.html."
+  },
+  {
+   "id": 17,
+   "title": "Go N Grow Gardens turf-removal rebate",
+   "publisher": "Save Tarrant Water (Fort Worth area utilities)",
+   "url": "https://savetarrantwater.com/texas-landscape-incentives/",
+   "note": "Texas, North Texas. Saved as tarrant_inc.html."
+  },
+  {
+   "id": 18,
+   "title": "Before Digging Under Your Property: Call 811 (news release, Aug 11 2020)",
+   "publisher": "Railroad Commission of Texas",
+   "url": "https://rrc.texas.gov/news/081120-811-day",
+   "note": "Texas state agency. Saved as rrc811.html."
+  },
+  {
+   "id": 19,
+   "title": "Fall is Ideal for Planting Trees and Shrubs in Texas (newsletter item quoting AgriLife)",
+   "publisher": "Texas Commission on Environmental Quality newsletter",
+   "url": "https://content.govdelivery.com/accounts/TXTCEQ/bulletins/11cf412",
+   "note": "Texas. Secondhand: relays AgriLife advice, circa 2015. Saved as tfs_fall.html."
+  },
+  {
+   "id": 20,
+   "title": "Fall is for Planting",
+   "publisher": "Texas A&M AgriLife Extension, Bexar County",
+   "url": "https://bexar-tx.tamu.edu/?p=2225",
+   "note": "Texas. NOT SAVED: site blocks curl, read through a fetch tool summary only, so provisional."
+  },
+  {
+   "id": 21,
+   "title": "Bermudagrass Control in Southern Lawns (B 1393)",
+   "publisher": "University of Georgia Extension",
+   "url": "https://fieldreport.caes.uga.edu/publications/B1393/",
+   "note": "OUT OF STATE (Georgia). Saved as uga_b1393.html."
+  },
+  {
+   "id": 22,
+   "title": "Common Bermudagrass Contamination Management in Florida Turfgrasses (AG499)",
+   "publisher": "UF/IFAS Extension",
+   "url": "https://ask.ifas.ufl.edu/publication/AG499/pdf",
+   "note": "OUT OF STATE (Florida). Lawn-focused. Saved as uf_ag499.pdf."
+  },
+  {
+   "id": 23,
+   "title": "Controlling Weeds in Flowerbeds",
+   "publisher": "LSU AgCenter",
+   "url": "https://www.lsuagcenter.com/portals/communications/publications/agmag/archive/2012/winter/controlling-weeds-in-flowerbeds",
+   "note": "OUT OF STATE (Louisiana). Saved as lsu_beds.html."
+  },
+  {
+   "id": 24,
+   "title": "A guide to converting your lawn into a wildlife-friendly garden",
+   "publisher": "Texas Public Radio, republishing national reporting",
+   "url": "https://www.tpr.org/2026-05-21/a-guide-to-converting-your-lawn-into-a-wildlife-friendly-garden",
+   "note": "News article, not extension; quotes Kansas City and Maryland practitioners. Saved as tpr_guide.html."
+  },
+  {
+   "id": 25,
+   "title": "Banish Bermuda grass for gardens (blog post)",
+   "publisher": "Central Texas Gardener (PBS show blog)",
+   "url": "https://www.centraltexasgardener.org/2013/02/banish-bermuda-grass-for-gardens/",
+   "note": "Texas, Austin area; one gardener's experience, not research. Saved as ctg_bermuda.html."
+  },
+  {
+   "id": 26,
+   "title": "Removal of Bermuda Grass (Ask Extension answer)",
+   "publisher": "Ask Extension (Michigan State Extension volunteer answer)",
+   "url": "https://ask.extension.org/kb/faq.php?id=875591",
+   "note": "OUT OF STATE (Michigan). Mostly quotes UC IPM. Saved as ext_875591.html."
+  }
+ ],
+ "conflicts": [
+  "Does solarization kill Bermuda? UC Yolo says solarize at least 6 weeks; UC IPM calls clear plastic effective for Bermuda plants and seed in high radiation; the UC solarization guide says Bermuda rhizomes may be controlled if not deeply buried but perennials are harder; Texas A&M's sheet (vegetable plots) never mentions Bermuda. A Michigan Ask Extension answer says solarization tends to work better in other regions. Marked sources disagree.",
+  "Black plastic: Texas A&M says do not use black or white for solarization (not enough heat). UC IPM and Iowa State use opaque plastic for light exclusion, 6 to 8 weeks. Different mechanisms; the tool must not call black plastic solarization.",
+  "Sheet mulching Bermuda: UC Yolo publishes a Bermuda recipe, a Texas gardener says Bermuda spots are a task, Austin Water says dig out and repeat after smothering.",
+  "Till or not: Austin Water says till to 6 inches and add compost; UC says stay under 3 inches after solarizing and do not till wet Bermuda; AgriLife via TCEQ says native soil only for trees and shrubs.",
+  "Compost: optional (NPSOT), 1 inch (Austin Water), none under Bermuda (UC Yolo), none for tree and shrub holes (AgriLife via TCEQ).",
+  "Mulch depth: NPSOT 1 to 2 inches over plantings and 3 over cardboard; Iowa State 2 to 4; LSU 2 to 4 by plant.",
+  "Mowing a native lawn: Duble 2 to 3 inches; Seedsource once a year in February.",
+  "Native lawn water: Duble 1 inch a week for green turf; Seedsource none once established; USDA 1 to 2 inches every 2 to 4 weeks in summer.",
+  "Full sun: NPSOT says 6 or more hours; Save Tarrant Water requires at least 8 hours for its pollinator garden.",
+  "Seedsource lawn rate for Thunder Turf is stated three ways that differ by about 4 percent, and the lawn rate is 4 times the same page's open-space rate.",
+  "Seedsource sun icons list Full, Partial and Dappled Shade while the text says plenty of sun or full sun."
+ ],
+ "gaps": [
+  "No Texas A&M AgriLife page was readable on herbicide for killing Bermuda before a bed, or on Bermuda coming back. agrilifeextension.tamu.edu and several county sites returned Cloudflare block pages. The Bermuda home-lawn calendar page, read through a fetch tool, did not cover removal. Herbicide guidance here is from Georgia, Florida and Louisiana, marked out of state.",
+  "No Neil Sperry page found. Lady Bird Johnson Wildflower Center was excluded and not opened.",
+  "No Dallas, Plano, Frisco or Fort Worth city page on how to kill grass; only Save Tarrant Water's rebate rules (Fort Worth area) and Austin Water. San Antonio not found.",
+  "Texas A&M sheet-mulching handout (twri.tamu.edu) returned page not found. Dallas County Master Gardener pages were blocked.",
+  "No source on zoysia or St. Augustine biology, tree roots, dog use, or foot traffic limits for native mixes. No independent Texas source on blue grama or curly mesquite seeding.",
+  "No Texas A&M figures for first and last safe fall planting dates in North Texas, no compost rate for Blackland clay, no source on wildflower seed timing.",
+  "AgriLife Bexar fall planting page read only through a fetch tool summary and not saved.",
+  "USDA planting-depth figure and Duble's irrigated-rate fraction are garbled in my extraction."
+ ]
+}
