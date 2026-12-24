@@ -1,6 +1,6 @@
 """After it's planted: dates, how plants are doing, notes, the calendar file, and nothing private in a shared link. python scripts/test_grow.py [--shots DIR]"""
 import datetime, functools, http.server, json, os, pathlib, re, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None; ok = True
 if shots: shots.mkdir(parents=True, exist_ok=True)
 def check(n, g, d=""):

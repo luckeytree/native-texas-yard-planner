@@ -1,7 +1,7 @@
 """The first visit: address, place facts, guide, sample yard, suggested plantings, hand placement, share link, printable plan.
 Usage: python scripts/test_first.py --shots DIR [--live]   Outside services are faked unless --live, which uses a public garden's address."""
 import http.server, json, pathlib, sys, threading, functools, io
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 from PIL import Image
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]); shots.mkdir(parents=True, exist_ok=True); live = "--live" in sys.argv; bad = 0
 class Q(http.server.SimpleHTTPRequestHandler):

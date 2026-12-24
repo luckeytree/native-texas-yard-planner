@@ -1,7 +1,7 @@
 """View mode checks on a pretend yard: opens, turns, zooms, plants show and can be clicked, seasons change, errors are handled.
 Usage: python scripts/test_view.py scripts/test-yard.json [--shots DIR]"""
 import json, pathlib, sys, tempfile
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; site = root / __import__("os").environ.get("YARD_SITE", "site")
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)

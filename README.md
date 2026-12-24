@@ -31,7 +31,7 @@ python -m http.server 8000 --directory site
 
 Then open <http://localhost:8000/yard-map.html>.
 
-Plant photos aren't in this repository, because each one has its own license. Pages show our drawings until you add photos. The credits and links are in `web/plant-photos.js`.
+Plant photos aren't in this repository, because each one has its own license. Pages show our drawings until you add photos. The credits and links are in `web/plant-photos.js` and `web/weeds.js`.
 
 ## Where things are
 
@@ -55,7 +55,8 @@ You can use, change and share our code, drawings and writing, even in something 
 - **Code and plant drawings:** [MIT License](LICENSE). Keep the license file with any copy.
 - **Plant facts and garden advice:** [Creative Commons Attribution 4.0](LICENSE-CC-BY-4.0.txt). Credit "Native Texas Yard Planner contributors", link to this project and to the license, and say if you changed anything. This covers how we wrote them, wherever they appear, including in `research/` and `web/`.
 
-Two things aren't ours to share:
+These aren't ours, and each has its own terms:
 
-- **Plant photos** belong to their photographers. The license for each is in `web/plant-photos.js`.
-- **Map, soil, weather and height data** comes live from public services, and each has its own terms.
+- **Plant photos** belong to their photographers. The license for each is in `web/plant-photos.js` or `web/weeds.js`.
+- **Map, soil, weather and height data** comes live from public services.
+- **The laser survey reader** in `web/laz/` is [laz-perf](https://github.com/hobuinc/laz-perf) by Hobu, Inc., under the [Apache License 2.0](web/laz/LICENSE.txt).

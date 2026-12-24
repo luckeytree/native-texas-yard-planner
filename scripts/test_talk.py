@@ -1,7 +1,7 @@
 """June's words type out: fast, finished by a tap, whole for a screen reader, never holding up a button, and off for anyone who asked for less motion.
 Usage: python scripts/test_talk.py [--shots DIR]"""
 import functools, http.server, os, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None; ok = True
 if shots: shots.mkdir(parents=True, exist_ok=True)
 def check(n, good, more=""):

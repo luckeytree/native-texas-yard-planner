@@ -1,7 +1,7 @@
 """At every lesson step, on six screen sizes and with the biggest text: is the thing June or Pearl points at on screen, uncovered, and is their card on screen too?
 Usage: python scripts/test_lesson_fit.py [d l t p w z b] [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; A = sys.argv[1:]; shots = pathlib.Path(A[A.index("--shots") + 1]) if "--shots" in A else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):

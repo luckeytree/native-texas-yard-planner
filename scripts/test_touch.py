@@ -1,7 +1,7 @@
 """Editing by finger: pan before picking, drag a corner with the magnifier, step buttons, and View controls that never run off the side.
 Usage: python scripts/test_touch.py [--shots DIR]"""
 import functools, http.server, json, os, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True

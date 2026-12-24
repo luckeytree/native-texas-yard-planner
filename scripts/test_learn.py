@@ -1,6 +1,6 @@
 """Learn page and plant quiz. python scripts/test_learn.py [--shots DIR]"""
 import functools, http.server, json, pathlib, re, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[2]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 class H(http.server.SimpleHTTPRequestHandler):

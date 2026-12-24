@@ -1,7 +1,7 @@
 """Finding the exact house, picking a different one, and getting home from anywhere. Every outside service is pretend. python scripts/test_home.py [--shots DIR]"""
 import base64, functools, http.server, io, json, os, pathlib, sys, threading, urllib.parse
 from PIL import Image, ImageDraw
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[2]) if "--shots" in sys.argv else None; bad = 0
 if shots: shots.mkdir(parents=True, exist_ok=True)
 def check(n, ok, why=""):
@@ -39,7 +39,7 @@ with sync_playwright() as pw:
         g.click("#toHome"); g.click("[data-to=new]"); g.wait_for_timeout(500); L = shelf(g); check(n + ": a new yard starts clean", g.is_visible("#hello") and not saved(g)["objs"]); check(n + ": the old one is put away without its photo", len(L) == 1 and L[0]["photo"] and not L[0]["doc"]["bg"] and L[0]["doc"]["name"] == "Mom's <b>yard</b>", str(L)[:200])
         g.click("#toHome"); snap(g, n + "-6-two"); check(n + ": it's listed, as plain text", "Mom's <b>yard</b>" in g.inner_text("#homeBox") and g.locator("#homeBox b").count() == 0); g.click("[data-open]"); g.wait_for_timeout(1500); s3 = saved(g)
         check(n + ": opening it brings everything back, photo too", len(s3["objs"]) == 2 and s3["bg"] and s3["bg"]["w"] == 400 and "Microsoft" in s3["bg"]["homes"] and not shelf(g), (len(s3["objs"]), bool(s3["bg"]), len(shelf(g)))); check(n + ": and doesn't ask about the house", not g.is_visible("#mineAsk"))
-        g.click("#toHome"); g.click("[data-to=new]"); g.wait_for_timeout(300); g.click("#toHome"); g.click("[data-drop]"); check(n + ": deleting asks first", "Delete for good?" in g.inner_text("#homeBox") and len(shelf(g)) == 1); g.click("[data-drop]"); g.wait_for_timeout(200); check(n + ": then deletes", not shelf(g)); g.keyboard.press("Escape"); check(n + ": Escape closes it", not g.is_visible("#homeBox")); g.close()
+        g.click("#toHome"); g.click("[data-to=new]"); g.wait_for_timeout(300); g.click("#toHome"); g.click("[data-drop]"); check(n + ": deleting asks first", "Really delete?" in g.inner_text("#homeBox") and len(shelf(g)) == 1); g.click("[data-drop]"); g.wait_for_timeout(200); check(n + ": then deletes", not shelf(g)); g.keyboard.press("Escape"); check(n + ": Escape closes it", not g.is_visible("#homeBox")); g.close()
     mode["point"] = True
     for how in ("list", "map"):
         g = page(1000, 700); find(g); was = g.is_visible("#mineAsk")

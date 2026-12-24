@@ -1,6 +1,6 @@
 """Standing in the yard and watching a year. python scripts/test_walk.py [yard.json] [--shots DIR]"""
 import functools, http.server, json, os, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None; ok = True; mine = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith(".json") else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 def check(n, g, d=""):

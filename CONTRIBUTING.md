@@ -28,7 +28,7 @@ It finds missing facts, citations that point nowhere, and links to plants we don
 
 1. Open an issue first for anything bigger than a small fix, so nobody does the work twice.
 2. Keep it plain. The pages have no framework, and they must work on a phone and with a keyboard.
-3. Run the tests for what you touched. `python scripts/test_map.py` covers the map. You'll need `pip install playwright pillow` and `playwright install chromium` once.
+3. Run the tests for what you touched. `python scripts/run_tests.py map` covers the map, and leaving off the name runs them all. You'll need `pip install playwright pillow` and `playwright install chromium` once. Tests that need plant photos will fail on your computer, because the photos aren't in this project. GitHub adds them and runs every test when you open a pull request.
 
 ## Two rules that don't bend
 

@@ -1,0 +1,2305 @@
+[
+ {
+  "key": "st-shade-tree",
+  "name": "Big shade tree (drops leaves)",
+  "form": "tree",
+  "tall": [
+   35,
+   70,
+   45
+  ],
+  "wide": [
+   30,
+   50,
+   35
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "yellow fall",
+   "orange fall",
+   "red fall",
+   "purple fall"
+  ],
+  "covers": [
+   "lacebark elm",
+   "chinese elm",
+   "drake elm",
+   "Ginkgo",
+   "Zelkova",
+   "shantung maple",
+   "tulip poplar",
+   "sycamore",
+   "london plane",
+   "willow",
+   "ash",
+   "silver maple",
+   "red maple",
+   "Liriodendron",
+   "Platanus",
+   "Salix"
+  ],
+  "caution": "Big roots and canopy: keep well away from the house, pipes and power lines. Some are weak-wooded or short-lived here (willow, silver maple).",
+  "invasiveMembers": [
+   "Siberian elm",
+   "Chinaberry",
+   "Tree of heaven",
+   "Princess tree",
+   "Chinese tallow"
+  ],
+  "near": [
+   "pistache",
+   "jmaple"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: ulmus parvifolia",
+    "https://plants.ces.ncsu.edu/plants/ulmus-parvifolia/"
+   ],
+   [
+    "NC State Plant Toolbox: ginkgo biloba",
+    "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/"
+   ]
+  ]
+ },
+ {
+  "key": "st-flowering-tree",
+  "name": "Small flowering tree",
+  "form": "tree",
+  "tall": [
+   12,
+   30,
+   20
+  ],
+  "wide": [
+   10,
+   25,
+   18
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   2,
+   5
+  ],
+  "colors": [
+   "pink",
+   "white",
+   "rose red",
+   "purple",
+   "green leaf only"
+  ],
+  "covers": [
+   "flowering cherry",
+   "yoshino cherry",
+   "kwanzan cherry",
+   "crabapple",
+   "saucer magnolia",
+   "tulip magnolia",
+   "star magnolia",
+   "purple smoke tree",
+   "golden rain tree",
+   "mimosa",
+   "silk tree",
+   "Malus",
+   "Cotinus coggygria",
+   "Koelreuteria",
+   "Albizia"
+  ],
+  "caution": "Seeds, pits or leaves of some are poisonous to pets (cherry, crabapple). Fallen fruit can be messy.",
+  "invasiveMembers": [
+   "Mimosa (Albizia julibrissin)",
+   "Golden rain tree"
+  ],
+  "near": [
+   "pear",
+   "crape",
+   "plum"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: prunus x yedoensis",
+    "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis/"
+   ],
+   [
+    "NC State Plant Toolbox: malus",
+    "https://plants.ces.ncsu.edu/plants/malus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-summer-tree",
+  "name": "Multi-trunk summer-flowering tree",
+  "form": "tree",
+  "tall": [
+   10,
+   20,
+   14
+  ],
+  "wide": [
+   8,
+   18,
+   12
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   5,
+   9
+  ],
+  "colors": [
+   "purple",
+   "lavender",
+   "pink",
+   "white",
+   "blue"
+  ],
+  "covers": [
+   "Vitex",
+   "chaste tree",
+   "lilac chaste tree",
+   "texas lilac",
+   "shoal creek vitex"
+  ],
+  "caution": "Seeds itself around. Plant the native desert willow if you want a similar look.",
+  "invasiveMembers": [
+   "Vitex (lilac chaste tree)"
+  ],
+  "near": [
+   "crape"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: vitex agnus castus",
+    "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-evergreen-tree",
+  "name": "Evergreen tree (broad leaves)",
+  "form": "tree",
+  "tall": [
+   15,
+   30,
+   22
+  ],
+  "wide": [
+   8,
+   20,
+   14
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "medium green",
+   "variegated",
+   "red berries",
+   "white bloom"
+  ],
+  "covers": [
+   "savannah holly",
+   "foster holly",
+   "eagleston holly",
+   "east palatka holly",
+   "tree form holly",
+   "loquat",
+   "olive tree",
+   "japanese blueberry",
+   "Eriobotrya",
+   "Olea",
+   "Ilex x attenuata"
+  ],
+  "caution": "Holly berries can upset pets and children. Olive and loquat can freeze back in a hard North Texas winter.",
+  "invasiveMembers": [],
+  "near": [
+   "burford",
+   "photinia"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: ilex x attenuata",
+    "https://plants.ces.ncsu.edu/plants/ilex-x-attenuata/"
+   ],
+   [
+    "Texas A&M Earth-Kind plant selection",
+    "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/5/2010/10/plantselection.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-conifer-tree",
+  "name": "Large cone or needle tree",
+  "form": "tree",
+  "tall": [
+   30,
+   60,
+   40
+  ],
+  "wide": [
+   15,
+   35,
+   20
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "blue green",
+   "silver blue",
+   "dark green"
+  ],
+  "covers": [
+   "deodar cedar",
+   "blue atlas cedar",
+   "himalayan cedar",
+   "afghan pine",
+   "eldarica pine",
+   "austrian pine",
+   "japanese black pine",
+   "leyland cypress",
+   "norway spruce",
+   "blue spruce",
+   "christmas tree",
+   "Cedrus",
+   "Picea",
+   "Cupressocyparis"
+  ],
+  "caution": "Spruces and firs usually struggle in North Texas heat (guess for any one yard). Leyland cypress is prone to disease here (guess).",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: cedrus deodara",
+    "https://plants.ces.ncsu.edu/plants/cedrus-deodara/"
+   ],
+   [
+    "NC State Plant Toolbox: cupressus arizonica",
+    "https://plants.ces.ncsu.edu/plants/cupressus-arizonica/"
+   ]
+  ]
+ },
+ {
+  "key": "st-fruit-tree",
+  "name": "Other fruit tree",
+  "form": "tree",
+  "tall": [
+   10,
+   25,
+   15
+  ],
+  "wide": [
+   10,
+   20,
+   14
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   2,
+   4
+  ],
+  "colors": [
+   "white bloom",
+   "pink bloom",
+   "orange fruit",
+   "red fruit",
+   "purple fruit"
+  ],
+  "covers": [
+   "pomegranate",
+   "asian persimmon",
+   "japanese persimmon",
+   "apricot",
+   "cherry tree",
+   "nectaplum",
+   "pluot",
+   "jujube",
+   "mulberry",
+   "pawpaw",
+   "Punica",
+   "Diospyros kaki",
+   "Ziziphus",
+   "Morus",
+   "Asimina"
+  ],
+  "caution": "Pits and leaves of stone fruit are poisonous to pets. Many need a second tree to set fruit, and late freezes take blossoms.",
+  "invasiveMembers": [],
+  "near": [
+   "peach",
+   "plum",
+   "apple",
+   "fig",
+   "pear"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: punica granatum",
+    "https://plants.ces.ncsu.edu/plants/punica-granatum/"
+   ],
+   [
+    "NC State Plant Toolbox: diospyros kaki",
+    "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"
+   ]
+  ]
+ },
+ {
+  "key": "st-citrus",
+  "name": "Citrus in a pot",
+  "form": "tree",
+  "tall": [
+   3,
+   8,
+   5
+  ],
+  "wide": [
+   2,
+   6,
+   4
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   3,
+   4
+  ],
+  "colors": [
+   "yellow fruit",
+   "orange fruit",
+   "green fruit",
+   "white bloom"
+  ],
+  "covers": [
+   "lemon",
+   "meyer lemon",
+   "lime",
+   "key lime",
+   "orange tree",
+   "satsuma",
+   "mandarin",
+   "kumquat",
+   "grapefruit",
+   "calamondin",
+   "Citrus",
+   "Fortunella"
+  ],
+  "caution": "Bring indoors before a freeze. Thorny, and the peel and leaves can upset pets. Potted size is a guess; in the ground in a warmer climate they grow far bigger.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: citrus x limon",
+    "https://plants.ces.ncsu.edu/plants/citrus-x-limon/"
+   ],
+   [
+    "NC State Plant Toolbox: citrus",
+    "https://plants.ces.ncsu.edu/plants/citrus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-tall-screen",
+  "name": "Tall evergreen screen shrub",
+  "form": "shrub",
+  "tall": [
+   8,
+   20,
+   12
+  ],
+  "wide": [
+   6,
+   15,
+   8
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "medium green",
+   "red new growth",
+   "variegated",
+   "white bloom"
+  ],
+  "covers": [
+   "nellie r stevens",
+   "holly",
+   "oakland holly",
+   "sweet viburnum",
+   "sandankwa viburnum",
+   "Viburnum",
+   "japanese cleyera tree form",
+   "Elaeagnus",
+   "silverberry",
+   "laurustinus"
+  ],
+  "caution": "Berries or leaves of some can upset pets. Gets wide: check the mature spread before planting by a fence or wall.",
+  "invasiveMembers": [
+   "Thorny olive (Elaeagnus pungens)",
+   "Taiwanese photinia"
+  ],
+  "near": [
+   "photinia",
+   "privet",
+   "burford"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: ilex x nellie r stevens",
+    "https://plants.ces.ncsu.edu/plants/ilex-x-nellie-r-stevens/"
+   ],
+   [
+    "NC State Plant Toolbox: viburnum odoratissimum",
+    "https://plants.ces.ncsu.edu/plants/viburnum-odoratissimum/"
+   ]
+  ]
+ },
+ {
+  "key": "st-medium-evergreen",
+  "name": "Medium evergreen shrub",
+  "form": "shrub",
+  "tall": [
+   3,
+   8,
+   5
+  ],
+  "wide": [
+   3,
+   7,
+   5
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "variegated",
+   "bronze new growth",
+   "yellow leaf",
+   "white bloom"
+  ],
+  "covers": [
+   "Pittosporum",
+   "mock orange pittosporum",
+   "cleyera",
+   "japanese holly",
+   "sunshine ligustrum",
+   "Euonymus",
+   "golden euonymus",
+   "needlepoint holly",
+   "carissa holly",
+   "pineapple guava",
+   "Ternstroemia",
+   "Feijoa"
+  ],
+  "caution": "Pittosporum can freeze in a hard winter. Euonymus is poisonous to pets and prone to scale. Sunshine ligustrum is a privet.",
+  "invasiveMembers": [
+   "Privets, including Sunshine ligustrum (Ligustrum sinense)"
+  ],
+  "near": [
+   "boxwood",
+   "privet",
+   "burford",
+   "hawthorn",
+   "abelia",
+   "loropetalum"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: pittosporum tobira",
+    "https://plants.ces.ncsu.edu/plants/pittosporum-tobira/"
+   ],
+   [
+    "NC State Plant Toolbox: ternstroemia gymnanthera",
+    "https://plants.ces.ncsu.edu/plants/ternstroemia-gymnanthera/"
+   ]
+  ]
+ },
+ {
+  "key": "st-low-evergreen",
+  "name": "Low rounded evergreen shrub",
+  "form": "mound",
+  "tall": [
+   1,
+   4,
+   2.5
+  ],
+  "wide": [
+   2,
+   5,
+   3
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "dark green",
+   "blue green",
+   "yellow leaf",
+   "variegated"
+  ],
+  "covers": [
+   "dwarf holly",
+   "carissa",
+   "dwarf chinese holly",
+   "compacta holly",
+   "soft touch holly",
+   "helleri holly",
+   "dwarf pittosporum",
+   "Distylium",
+   "Santolina",
+   "germander",
+   "globe arborvitae",
+   "mugo pine",
+   "Teucrium"
+  ],
+  "caution": "Holly berries can upset pets. Santolina and germander rot in soggy clay.",
+  "invasiveMembers": [],
+  "near": [
+   "boxwood",
+   "hawthorn",
+   "nandina",
+   "burford"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: ilex crenata",
+    "https://plants.ces.ncsu.edu/plants/ilex-crenata/"
+   ],
+   [
+    "NC State Plant Toolbox: distylium",
+    "https://plants.ces.ncsu.edu/plants/distylium/"
+   ]
+  ]
+ },
+ {
+  "key": "st-shade-bloom-shrub",
+  "name": "Evergreen flowering shrub for part shade",
+  "form": "shrub",
+  "tall": [
+   3,
+   8,
+   5
+  ],
+  "wide": [
+   3,
+   6,
+   4
+  ],
+  "sun": "part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   11,
+   6
+  ],
+  "colors": [
+   "white",
+   "pink",
+   "red",
+   "rose",
+   "variegated bloom"
+  ],
+  "covers": [
+   "Camellia",
+   "sasanqua",
+   "japanese camellia",
+   "Gardenia",
+   "cape jasmine",
+   "Daphne"
+  ],
+  "caution": "Daphne is poisonous to people and pets. Camellia and gardenia want acid soil, which most North Texas clay is not.",
+  "invasiveMembers": [],
+  "near": [
+   "azalea",
+   "hydrangea"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: camellia japonica",
+    "https://plants.ces.ncsu.edu/plants/camellia-japonica/"
+   ],
+   [
+    "NC State Plant Toolbox: gardenia jasminoides",
+    "https://plants.ces.ncsu.edu/plants/gardenia-jasminoides/"
+   ]
+  ]
+ },
+ {
+  "key": "st-shade-foliage-shrub",
+  "name": "Big-leaf evergreen shrub for shade",
+  "form": "shrub",
+  "tall": [
+   3,
+   8,
+   5
+  ],
+  "wide": [
+   3,
+   6,
+   4
+  ],
+  "sun": "shade",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "gold speckled",
+   "variegated",
+   "glossy green"
+  ],
+  "covers": [
+   "Aucuba",
+   "gold dust plant",
+   "Fatsia",
+   "japanese aralia",
+   "leatherleaf mahonia",
+   "mahonia",
+   "soft caress mahonia",
+   "fatshedera",
+   "Mahonia bealei"
+  ],
+  "caution": "Aucuba berries are poisonous to pets. Leatherleaf mahonia has sharp spiny leaves. Fatsia can burn in a hard freeze.",
+  "invasiveMembers": [],
+  "near": [
+   "nandina",
+   "hydrangea"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: aucuba japonica",
+    "https://plants.ces.ncsu.edu/plants/aucuba-japonica/"
+   ],
+   [
+    "Texas SmartScape plant list (Dallas County handout)",
+    "https://www.dallascounty.org/Assets/uploads/docs/public-works/smartscape_handout_March07.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-flowering-evergreen-big",
+  "name": "Tall flowering evergreen shrub",
+  "form": "shrub",
+  "tall": [
+   5,
+   15,
+   8
+  ],
+  "wide": [
+   5,
+   10,
+   7
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   5,
+   10
+  ],
+  "colors": [
+   "pink",
+   "white",
+   "red",
+   "salmon",
+   "yellow"
+  ],
+  "covers": [
+   "oleander",
+   "italian jasmine",
+   "bottlebrush",
+   "Nerium",
+   "Jasminum humile",
+   "Callistemon"
+  ],
+  "caution": "Oleander is very poisonous to people and pets, every part of it. Bottlebrush and oleander can freeze back.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: nerium oleander",
+    "https://plants.ces.ncsu.edu/plants/nerium-oleander/"
+   ],
+   [
+    "Texas A&M Earth-Kind plant selection",
+    "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/5/2010/10/plantselection.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-flowering-shrub-big",
+  "name": "Big flowering shrub (drops leaves)",
+  "form": "shrub",
+  "tall": [
+   5,
+   12,
+   8
+  ],
+  "wide": [
+   5,
+   10,
+   7
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   2,
+   9
+  ],
+  "colors": [
+   "pink",
+   "white",
+   "yellow",
+   "purple",
+   "red"
+  ],
+  "covers": [
+   "althea",
+   "rose of sharon",
+   "Forsythia",
+   "bridal wreath",
+   "spirea vanhouttei",
+   "flowering quince",
+   "lilac",
+   "mock orange",
+   "winter honeysuckle",
+   "butterfly bush",
+   "buddleia",
+   "Hibiscus syriacus",
+   "Chaenomeles",
+   "Syringa",
+   "Philadelphus",
+   "Buddleja"
+  ],
+  "caution": "Flowering quince is thorny. Butterfly bush seeds around. Lilac rarely blooms well this far south (guess).",
+  "invasiveMembers": [
+   "Winter bush honeysuckle (Lonicera fragrantissima)"
+  ],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: hibiscus syriacus",
+    "https://plants.ces.ncsu.edu/plants/hibiscus-syriacus/"
+   ],
+   [
+    "NC State Plant Toolbox: forsythia x intermedia",
+    "https://plants.ces.ncsu.edu/plants/forsythia-x-intermedia/"
+   ]
+  ]
+ },
+ {
+  "key": "st-small-deciduous",
+  "name": "Small colorful shrub (drops leaves)",
+  "form": "mound",
+  "tall": [
+   2,
+   5,
+   3
+  ],
+  "wide": [
+   2,
+   5,
+   3
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   4,
+   8
+  ],
+  "colors": [
+   "pink",
+   "white",
+   "red leaf",
+   "gold leaf",
+   "purple leaf"
+  ],
+  "covers": [
+   "spirea",
+   "japanese spirea",
+   "anthony waterer",
+   "barberry",
+   "japanese barberry",
+   "crimson pygmy",
+   "Weigela",
+   "burning bush",
+   "Hypericum",
+   "dwarf pomegranate",
+   "Spiraea",
+   "Berberis"
+  ],
+  "caution": "Barberry is thorny. Burning bush is poisonous to pets.",
+  "invasiveMembers": [],
+  "near": [
+   "loropetalum",
+   "abelia"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: spiraea japonica",
+    "https://plants.ces.ncsu.edu/plants/spiraea-japonica/"
+   ],
+   [
+    "NC State Plant Toolbox: berberis thunbergii",
+    "https://plants.ces.ncsu.edu/plants/berberis-thunbergii/"
+   ]
+  ]
+ },
+ {
+  "key": "st-tall-narrow",
+  "name": "Tall narrow evergreen",
+  "form": "upright",
+  "tall": [
+   6,
+   30,
+   12
+  ],
+  "wide": [
+   2,
+   8,
+   3
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "medium green",
+   "blue green",
+   "gold"
+  ],
+  "covers": [
+   "italian cypress",
+   "sky pencil holly",
+   "arborvitae",
+   "emerald green arborvitae",
+   "thuja green giant",
+   "blue point juniper",
+   "spartan juniper",
+   "skyrocket juniper",
+   "hollywood juniper",
+   "wichita blue juniper",
+   "alberta spruce",
+   "spiral topiary",
+   "Cupressus sempervirens",
+   "Thuja",
+   "Juniperus chinensis"
+  ],
+  "caution": "Arborvitae and juniper can upset pets and irritate skin. Sizes vary enormously by variety: set the height from the tag.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: cupressus sempervirens",
+    "https://plants.ces.ncsu.edu/plants/cupressus-sempervirens/"
+   ],
+   [
+    "NC State Plant Toolbox: thuja occidentalis",
+    "https://plants.ces.ncsu.edu/plants/thuja-occidentalis/"
+   ]
+  ]
+ },
+ {
+  "key": "st-spreading-juniper",
+  "name": "Low spreading juniper",
+  "form": "groundcover",
+  "tall": [
+   0.5,
+   2,
+   1
+  ],
+  "wide": [
+   4,
+   8,
+   5
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "blue green",
+   "green",
+   "silver blue",
+   "gold",
+   "purple winter"
+  ],
+  "covers": [
+   "creeping juniper",
+   "blue rug",
+   "blue pacific",
+   "shore juniper",
+   "parsons juniper",
+   "sargent juniper",
+   "trailing juniper",
+   "Juniperus horizontalis",
+   "Juniperus conferta"
+  ],
+  "caution": "Prickly; can irritate skin and upset pets.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: juniperus horizontalis",
+    "https://plants.ces.ncsu.edu/plants/juniperus-horizontalis/"
+   ],
+   [
+    "Texas A&M Earth-Kind plant selection",
+    "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/5/2010/10/plantselection.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-tropical-shrub",
+  "name": "Tropical flowering patio plant",
+  "form": "shrub",
+  "tall": [
+   2,
+   8,
+   4
+  ],
+  "wide": [
+   2,
+   6,
+   3
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": [
+   5,
+   10
+  ],
+  "colors": [
+   "red",
+   "pink",
+   "orange",
+   "yellow",
+   "blue",
+   "white"
+  ],
+  "covers": [
+   "tropical hibiscus",
+   "plumbago",
+   "blue plumbago",
+   "Duranta",
+   "golden dewdrop",
+   "firebush",
+   "angel trumpet",
+   "ixora",
+   "croton",
+   "Plumeria",
+   "bird of paradise",
+   "Hibiscus rosa-sinensis",
+   "Plumbago auriculata",
+   "Brugmansia",
+   "Codiaeum"
+  ],
+  "caution": "Angel trumpet, duranta berries, plumeria sap and croton are poisonous to people or pets. Treat as one season unless brought in; some may resprout.",
+  "invasiveMembers": [],
+  "near": [
+   "lantana"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: hibiscus rosa sinensis",
+    "https://plants.ces.ncsu.edu/plants/hibiscus-rosa-sinensis/"
+   ],
+   [
+    "NC State Plant Toolbox: plumbago auriculata",
+    "https://plants.ces.ncsu.edu/plants/plumbago-auriculata/"
+   ]
+  ]
+ },
+ {
+  "key": "st-berry-bush",
+  "name": "Berry bush",
+  "form": "shrub",
+  "tall": [
+   3,
+   8,
+   5
+  ],
+  "wide": [
+   3,
+   6,
+   4
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   3,
+   5
+  ],
+  "colors": [
+   "blue fruit",
+   "red fruit",
+   "black fruit",
+   "white bloom"
+  ],
+  "covers": [
+   "blueberry",
+   "rabbiteye blueberry",
+   "raspberry",
+   "goji",
+   "gooseberry",
+   "currant",
+   "elderberry",
+   "Vaccinium",
+   "Rubus idaeus",
+   "Lycium"
+  ],
+  "caution": "Blueberries need acid soil, so most people grow them in pots or raised beds here. Raspberry struggles in Texas heat (guess).",
+  "invasiveMembers": [],
+  "near": [
+   "blackberry"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: vaccinium virgatum",
+    "https://plants.ces.ncsu.edu/plants/vaccinium-virgatum/"
+   ]
+  ]
+ },
+ {
+  "key": "st-big-leaves",
+  "name": "Big tropical leaves",
+  "form": "flower",
+  "tall": [
+   3,
+   12,
+   5
+  ],
+  "wide": [
+   2,
+   8,
+   4
+  ],
+  "sun": "full-part",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   6,
+   10
+  ],
+  "colors": [
+   "green",
+   "dark purple",
+   "variegated",
+   "red bloom",
+   "orange bloom"
+  ],
+  "covers": [
+   "banana",
+   "elephant ear",
+   "taro",
+   "Canna",
+   "canna lily",
+   "ginger lily",
+   "butterfly ginger",
+   "Musa",
+   "Colocasia",
+   "Alocasia",
+   "Hedychium"
+  ],
+  "caution": "Elephant ear is poisonous to pets and people if chewed. Most die to the ground in winter.",
+  "invasiveMembers": [
+   "Elephant ears (Colocasia esculenta)"
+  ],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: colocasia esculenta",
+    "https://plants.ces.ncsu.edu/plants/colocasia-esculenta/"
+   ],
+   [
+    "NC State Plant Toolbox: musa basjoo",
+    "https://plants.ces.ncsu.edu/plants/musa-basjoo/"
+   ]
+  ]
+ },
+ {
+  "key": "st-palm",
+  "name": "Palm tree",
+  "form": "palm",
+  "tall": [
+   5,
+   30,
+   10
+  ],
+  "wide": [
+   4,
+   12,
+   7
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "dark green",
+   "silver blue",
+   "gray green"
+  ],
+  "covers": [
+   "windmill palm",
+   "pindo palm",
+   "jelly palm",
+   "mexican fan palm",
+   "california fan palm",
+   "needle palm",
+   "mediterranean fan palm",
+   "Trachycarpus",
+   "Butia",
+   "Washingtonia",
+   "Chamaerops",
+   "Rhapidophyllum"
+  ],
+  "caution": "Spiny leaf stems on many. Mexican fan palm gets very tall and can die in a hard freeze.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: trachycarpus fortunei",
+    "https://plants.ces.ncsu.edu/plants/trachycarpus-fortunei/"
+   ],
+   [
+    "Texas A&M Earth-Kind plant selection",
+    "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/5/2010/10/plantselection.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-sago",
+  "name": "Sago palm (low stiff fronds)",
+  "form": "palm",
+  "tall": [
+   2,
+   6,
+   3
+  ],
+  "wide": [
+   3,
+   6,
+   4
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "dark green",
+   "medium green",
+   "yellow green",
+   "blue green"
+  ],
+  "covers": [
+   "sago",
+   "sago palm",
+   "king sago",
+   "cardboard palm",
+   "Cycas",
+   "Zamia"
+  ],
+  "caution": "Very poisonous to pets, especially the seeds; a small bite can kill a dog.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: cycas revoluta",
+    "https://plants.ces.ncsu.edu/plants/cycas-revoluta/"
+   ]
+  ]
+ },
+ {
+  "key": "st-spiky",
+  "name": "Spiky rosette (yucca or agave)",
+  "form": "succulent",
+  "tall": [
+   1,
+   6,
+   3
+  ],
+  "wide": [
+   2,
+   6,
+   3
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   5,
+   7
+  ],
+  "colors": [
+   "blue green",
+   "green",
+   "variegated",
+   "gray",
+   "white bloom"
+  ],
+  "covers": [
+   "Agave",
+   "blue agave",
+   "whale tongue agave",
+   "Yucca",
+   "adams needle",
+   "color guard yucca",
+   "Aloe",
+   "aloe vera",
+   "Mangave",
+   "ponytail palm"
+  ],
+  "caution": "Sharp tips can injure; keep off paths and away from play areas. Agave sap burns skin; aloe can upset pets.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: agave americana",
+    "https://plants.ces.ncsu.edu/plants/agave-americana/"
+   ],
+   [
+    "NC State Plant Toolbox: yucca filamentosa",
+    "https://plants.ces.ncsu.edu/plants/yucca-filamentosa/"
+   ]
+  ]
+ },
+ {
+  "key": "st-small-succulent",
+  "name": "Small succulent or cactus",
+  "form": "succulent",
+  "tall": [
+   0.25,
+   2,
+   0.5
+  ],
+  "wide": [
+   0.5,
+   2,
+   1
+  ],
+  "sun": "full",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   5,
+   9
+  ],
+  "colors": [
+   "green",
+   "blue gray",
+   "red tinge",
+   "yellow bloom",
+   "pink bloom"
+  ],
+  "covers": [
+   "Sedum",
+   "stonecrop",
+   "autumn joy",
+   "hens and chicks",
+   "ice plant",
+   "Echeveria",
+   "Kalanchoe",
+   "cactus",
+   "prickly pear",
+   "Sempervivum",
+   "Delosperma"
+  ],
+  "caution": "Kalanchoe is poisonous to pets. Echeveria and kalanchoe freeze. Cactus spines.",
+  "invasiveMembers": [
+   "Mother of thousands (Kalanchoe daigremontiana)"
+  ],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: sedum rupestre",
+    "https://plants.ces.ncsu.edu/plants/sedum-rupestre/"
+   ],
+   [
+    "NC State Plant Toolbox: sempervivum tectorum",
+    "https://plants.ces.ncsu.edu/plants/sempervivum-tectorum/"
+   ]
+  ]
+ },
+ {
+  "key": "st-tall-grass",
+  "name": "Tall ornamental grass",
+  "form": "grass",
+  "tall": [
+   4,
+   10,
+   5
+  ],
+  "wide": [
+   3,
+   6,
+   4
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   8,
+   11
+  ],
+  "colors": [
+   "tan plume",
+   "white plume",
+   "pink plume",
+   "purple",
+   "variegated"
+  ],
+  "covers": [
+   "pampas grass",
+   "dwarf pampas",
+   "ravenna grass",
+   "feather reed grass",
+   "karl foerster",
+   "giant reed",
+   "Cortaderia",
+   "Calamagrostis",
+   "Saccharum"
+  ],
+  "caution": "Leaf edges cut skin (pampas). Dry clumps burn fast.",
+  "invasiveMembers": [
+   "Pampas grass",
+   "Giant reed (Arundo donax)"
+  ],
+  "near": [
+   "maidengrass"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: cortaderia selloana",
+    "https://plants.ces.ncsu.edu/plants/cortaderia-selloana/"
+   ],
+   [
+    "Texas A&M Earth-Kind plant selection",
+    "https://aggie-horticulture.tamu.edu/wp-content/uploads/sites/5/2010/10/plantselection.pdf"
+   ]
+  ]
+ },
+ {
+  "key": "st-small-grass",
+  "name": "Small grass clump",
+  "form": "grass",
+  "tall": [
+   1,
+   4,
+   2
+  ],
+  "wide": [
+   1,
+   3,
+   2
+  ],
+  "sun": "full-part",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   7,
+   10
+  ],
+  "colors": [
+   "green",
+   "purple",
+   "variegated",
+   "gold",
+   "tan plume"
+  ],
+  "covers": [
+   "fountain grass",
+   "purple fountain grass",
+   "hameln",
+   "blue fescue",
+   "japanese forest grass",
+   "sedge",
+   "evergold sedge",
+   "Acorus",
+   "sweet flag",
+   "Pennisetum",
+   "Cenchrus",
+   "Festuca glauca",
+   "Carex oshimensis"
+  ],
+  "caution": "Purple fountain grass usually dies in winter here. Some fountain grasses seed around. Sedges and sweet flag stay green; most grasses brown.",
+  "invasiveMembers": [],
+  "near": [
+   "maidengrass",
+   "liriope"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: pennisetum alopecuroides",
+    "https://plants.ces.ncsu.edu/plants/pennisetum-alopecuroides/"
+   ],
+   [
+    "NC State Plant Toolbox: carex oshimensis",
+    "https://plants.ces.ncsu.edu/plants/carex-oshimensis/"
+   ]
+  ]
+ },
+ {
+  "key": "st-bamboo",
+  "name": "Bamboo",
+  "form": "grass",
+  "tall": [
+   8,
+   25,
+   15
+  ],
+  "wide": [
+   4,
+   15,
+   6
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "gold cane",
+   "black cane",
+   "variegated"
+  ],
+  "covers": [
+   "bamboo",
+   "clumping bamboo",
+   "running bamboo",
+   "golden bamboo",
+   "black bamboo",
+   "alphonse karr",
+   "Bambusa",
+   "Phyllostachys",
+   "Fargesia"
+  ],
+  "caution": "Running bamboo spreads under fences into neighbors and is very hard to remove. Buy clumping types only.",
+  "invasiveMembers": [
+   "Golden bamboo (Phyllostachys aurea)"
+  ],
+  "near": [
+   "nandina"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: bambusa multiplex",
+    "https://plants.ces.ncsu.edu/plants/bambusa-multiplex/"
+   ]
+  ]
+ },
+ {
+  "key": "st-groundcover",
+  "name": "Low evergreen ground cover",
+  "form": "groundcover",
+  "tall": [
+   0.2,
+   1,
+   0.5
+  ],
+  "wide": [
+   1,
+   4,
+   2
+  ],
+  "sun": "part-shade",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   4,
+   6
+  ],
+  "colors": [
+   "green",
+   "dark green",
+   "bronze",
+   "variegated",
+   "blue bloom",
+   "silver"
+  ],
+  "covers": [
+   "mondo grass",
+   "monkey grass",
+   "Ajuga",
+   "bugleweed",
+   "english ivy",
+   "ivy",
+   "big leaf periwinkle",
+   "creeping jenny",
+   "dichondra",
+   "pachysandra",
+   "Ophiopogon",
+   "Hedera",
+   "Lysimachia"
+  ],
+  "caution": "English ivy and periwinkle are poisonous to pets and escape into creeks and woods. Creeping jenny spreads fast.",
+  "invasiveMembers": [
+   "English ivy",
+   "Big-leaf periwinkle (Vinca major)",
+   "Common periwinkle (Vinca minor)"
+  ],
+  "near": [
+   "asianjasmine",
+   "liriope"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: ophiopogon japonicus",
+    "https://plants.ces.ncsu.edu/plants/ophiopogon-japonicus/"
+   ],
+   [
+    "NC State Plant Toolbox: ajuga reptans",
+    "https://plants.ces.ncsu.edu/plants/ajuga-reptans/"
+   ]
+  ]
+ },
+ {
+  "key": "st-fern",
+  "name": "Fern",
+  "form": "mound",
+  "tall": [
+   1,
+   3,
+   1.5
+  ],
+  "wide": [
+   1,
+   4,
+   2
+  ],
+  "sun": "shade",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": null,
+  "colors": [
+   "green",
+   "bright green",
+   "copper new growth",
+   "silver"
+  ],
+  "covers": [
+   "holly fern",
+   "autumn fern",
+   "japanese painted fern",
+   "kimberly queen",
+   "boston fern",
+   "sword fern",
+   "asparagus fern",
+   "foxtail fern",
+   "Cyrtomium",
+   "Dryopteris",
+   "Athyrium",
+   "Nephrolepis",
+   "Asparagus densiflorus"
+  ],
+  "caution": "Asparagus fern is not a true fern and its berries are poisonous to pets. Boston and Kimberly Queen ferns die in a freeze; holly fern often stays green.",
+  "invasiveMembers": [
+   "Japanese holly fern (Cyrtomium falcatum)"
+  ],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: cyrtomium falcatum",
+    "https://plants.ces.ncsu.edu/plants/cyrtomium-falcatum/"
+   ],
+   [
+    "NC State Plant Toolbox: dryopteris erythrosora",
+    "https://plants.ces.ncsu.edu/plants/dryopteris-erythrosora/"
+   ]
+  ]
+ },
+ {
+  "key": "st-shade-leaves",
+  "name": "Leafy perennial for shade",
+  "form": "mound",
+  "tall": [
+   0.5,
+   2.5,
+   1.2
+  ],
+  "wide": [
+   1,
+   3,
+   2
+  ],
+  "sun": "shade",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   5,
+   8
+  ],
+  "colors": [
+   "green",
+   "variegated",
+   "purple leaf",
+   "gold leaf",
+   "white bloom"
+  ],
+  "covers": [
+   "Hosta",
+   "plantain lily",
+   "Heuchera",
+   "coral bells",
+   "cast iron plant",
+   "hellebore",
+   "Astilbe",
+   "lambs ear",
+   "brunnera",
+   "acanthus",
+   "Aspidistra",
+   "Helleborus",
+   "Stachys"
+  ],
+  "caution": "Hosta is poisonous to pets; hellebore to people and pets. Cast iron plant and hellebore stay green in winter; lambs ear prefers sun.",
+  "invasiveMembers": [],
+  "near": [
+   "liriope",
+   "begonia"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: hosta",
+    "https://plants.ces.ncsu.edu/plants/hosta/"
+   ],
+   [
+    "NC State Plant Toolbox: heuchera",
+    "https://plants.ces.ncsu.edu/plants/heuchera/"
+   ]
+  ]
+ },
+ {
+  "key": "st-evergreen-vine",
+  "name": "Evergreen climbing vine",
+  "form": "vine",
+  "tall": [
+   8,
+   20,
+   12
+  ],
+  "wide": [
+   3,
+   10,
+   6
+  ],
+  "sun": "full-part",
+  "evergreen": true,
+  "oneSeason": false,
+  "bloom": [
+   3,
+   6
+  ],
+  "colors": [
+   "white bloom",
+   "yellow bloom",
+   "green leaf",
+   "variegated",
+   "orange bloom"
+  ],
+  "covers": [
+   "star jasmine",
+   "confederate jasmine",
+   "fig ivy",
+   "creeping fig",
+   "evergreen clematis",
+   "lady banks",
+   "Trachelospermum jasminoides",
+   "Ficus pumila"
+  ],
+  "caution": "Fig ivy clings hard and can damage mortar and paint. Sap of some irritates skin. Star jasmine can freeze back.",
+  "invasiveMembers": [],
+  "near": [
+   "asianjasmine"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: trachelospermum jasminoides",
+    "https://plants.ces.ncsu.edu/plants/trachelospermum-jasminoides/"
+   ],
+   [
+    "NC State Plant Toolbox: ficus pumila",
+    "https://plants.ces.ncsu.edu/plants/ficus-pumila/"
+   ]
+  ]
+ },
+ {
+  "key": "st-vine",
+  "name": "Flowering or fruiting vine (drops leaves)",
+  "form": "vine",
+  "tall": [
+   6,
+   25,
+   10
+  ],
+  "wide": [
+   3,
+   15,
+   6
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   4,
+   10
+  ],
+  "colors": [
+   "purple",
+   "pink",
+   "white",
+   "red",
+   "blue",
+   "fruit"
+  ],
+  "covers": [
+   "Clematis",
+   "wisteria",
+   "chinese wisteria",
+   "japanese wisteria",
+   "Mandevilla",
+   "dipladenia",
+   "Bougainvillea",
+   "morning glory",
+   "black eyed susan vine",
+   "honeysuckle",
+   "grape",
+   "muscadine",
+   "kiwi",
+   "Ipomoea",
+   "Vitis"
+  ],
+  "caution": "Wisteria and morning glory seeds are poisonous. Grapes are poisonous to dogs. Mandevilla and bougainvillea are one season unless brought in.",
+  "invasiveMembers": [
+   "Japanese honeysuckle",
+   "Chinese wisteria",
+   "Japanese wisteria"
+  ],
+  "near": [
+   "blackberry",
+   "rose"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: clematis",
+    "https://plants.ces.ncsu.edu/plants/clematis/"
+   ],
+   [
+    "NC State Plant Toolbox: wisteria sinensis",
+    "https://plants.ces.ncsu.edu/plants/wisteria-sinensis/"
+   ]
+  ]
+ },
+ {
+  "key": "st-sun-low-annual",
+  "name": "Low flowers for sun (one season)",
+  "form": "flower",
+  "tall": [
+   0.3,
+   1.5,
+   0.7
+  ],
+  "wide": [
+   0.8,
+   2,
+   1.2
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": [
+   4,
+   10
+  ],
+  "colors": [
+   "purple",
+   "pink",
+   "red",
+   "white",
+   "yellow",
+   "orange"
+  ],
+  "covers": [
+   "Calibrachoa",
+   "million bells",
+   "superbells",
+   "Verbena",
+   "Portulaca",
+   "moss rose",
+   "purslane",
+   "sweet alyssum",
+   "alyssum",
+   "lobelia",
+   "sweet potato vine",
+   "gazania",
+   "ice flower",
+   "Lobularia",
+   "Ipomoea batatas"
+  ],
+  "caution": "Alyssum and lobelia fade in midsummer heat; lobelia is poisonous if eaten.",
+  "invasiveMembers": [],
+  "near": [
+   "petunia",
+   "vinca",
+   "lantana"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: calibrachoa x hybrida",
+    "https://plants.ces.ncsu.edu/plants/calibrachoa-x-hybrida/"
+   ],
+   [
+    "NC State Plant Toolbox: verbena x hybrida",
+    "https://plants.ces.ncsu.edu/plants/verbena-x-hybrida/"
+   ]
+  ]
+ },
+ {
+  "key": "st-sun-tall-annual",
+  "name": "Upright flowers for summer sun (one season)",
+  "form": "flower",
+  "tall": [
+   0.8,
+   3,
+   1.5
+  ],
+  "wide": [
+   0.8,
+   2,
+   1
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": [
+   5,
+   10
+  ],
+  "colors": [
+   "red",
+   "pink",
+   "purple",
+   "white",
+   "orange",
+   "yellow"
+  ],
+  "covers": [
+   "Zinnia",
+   "Angelonia",
+   "summer snapdragon",
+   "Pentas",
+   "Celosia",
+   "cockscomb",
+   "Gomphrena",
+   "globe amaranth",
+   "annual salvia",
+   "victoria blue salvia",
+   "geranium",
+   "sunflower",
+   "cosmos",
+   "gerbera daisy",
+   "Pelargonium",
+   "Gerbera"
+  ],
+  "caution": "Geraniums (Pelargonium) are poisonous to pets.",
+  "invasiveMembers": [],
+  "near": [
+   "marigold",
+   "vinca"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: zinnia elegans",
+    "https://plants.ces.ncsu.edu/plants/zinnia-elegans/"
+   ],
+   [
+    "NC State Plant Toolbox: angelonia angustifolia",
+    "https://plants.ces.ncsu.edu/plants/angelonia-angustifolia/"
+   ]
+  ]
+ },
+ {
+  "key": "st-shade-annual",
+  "name": "Color for shade (one season)",
+  "form": "flower",
+  "tall": [
+   0.5,
+   2.5,
+   1
+  ],
+  "wide": [
+   0.8,
+   2,
+   1.2
+  ],
+  "sun": "part-shade",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": [
+   5,
+   10
+  ],
+  "colors": [
+   "pink",
+   "white",
+   "red",
+   "purple",
+   "lime leaf",
+   "burgundy leaf"
+  ],
+  "covers": [
+   "Impatiens",
+   "sunpatiens",
+   "Coleus",
+   "Caladium",
+   "Torenia",
+   "wishbone flower",
+   "polka dot plant",
+   "fuchsia",
+   "Hypoestes"
+  ],
+  "caution": "Caladium is poisonous to pets and people if chewed.",
+  "invasiveMembers": [],
+  "near": [
+   "begonia"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: impatiens walleriana",
+    "https://plants.ces.ncsu.edu/plants/impatiens-walleriana/"
+   ],
+   [
+    "NC State Plant Toolbox: coleus scutellarioides",
+    "https://plants.ces.ncsu.edu/plants/coleus-scutellarioides/"
+   ]
+  ]
+ },
+ {
+  "key": "st-cool-flower",
+  "name": "Cool-season flowers (fall to spring)",
+  "form": "flower",
+  "tall": [
+   0.5,
+   2,
+   0.8
+  ],
+  "wide": [
+   0.5,
+   1.5,
+   0.8
+  ],
+  "sun": "full-part",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": [
+   10,
+   4
+  ],
+  "colors": [
+   "purple",
+   "white",
+   "pink",
+   "red",
+   "yellow",
+   "blue green leaf"
+  ],
+  "covers": [
+   "Dianthus",
+   "pinks",
+   "snapdragon",
+   "viola",
+   "johnny jump up",
+   "ornamental kale",
+   "ornamental cabbage",
+   "Cyclamen",
+   "stock",
+   "primrose",
+   "poppy",
+   "Antirrhinum",
+   "Matthiola",
+   "Primula",
+   "Brassica oleracea"
+  ],
+  "caution": "Cyclamen tubers are poisonous to pets. Cyclamen wants shade and dies in a hard freeze.",
+  "invasiveMembers": [],
+  "near": [
+   "pansy"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: dianthus chinensis",
+    "https://plants.ces.ncsu.edu/plants/dianthus-chinensis/"
+   ],
+   [
+    "NC State Plant Toolbox: antirrhinum majus",
+    "https://plants.ces.ncsu.edu/plants/antirrhinum-majus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-sun-perennial",
+  "name": "Flowering perennial for sun (comes back)",
+  "form": "flower",
+  "tall": [
+   1,
+   3,
+   1.8
+  ],
+  "wide": [
+   1,
+   3,
+   1.5
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   4,
+   10
+  ],
+  "colors": [
+   "purple",
+   "yellow",
+   "white",
+   "pink",
+   "red",
+   "orange"
+  ],
+  "covers": [
+   "shasta daisy",
+   "garden mum",
+   "Chrysanthemum",
+   "coreopsis",
+   "perennial salvia",
+   "may night salvia",
+   "russian sage",
+   "coneflower hybrid",
+   "foxglove",
+   "mexican petunia",
+   "Leucanthemum"
+  ],
+  "caution": "Foxglove is very poisonous. Mums and Shasta daisy can upset pets. Many named coneflowers and coreopsis are short-lived.",
+  "invasiveMembers": [
+   "Oxeye daisy (Leucanthemum vulgare)",
+   "Mexican petunia (Ruellia caerulea)"
+  ],
+  "near": [
+   "lantana"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: salvia nemorosa",
+    "https://plants.ces.ncsu.edu/plants/salvia-nemorosa/"
+   ],
+   [
+    "NC State Plant Toolbox: coreopsis grandiflora",
+    "https://plants.ces.ncsu.edu/plants/coreopsis-grandiflora/"
+   ]
+  ]
+ },
+ {
+  "key": "st-spring-bulb",
+  "name": "Spring bulbs",
+  "form": "bulb",
+  "tall": [
+   0.5,
+   2,
+   1
+  ],
+  "wide": [
+   0.3,
+   1,
+   0.5
+  ],
+  "sun": "full-part",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   1,
+   4
+  ],
+  "colors": [
+   "yellow",
+   "white",
+   "red",
+   "pink",
+   "purple",
+   "orange"
+  ],
+  "covers": [
+   "tulip",
+   "daffodil",
+   "Narcissus",
+   "jonquil",
+   "paperwhite",
+   "hyacinth",
+   "crocus",
+   "snowflake",
+   "Ranunculus",
+   "anemone",
+   "Tulipa",
+   "Hyacinthus",
+   "Leucojum"
+  ],
+  "caution": "Daffodil, tulip and hyacinth bulbs are poisonous to pets. Most tulips bloom only once here.",
+  "invasiveMembers": [],
+  "near": [],
+  "sources": [
+   [
+    "NC State Plant Toolbox: tulipa",
+    "https://plants.ces.ncsu.edu/plants/tulipa/"
+   ],
+   [
+    "NC State Plant Toolbox: narcissus",
+    "https://plants.ces.ncsu.edu/plants/narcissus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-strappy",
+  "name": "Strap-leaf summer bloomer (iris and friends)",
+  "form": "bulb",
+  "tall": [
+   1,
+   3,
+   2
+  ],
+  "wide": [
+   1,
+   2,
+   1.5
+  ],
+  "sun": "full-part",
+  "evergreen": false,
+  "oneSeason": false,
+  "bloom": [
+   4,
+   9
+  ],
+  "colors": [
+   "purple",
+   "blue",
+   "white",
+   "yellow",
+   "pink"
+  ],
+  "covers": [
+   "Iris",
+   "bearded iris",
+   "louisiana iris",
+   "Agapanthus",
+   "lily of the nile",
+   "Crinum",
+   "society garlic",
+   "amaryllis",
+   "spider lily",
+   "red spider lily",
+   "asiatic lily",
+   "gladiolus",
+   "Dahlia",
+   "Tulbaghia",
+   "Hippeastrum",
+   "Lycoris",
+   "Lilium"
+  ],
+  "caution": "True lilies can kill cats. Iris, amaryllis and crinum are poisonous to pets.",
+  "invasiveMembers": [
+   "Yellow flag iris (Iris pseudacorus)"
+  ],
+  "near": [
+   "daylily"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: iris germanica",
+    "https://plants.ces.ncsu.edu/plants/iris-germanica/"
+   ],
+   [
+    "NC State Plant Toolbox: agapanthus",
+    "https://plants.ces.ncsu.edu/plants/agapanthus/"
+   ]
+  ]
+ },
+ {
+  "key": "st-vegetable",
+  "name": "Vegetables and herbs",
+  "form": "veg",
+  "tall": [
+   0.5,
+   6,
+   2
+  ],
+  "wide": [
+   0.5,
+   4,
+   1.5
+  ],
+  "sun": "full",
+  "evergreen": false,
+  "oneSeason": true,
+  "bloom": null,
+  "colors": [
+   "green leaf",
+   "red fruit",
+   "yellow fruit",
+   "purple",
+   "silver leaf",
+   "variegated"
+  ],
+  "covers": [
+   "tomato",
+   "pepper",
+   "squash",
+   "cucumber",
+   "lettuce",
+   "kale",
+   "strawberry",
+   "basil",
+   "parsley",
+   "cilantro",
+   "mint",
+   "thyme",
+   "oregano",
+   "lavender",
+   "Solanum"
+  ],
+  "caution": "Tomato leaves, onions and chives are poisonous to pets. Mint spreads aggressively. Strawberry, mint, thyme and oregano usually come back; lavender often rots in wet clay.",
+  "invasiveMembers": [],
+  "near": [
+   "rosemary",
+   "blackberry"
+  ],
+  "sources": [
+   [
+    "NC State Plant Toolbox: solanum lycopersicum",
+    "https://plants.ces.ncsu.edu/plants/solanum-lycopersicum/"
+   ],
+   [
+    "NC State Plant Toolbox: capsicum annuum",
+    "https://plants.ces.ncsu.edu/plants/capsicum-annuum/"
+   ]
+  ]
+ }
+]

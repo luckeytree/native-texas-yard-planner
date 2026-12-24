@@ -1,6 +1,6 @@
 """Rain on the sample yard and on a drawn yard with real heights (from a saved file). python scripts/test_rain.py [--shots DIR]"""
 import functools, http.server, os, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; tif = root / "scripts" / "fixtures" / "park-heights.tif"
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]).resolve() if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)

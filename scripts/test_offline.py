@@ -1,6 +1,6 @@
 """Pages open, save and show photos with no signal, and a new version replaces the old one. python scripts/test_offline.py"""
 import functools, http.server, json, os, pathlib, shutil, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; src = root / os.environ.get("YARD_SITE", "site"); bad = 0
 def check(n, ok, why=""):
     global bad; bad += not ok; print(("ok   " if ok else "FAIL ") + n, "" if ok else why)

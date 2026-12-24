@@ -2,7 +2,7 @@
 readings whose zero is 37 degrees off north with a noisy compass. Compares sun hours with the exact answer.
 Usage: python scripts/test_scan.py [--shots DIR]"""
 import json, pathlib, sys
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 url = (root / (sys.argv[sys.argv.index("--page") + 1] if "--page" in sys.argv else "web/sky-reader.html")).as_uri()
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None

@@ -1,0 +1,2021 @@
+[
+ {
+  "key": "chineseprivet",
+  "name": "Chinese privet",
+  "sci": "Ligustrum sinense",
+  "kind": "shrub",
+  "group": "invasive",
+  "regions": "East, North, Central and South Texas {1} {2} {3} {4}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {5}. Named as invasive by Texas A&M Forest Service {2} and on Austin's list {6}.",
+  "know": [
+   "Small leaves, about 1 to 2 inches, in pairs directly across from each other (opposite), smooth edges {5} {7}.",
+   "Young twigs are finely hairy {5} {7}.",
+   "Fragrant white flower clusters, March to May; blue-black to dull black berries that hang on into winter {5} {8}.",
+   "Evergreen shrub that forms thickets along creeks and fence rows {5}."
+  ],
+  "season": "Flowers in spring; berries in fall and winter make it easiest to find.",
+  "lookalikes": [
+   {
+    "name": "Yaupon (native)",
+    "ourKey": "yaupon",
+    "tell": "Leaves take turns along the stem (alternate), not in pairs, and berries are red {8} {9}."
+   },
+   {
+    "name": "Possumhaw (native)",
+    "ourKey": "possumhaw",
+    "tell": "Alternate leaves with scalloped edges that drop in winter; orange-red berries {10}."
+   }
+  ],
+  "remove": [
+   "Pull small seedlings by hand; dig out older ones {11}.",
+   "For large plants, cutting alone lets the stump sprout again. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {5} {8}"
+  ],
+  "resprouts": "Yes: sprouts from roots and cut stumps and spreads by bird-carried seed {5} {8}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {12} {13}.",
+  "careful": "Do not eat the berries or leaves {7} {11}. Check for bird nests before cutting {14}. Occupied nests are protected {14} {15}. Before digging, call 811 at least two days ahead, above all with any machine {16} {17}.",
+  "swaps": [
+   "yaupon",
+   "waxmyrtle",
+   "evergreensumac",
+   "possumhaw"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LISI"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ligustrum sinense",
+    "https://plants.ces.ncsu.edu/plants/ligustrum-sinense/"
+   ],
+   [
+    "LSU AgCenter, Dealing with Privet Problems",
+    "https://www.lsuagcenter.com/profiles/mhferguson/articles/page1705678454031"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ilex vomitoria",
+    "https://plants.ces.ncsu.edu/plants/ilex-vomitoria/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ilex decidua",
+    "https://plants.ces.ncsu.edu/plants/ilex-decidua/"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LILU2"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "glossyprivet",
+  "name": "Glossy privet (and waxleaf / Japanese privet)",
+  "sci": "Ligustrum lucidum (also L. japonicum)",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "East, North, Central and South Texas {1} {2} {3} {4}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {5}. Named as invasive by Texas A&M Forest Service {2} and on Austin's list {6}.",
+  "know": [
+   "Evergreen small tree, about 25 to 40 feet, with glossy leaves in opposite pairs, 3 to 6 inches, smooth edges {5} {7}.",
+   "Big clusters of small, strong-smelling cream flowers, then bunches of blue-black berries that last into winter {5} {7}.",
+   "Leaves and berries are poisonous to people {5}."
+  ],
+  "season": "Flowers in spring; berries in fall and winter make it easiest to find.",
+  "lookalikes": [
+   {
+    "name": "Yaupon (native)",
+    "ourKey": "yaupon",
+    "tell": "Leaves take turns along the stem (alternate), not in pairs, and berries are red {8} {9}."
+   },
+   {
+    "name": "Possumhaw (native)",
+    "ourKey": "possumhaw",
+    "tell": "Alternate leaves with scalloped edges that drop in winter; orange-red berries {10}."
+   }
+  ],
+  "remove": [
+   "Pull small seedlings by hand; dig out older ones {5}.",
+   "For large plants, cutting alone lets the stump sprout again. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {11} {8}"
+  ],
+  "resprouts": "Yes: sprouts from roots and cut stumps and spreads by bird-carried seed {5} {8}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {12} {13}.",
+  "careful": "Do not eat the berries or leaves {14} {5}. Check for bird nests before cutting {15}. Occupied nests are protected {15} {16}. Before digging, call 811 at least two days ahead, above all with any machine {17} {18}.",
+  "swaps": [
+   "yaupon",
+   "waxmyrtle",
+   "evergreensumac",
+   "possumhaw"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LILU2"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ligustrum lucidum",
+    "https://plants.ces.ncsu.edu/plants/ligustrum-lucidum/"
+   ],
+   [
+    "LSU AgCenter, Dealing with Privet Problems",
+    "https://www.lsuagcenter.com/profiles/mhferguson/articles/page1705678454031"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ilex vomitoria",
+    "https://plants.ces.ncsu.edu/plants/ilex-vomitoria/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ilex decidua",
+    "https://plants.ces.ncsu.edu/plants/ilex-decidua/"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LISI"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ligustrum sinense",
+    "https://plants.ces.ncsu.edu/plants/ligustrum-sinense/"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "nandina",
+  "name": "Nandina (heavenly bamboo)",
+  "sci": "Nandina domestica",
+  "kind": "shrub",
+  "group": "invasive",
+  "regions": "East, North and Central Texas {1} {2} {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {4}. Named by Texas A&M Forest Service {3} and Austin {5}.",
+  "know": [
+   "Bamboo-like upright canes, up to about 8 to 10 feet; many cultivated kinds are shorter {4} {2}.",
+   "Lacy leaves made of many small pointed leaflets; new growth pink or red, often red in winter {4} {6}.",
+   "White flower sprays in late spring, then clusters of bright red berries in fall and winter {4} {6}."
+  ],
+  "season": "Winter: red berries stand out.",
+  "lookalikes": [],
+  "remove": [
+   "Cut off and bag berry clusters first so birds cannot spread them {4} {7}.",
+   "Dig the whole clump and follow the roots. Hand removal is hard because even a small piece of root can sprout again {4}. Check the spot for months.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {4}"
+  ],
+  "resprouts": "Yes: underground sprouts and root pieces {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {7} {8}.",
+  "careful": "All parts contain cyanide-forming compounds; berries can poison pets, livestock and birds {6} {4}. Look for active bird nests before cutting; occupied nests are protected {9} {10}. Before digging, call 811 at least two days ahead, above all with any machine {11} {12}.",
+  "swaps": [
+   "autumnsage",
+   "cenizo",
+   "barbadoscherry",
+   "yaupon",
+   "agarita"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=NADO"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, nandina domestica",
+    "https://plants.ces.ncsu.edu/plants/nandina-domestica/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "callerypear",
+  "name": "Callery pear (Bradford pear)",
+  "sci": "Pyrus calleryana",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "North Texas {1}; other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. Named by Texas A&M Forest Service {1}.",
+  "know": [
+   "Glossy, simple leaves, one at a time along the stem, with wavy, finely toothed edges {2} {3}.",
+   "White, bad-smelling flowers very early in spring {2} {3}.",
+   "Small round green-brown fruit, about half an inch to an inch {2} {3}.",
+   "Wild seedlings can have sharp thorns and form thickets {2} {3}."
+  ],
+  "season": "Early spring, when it is white with flowers.",
+  "lookalikes": [
+   {
+    "name": "Mexican plum (native)",
+    "ourKey": "mexplum",
+    "tell": "Blooms before its leaves appear; fruit is larger (about 1 inch) and yellow to purple; bark peels in curls on young trunks. It can have thorns too {4} {5}."
+   }
+  ],
+  "remove": [
+   "Pull seedlings when the soil is moist; dig or lever out small trees {2}.",
+   "Larger trees: cutting alone is not enough. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {2}"
+  ],
+  "resprouts": "Yes: spreads by seed and by sprouting {2}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {6} {7}.",
+  "careful": "Thorns: wear heavy gloves and eye protection. Weak branches can break; hire an arborist for big trees {3}. Look for active bird nests before cutting; occupied nests are protected {8} {9}. Before digging, call 811 at least two days ahead, above all with any machine {10} {11}.",
+  "swaps": [
+   "mexplum",
+   "redbud",
+   "blackhaw"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=PYCA80"
+   ],
+   [
+    "NC State Extension Plant Toolbox, pyrus calleryana",
+    "https://plants.ces.ncsu.edu/plants/pyrus-calleryana/"
+   ],
+   [
+    "Virginia Tech Dendrology, Mexican plum",
+    "https://dendro.cnre.vt.edu/dendrology/carddetail.cfm?ID=919"
+   ],
+   [
+    "Texas A&M Forest Service tree selector, Mexican plum",
+    "https://texastreeplanting.tamu.edu/Display_Onetree.aspx?tid=71"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "chinesepistache",
+  "name": "Chinese pistache",
+  "sci": "Pistacia chinensis",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "North and Central Texas {1} {2} {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {3}. Listed as invasive by TexasInvasives {3}, Texas A&M Forest Service {1} and Austin {4}. Still widely planted; NC State calls it a good street tree that can become weedy {5}.",
+  "know": [
+   "Leaf made of about 10 to 12 narrow leaflets with smooth edges; bright orange-red in fall {3} {5}.",
+   "Female trees carry small red berries that turn blue {3} {5}.",
+   "Loses its leaves in winter {3}."
+  ],
+  "season": "Fall: color and blue fruit.",
+  "lookalikes": [
+   {
+    "name": "Western soapberry (native)",
+    "ourKey": "soapberry",
+    "tell": "Fruit is see-through yellow-orange, not red or blue; leaflets are slightly sickle-shaped {6} {7}."
+   },
+   {
+    "name": "Prairie flameleaf sumac (native)",
+    "ourKey": "flamesumac",
+    "tell": "Has a thin leafy 'wing' along the middle stalk between leaflets and clusters of fuzzy dark red fruit {8}."
+   }
+  ],
+  "remove": [
+   "Pull young plants; lever out stems under about 2.5 inches {3}.",
+   "Cut larger trees and keep removing sprouts; discard seeds {3}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {3}"
+  ],
+  "resprouts": "Yes: cut stumps sprout {3}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {9} {10}.",
+  "careful": "A healthy shade tree can be kept; removing seedlings is the main thing. That is our suggestion, not a sourced rule. Look for active bird nests before cutting; occupied nests are protected {11} {12}.",
+  "swaps": [
+   "shumard",
+   "texasredoak",
+   "bigtoothmaple",
+   "flamesumac"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=PICH4"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, pistacia chinensis",
+    "https://plants.ces.ncsu.edu/plants/pistacia-chinensis/"
+   ],
+   [
+    "Utah State University Extension, western soapberry",
+    "https://extension.usu.edu/treebrowser/catalog/soapberry-western"
+   ],
+   [
+    "Oklahoma State University, western soapberry",
+    "https://extension.okstate.edu/programs/plant-id/plant-profiles/western-soapberry"
+   ],
+   [
+    "Virginia Tech Dendrology, prairie sumac",
+    "https://dendro.cnre.vt.edu/dendrology/carddetail.cfm?ID=931"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "chinaberry",
+  "name": "Chinaberry",
+  "sci": "Melia azedarach",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "East, North, Central and South Texas {1} {2} {3} {4}",
+  "listed": "ON the state list. It is an offense to sell, distribute or import it in live form without a permit {5} {6} {7}.",
+  "know": [
+   "Large lacy leaves divided twice, with toothed leaflets and a musky smell {8} {7}.",
+   "Lavender, sweet-smelling flower clusters in spring {7} {8}.",
+   "Round yellow berries that stay on the bare tree all winter {7} {8}."
+  ],
+  "season": "Winter: yellow berries on bare branches.",
+  "lookalikes": [
+   {
+    "name": "Western soapberry (native)",
+    "ourKey": "soapberry",
+    "tell": "Leaf is divided only once and leaflet edges are smooth; chinaberry's is divided twice with toothed leaflets {9} {8}."
+   }
+  ],
+  "remove": [
+   "Pull seedlings with the whole root {7}.",
+   "Cut trees grow back with several stems {7}. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: root sprouts and stump sprouts {7}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {10} {11}.",
+  "careful": "Berries are poisonous {7} {8}. Keep children and pets away. Soapberry, offered as a swap, also has poisonous fruit {9}. Look for active bird nests before cutting; occupied nests are protected {12} {13}.",
+  "swaps": [
+   "soapberry",
+   "mexplum",
+   "cedarelm"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "4 Tex. Admin. Code 19.300 (copy, as in effect 10/22/2025)",
+    "https://www.texasinvasives.org/invaders/Trainer_Resources/TDA_Noxious_Register.pdf"
+   ],
+   [
+    "Texas Dept. of Agriculture presentation on the state list (2013)",
+    "https://www.tiscc.texas.gov/wp-content/uploads/2013/09/Awinash-Bhatkar-Invasive-Plant-List-TISCCA-Meeting-3-12-2013.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=MEAZ"
+   ],
+   [
+    "NC State Extension Plant Toolbox, melia azedarach",
+    "https://plants.ces.ncsu.edu/plants/melia-azedarach/"
+   ],
+   [
+    "Utah State University Extension, western soapberry",
+    "https://extension.usu.edu/treebrowser/catalog/soapberry-western"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "treeofheaven",
+  "name": "Tree of heaven",
+  "sci": "Ailanthus altissima",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "North, Central and South Texas {1} {2} {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {4}. Named by Texas A&M Forest Service {1} and Austin {5}.",
+  "know": [
+   "Very long leaves (1 to 4 feet) with 10 to 40 leaflets {4} {6}.",
+   "Leaflets are smooth-edged except one or two bumps (glands) near the base of each {4} {6} {7}.",
+   "Crushed leaves and twigs smell strong and bad {4} {6}.",
+   "Female trees have bunches of flat, twisted, papery winged seeds in late summer that can hang on through winter {4}."
+  ],
+  "season": "Summer for the leaves and smell; fall and winter for seed bunches.",
+  "lookalikes": [
+   {
+    "name": "Prairie flameleaf sumac (native)",
+    "ourKey": "flamesumac",
+    "tell": "Winged leaf stalk, fuzzy twigs, clusters of small dark red fuzzy fruit, no base bumps on leaflets {8} {6}."
+   },
+   {
+    "name": "Pecan (native) and other native compound-leaf trees",
+    "ourKey": "pecan",
+    "tell": "No glands at the leaflet base and no foul smell {4} {6}."
+   }
+  ],
+  "remove": [
+   "Pull young seedlings from moist soil and get the whole root; small pieces can sprout {6}.",
+   "Do NOT just cut a larger tree. Cutting makes it send up many sprouts, some up to 50 feet away {6} {4}.",
+   "Hand work usually fails on established trees. Penn State says treat first and cut later, not cut-then-paint {6}. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes, very strongly: stump and root sprouts {6} {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {9} {10}.",
+  "careful": "Touching it has caused skin irritation in a few people; wear gloves and long sleeves {6}. Look for active bird nests before cutting; occupied nests are protected {11} {12}.",
+  "swaps": [
+   "pecan",
+   "chinquapin",
+   "flamesumac",
+   "cedarelm"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=AIAL"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "Penn State Extension, Tree-of-Heaven",
+    "https://extension.psu.edu/tree-of-heaven"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ailanthus altissima",
+    "https://plants.ces.ncsu.edu/plants/ailanthus-altissima/"
+   ],
+   [
+    "Virginia Tech Dendrology, prairie sumac",
+    "https://dendro.cnre.vt.edu/dendrology/carddetail.cfm?ID=931"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "chinesetallow",
+  "name": "Chinese tallow (popcorn tree)",
+  "sci": "Triadica sebifera",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "East, North and Central Texas {1} {2} {3}; Gulf Coast spread {4}",
+  "listed": "ON the state list. It is an offense to sell, distribute or import it in live form without a permit {5} {6} {4}.",
+  "know": [
+   "Simple, smooth-edged, rounded-to-diamond leaves with a pointed tip, one at a time along the stem; bright red in fall {4} {7}.",
+   "Dangling yellowish flower spikes in spring {4}.",
+   "Three-part pods split to show three white waxy seeds like popcorn, fall and winter {4} {7}.",
+   "Milky sap {7}."
+  ],
+  "season": "Fall and winter: red leaves, then white seeds.",
+  "lookalikes": [],
+  "remove": [
+   "Pull seedlings by hand {4}.",
+   "Larger trees sprout from stumps and roots. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {4}"
+  ],
+  "resprouts": "Yes: roots, stumps and even cuttings can regrow {4} {7}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {8} {9}.",
+  "careful": "Plant and sap are poisonous to people; wear gloves and keep sap out of eyes {7}. Look for active bird nests before cutting; occupied nests are protected {10} {11}.",
+  "swaps": [
+   "redbud",
+   "bigtoothmaple",
+   "cedarelm"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=TRSE6"
+   ],
+   [
+    "4 Tex. Admin. Code 19.300 (copy, as in effect 10/22/2025)",
+    "https://www.texasinvasives.org/invaders/Trainer_Resources/TDA_Noxious_Register.pdf"
+   ],
+   [
+    "Texas Dept. of Agriculture presentation on the state list (2013)",
+    "https://www.tiscc.texas.gov/wp-content/uploads/2013/09/Awinash-Bhatkar-Invasive-Plant-List-TISCCA-Meeting-3-12-2013.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, triadica sebifera",
+    "https://plants.ces.ncsu.edu/plants/triadica-sebifera/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "papermulberry",
+  "name": "Paper mulberry",
+  "sci": "Broussonetia papyrifera",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "North and Central Texas {1} {2}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {3}. Named by Texas A&M Forest Service {1} and Austin {4}.",
+  "know": [
+   "Leaves rough on top, densely gray-fuzzy underneath, sharply toothed, often lobed or mitten-shaped; mostly one at a time but sometimes in pairs or threes {3} {5}.",
+   "Hairy reddish-brown twigs and milky sap {3}.",
+   "Female trees: round ball-shaped red-orange to purple fruit in summer {3} {5}."
+  ],
+  "season": "Summer.",
+  "lookalikes": [
+   {
+    "name": "Red mulberry (native)",
+    "ourKey": null,
+    "tell": "Fruit is long like a blackberry, not a round ball; leaves always one at a time and without the dense gray felt {6} {5}."
+   }
+  ],
+  "remove": [
+   "Little is written about control; hand and machine removal are possible {3}. Our inference: pull seedlings while small and dig out root sprouts.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: new plants from roots {3} {5}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {7} {8}.",
+  "careful": "Shallow roots; larger trees blow over {3}. Look for active bird nests before cutting; occupied nests are protected {9} {10}.",
+  "swaps": [
+   "mexplum",
+   "cedarelm",
+   "redbud"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=BRPA4"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, broussonetia papyrifera",
+    "https://plants.ces.ncsu.edu/plants/broussonetia-papyrifera/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, morus rubra",
+    "https://plants.ces.ncsu.edu/plants/morus-rubra/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "japanesehoneysuckle",
+  "name": "Japanese honeysuckle",
+  "sci": "Lonicera japonica",
+  "kind": "vine",
+  "group": "invasive",
+  "regions": "East, Central and South Texas {1} {2} {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {4}. Named by Texas A&M Forest Service {2} and Austin {5}.",
+  "know": [
+   "Twining vine with leaves in opposite pairs; stays partly green in winter {4} {6}.",
+   "Very fragrant white flowers that age to yellow, in pairs {6}.",
+   "Black berries {6}.",
+   "First leaves of the season can be lobed {6}."
+  ],
+  "season": "Winter (still green when others are bare) and late spring (scented flowers).",
+  "lookalikes": [
+   {
+    "name": "Coral honeysuckle (native)",
+    "ourKey": "honeysuckle",
+    "tell": "Red-orange trumpet flowers with no scent, red berries, and the pair of leaves just under the flowers is joined into one disk around the stem {7}."
+   },
+   {
+    "name": "Poison ivy (native, do not touch)",
+    "ourKey": null,
+    "tell": "Young leaves can be confused in early spring; poison ivy has three leaflets and alternates along the stem {8}."
+   }
+  ],
+  "remove": [
+   "Pull seedlings and young plants from moist soil, holding low {4}.",
+   "Repeatedly pull whole vines and roots in small patches; cut climbing vines so they cannot strangle trees {4}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: roots where stems touch soil, plus underground stems and seed {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {9} {10}.",
+  "careful": "Berries are poisonous {6}. Look for poison ivy mixed into the tangle {8}. Look for active bird nests before cutting; occupied nests are protected {11} {12}.",
+  "swaps": [
+   "honeysuckle",
+   "crossvine",
+   "passionflower"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LOJA"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, lonicera japonica",
+    "https://plants.ces.ncsu.edu/plants/lonicera-japonica/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, lonicera sempervirens",
+    "https://plants.ces.ncsu.edu/plants/lonicera-sempervirens/"
+   ],
+   [
+    "University of Maryland Extension, How to Identify Poison Ivy",
+    "https://extension.umd.edu/resource/how-identify-poison-ivy"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "bushhoneysuckle",
+  "name": "Bush honeysuckle (Amur and winter honeysuckle)",
+  "sci": "Lonicera maackii, L. fragrantissima",
+  "kind": "shrub",
+  "group": "invasive",
+  "regions": "Texas region not stated in sources read {1} {2}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {1}. Winter honeysuckle is also unmarked {2}.",
+  "know": [
+   "Arching, many-stemmed shrub with leaves in opposite pairs {1} {3}.",
+   "Amur: white to pink or yellow flowers and orange-red berries {1}.",
+   "Winter honeysuckle: lemon-scented cream flowers on bare branches, December to March; red berries in spring {4}."
+  ],
+  "season": "Late winter (flowers) and fall (Amur berries).",
+  "lookalikes": [
+   {
+    "name": "Possumhaw (native)",
+    "ourKey": "possumhaw",
+    "tell": "Also holds red berries in winter, but its leaves are alternate, not paired {5}."
+   }
+  ],
+  "remove": [
+   "Hand-pull seedlings and small plants, disturbing the soil as little as possible {1}.",
+   "Or clip to the ground in the growing season, again and again, at least yearly. One cut and left alone makes it thicker {1}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes {1} {2}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {6} {7}.",
+  "careful": "Treat the berries as poisonous {3}. Look for active bird nests before cutting; occupied nests are protected {8} {9}.",
+  "swaps": [
+   "possumhaw",
+   "spicebush",
+   "blackhaw"
+  ],
+  "src": [
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LOMA6"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=LOFR"
+   ],
+   [
+    "NC State Extension Plant Toolbox, lonicera maackii",
+    "https://plants.ces.ncsu.edu/plants/lonicera-maackii/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, lonicera fragrantissima",
+    "https://plants.ces.ncsu.edu/plants/lonicera-fragrantissima/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ilex decidua",
+    "https://plants.ces.ncsu.edu/plants/ilex-decidua/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "englishivy",
+  "name": "English ivy",
+  "sci": "Hedera helix",
+  "kind": "vine",
+  "group": "invasive",
+  "regions": "Central Texas {1}; other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Evergreen vine with thick dark leaves, whitish veins, 3 to 5 pointed lobes {2} {3}.",
+   "Older climbing stems have unlobed leaves, flower clusters and dark berries {2} {3}.",
+   "Climbs by little aerial roots {2} {3}."
+  ],
+  "season": "Winter: it stays green.",
+  "lookalikes": [],
+  "remove": [
+   "On trees: cut every vine twice, near the ground and higher up, remove the section between, and do not pull the rest off the bark {4} {5}.",
+   "On the ground: pull from moist soil, rolling it back; keep a clear ring around trunks {4}.",
+   "Check again; cut bases can regrow {5}."
+  ],
+  "resprouts": "Yes: cut or broken pieces can root {2} {5}.",
+  "dispose": "Dry it completely off the soil or trash it; do not leave pieces to root {5}.",
+  "careful": "Sap can cause a rash; wear gloves, long sleeves and eye protection {4} {2} {3}. Berries are poisonous {2}. Poison ivy can hide in it {4}. Look for active bird nests before cutting; occupied nests are protected {6} {7}.",
+  "swaps": [
+   "frogfruit",
+   "horseherb",
+   "sedge",
+   "crossvine"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=HEHE"
+   ],
+   [
+    "NC State Extension Plant Toolbox, hedera helix",
+    "https://plants.ces.ncsu.edu/plants/hedera-helix/"
+   ],
+   [
+    "Piedmont Master Gardeners, removing English ivy from trees",
+    "https://www.piedmontmastergardeners.org/article/how-to-remove-english-ivy-from-trees/"
+   ],
+   [
+    "Loudoun County Master Gardeners, removing English ivy",
+    "https://loudouncountymastergardeners.org/programs/tree-stewards/english-ivy/removing-english-ivy/"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "vinca",
+  "name": "Vinca (bigleaf periwinkle)",
+  "sci": "Vinca major",
+  "kind": "groundcover",
+  "group": "invasive",
+  "regions": "Central Texas {1}; other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Trailing, evergreen to semi-evergreen stems with glossy leaves in opposite pairs, sometimes variegated {2} {3}.",
+   "Violet pinwheel flowers {2}.",
+   "Milky sap {3}."
+  ],
+  "season": "Spring flowers; winter green mats.",
+  "lookalikes": [],
+  "remove": [
+   "Rake runners up, then dig the plants out by hand, or mow close first {2}."
+  ],
+  "resprouts": "Yes: roots at the joints; broken pieces spread, including in creek water {2}.",
+  "dispose": "Do not dump it; dumped garden waste is the main way it spreads {2}. Bag seeds, berries and roots, and put them in the trash. Do not compost them {4} {5}.",
+  "careful": "Our caution: wear gloves because of the milky sap.",
+  "swaps": [
+   "frogfruit",
+   "horseherb",
+   "sedge",
+   "ponyfoot"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=VIMA"
+   ],
+   [
+    "NC State Extension Plant Toolbox, vinca major",
+    "https://plants.ces.ncsu.edu/plants/vinca-major/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ]
+  ]
+ },
+ {
+  "key": "asianwisteria",
+  "name": "Chinese and Japanese wisteria",
+  "sci": "Wisteria sinensis, W. floribunda",
+  "kind": "vine",
+  "group": "invasive",
+  "regions": "East and South Texas {1} {2}; Central (Austin) {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {4}. Japanese wisteria is also unmarked {5}.",
+  "know": [
+   "Heavy woody twining vine; leaf made of about 7 to 13 leaflets {4} {6}.",
+   "Long hanging clusters of fragrant purple or white flowers, 6 to 15 inches or more, mostly before the leaves are full size {4} {6}.",
+   "Velvety (fuzzy) seed pods that hang into fall and winter {4} {6}."
+  ],
+  "season": "Spring flowers; winter pods.",
+  "lookalikes": [
+   {
+    "name": "American wisteria (native)",
+    "ourKey": "wisteria",
+    "tell": "Pods are smooth, not fuzzy. Flower clusters are shorter (to about 6 inches) and open after the leaves come out. Twining direction does NOT separate it from Chinese wisteria {7}."
+   }
+  ],
+  "remove": [
+   "Cut vines near the base early in the growing season, then cut sprouts every few weeks until fall {4}.",
+   "Remove or sever vines wrapped on trunks so they cannot girdle the tree {4}.",
+   "It takes persistence until the roots run out {4}. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {8} {9}.",
+  "careful": "Seeds and pods are poisonous, including on American wisteria {7} {6}. Look for active bird nests before cutting; occupied nests are protected {10} {11}.",
+  "swaps": [
+   "wisteria",
+   "crossvine",
+   "passionflower"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=WISI"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=WIFL"
+   ],
+   [
+    "NC State Extension Plant Toolbox, wisteria sinensis",
+    "https://plants.ces.ncsu.edu/plants/wisteria-sinensis/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, wisteria frutescens",
+    "https://plants.ces.ncsu.edu/plants/wisteria-frutescens/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "catsclaw",
+  "name": "Cat's claw vine",
+  "sci": "Dolichandra (Macfadyena) unguis-cati",
+  "kind": "vine",
+  "group": "invasive",
+  "regions": "Central Texas {1}; other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Leaves in pairs; each has 2 leaflets plus a three-pronged hooked 'claw' tendril {2}.",
+   "Young seedlings look different: single leaves with slightly toothed edges {2}.",
+   "Yellow trumpet flowers in spring; very long flat pods, up to about 20 inches {2}."
+  ],
+  "season": "Spring, when it is yellow.",
+  "lookalikes": [
+   {
+    "name": "Carolina jessamine (native)",
+    "ourKey": "jessamine",
+    "tell": "Single leaves, no claws, pods about 1 inch {2}. It is very poisonous, so keep it away from mouths {3}."
+   }
+  ],
+  "remove": [
+   "Cut or mow again and again and never let it seed; large plants take months to years {2}.",
+   "It grows underground tubers, so dig young plants early {2}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: tubers and runners {2}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {4} {5}.",
+  "careful": "Claws scratch; wear gloves. Check walls before pulling: it clings tightly {2}. Look for active bird nests before cutting; occupied nests are protected {6} {7}.",
+  "swaps": [
+   "crossvine",
+   "honeysuckle",
+   "passionflower"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=MAUN3"
+   ],
+   [
+    "NC State Extension Plant Toolbox, gelsemium sempervirens",
+    "https://plants.ces.ncsu.edu/plants/gelsemium-sempervirens/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "johnsongrass",
+  "name": "Johnson grass",
+  "sci": "Sorghum halepense",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "Central Texas {1}; roadsides and fields, other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Tall coarse grass, to about 6 feet, spreading by thick underground stems {2}.",
+   "Wide leaves (1 to 3 inches) with a pale center vein {3}.",
+   "Open reddish to purple-black seed heads {2}."
+  ],
+  "season": "Summer to fall, when seed heads show {3}.",
+  "lookalikes": [
+   {
+    "name": "Inland sea oats (native)",
+    "ourKey": "oats",
+    "tell": "Flat, nodding oat-like seed heads; shorter (2 to 5 feet) {4}."
+   }
+  ],
+  "remove": [
+   "Mow close and often; it cannot take repeated close mowing {2}.",
+   "Dig small clumps with all the underground stems. Tilling once only breaks and spreads them {2}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: underground stems and seed {2}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {5} {6}. Cut seed heads before they drop.",
+  "careful": "Frosted, wilted or damaged plants can poison livestock {2} {3}. Do not burn to control it; spring burning encourages regrowth {2}. Before digging, call 811 at least two days ahead, above all with any machine {7} {8}.",
+  "swaps": [
+   "switchgrass",
+   "indiangrass",
+   "bigbluestem"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=SOHA"
+   ],
+   [
+    "NC State Extension Plant Toolbox, sorghum halepense",
+    "https://plants.ces.ncsu.edu/plants/sorghum-halepense/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, chasmanthium latifolium",
+    "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "krbluestem",
+  "name": "King Ranch (KR) bluestem",
+  "sci": "Bothriochloa ischaemum var. songarica",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "All ten Texas ecological regions; common on roadsides {1}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. Texas A&M calls it one of the state's most undesirable weedy grasses {1}.",
+  "know": [
+   "Bunch grass with light green stems that bend at the joints and sprawl; stem joints are hairless {1}.",
+   "Seed head at the bare tip of the stem: 3 to 8 finger-like silvery-purple branches {1}.",
+   "Flowers much of the year from early summer {1}."
+  ],
+  "season": "June to fall.",
+  "lookalikes": [
+   {
+    "name": "Little bluestem (native)",
+    "ourKey": "bluestem",
+    "tell": "Fuzzy seeds tucked partly inside leaf sheaths along flattened stems; purplish to bluish in summer, orange-red in winter {3}."
+   }
+  ],
+  "remove": [
+   "Our inference: dig small clumps out before they set seed.",
+   "Large stands are very hard to control; mowing or burning only suppresses it {1} {2}. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Comes back from seed in the soil {1}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {4} {5}.",
+  "careful": "If unsure which bluestem it is, wait for winter color and ask your county Extension office. Do not burn without checking local rules.",
+  "swaps": [
+   "bluestem",
+   "sideoats",
+   "buffalograss"
+  ],
+  "src": [
+   [
+    "Texas A&M rangeland plants, King Ranch bluestem",
+    "https://rangeplants.tamu.edu/plant/king-ranch-bluestem/"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=BOISS"
+   ],
+   [
+    "Texas A&M rangeland plants, little bluestem",
+    "https://rangeplants.tamu.edu/plant/little-bluestem/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ]
+  ]
+ },
+ {
+  "key": "goldenbamboo",
+  "name": "Golden bamboo (running bamboo)",
+  "sci": "Phyllostachys aurea",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "East and Central Texas {1} {2}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {3}. Named by Texas A&M Forest Service {1} and Austin {2}.",
+  "know": [
+   "Hollow, jointed canes, green turning yellow, one side flattened, 16 to 40 feet {3} {4}.",
+   "Narrow leaves in fan-like clusters; almost never flowers {3}."
+  ],
+  "season": "Any season; new shoots show where it is creeping.",
+  "lookalikes": [
+   {
+    "name": "Giant cane / rivercane (native bamboo)",
+    "ourKey": null,
+    "tell": "TexasInvasives notes it as a native cane in Texas {5}. How to tell it from golden bamboo: unsupported. Get an ID before removing."
+   }
+  ],
+  "remove": [
+   "For small stands, cut back regularly until the underground stems run out of energy {3}.",
+   "A barrier 3 feet deep stops spread {3}.",
+   "Call 811 before any trenching or machine digging {6}. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes, hard: underground runners {3}.",
+  "dispose": "Trash or fully dry cut roots; do not compost {7} {8}.",
+  "careful": "Check for bird nests {9}. Occupied nests are protected {9} {10}.",
+  "swaps": [
+   "switchgrass",
+   "waxmyrtle",
+   "yaupon"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=PHAU8"
+   ],
+   [
+    "NC State Extension Plant Toolbox, phyllostachys aurea",
+    "https://plants.ces.ncsu.edu/plants/phyllostachys-aurea/"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=ARDO4"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "giantreed",
+  "name": "Giant reed",
+  "sci": "Arundo donax",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "East and Central Texas {1} {2}; ditches and creek banks {3}",
+  "listed": "ON the state list. It is an offense to sell, distribute or import it in live form without a permit {4} {5} {3}.",
+  "know": [
+   "Very tall cane-like grass, often over 15 to 20 feet {3} {2}.",
+   "Long, wide (1 to 2 inch) gray-green leaves clasping the stem {3} {6}.",
+   "Big feathery plumes about 2 feet long in August and September {3}."
+  ],
+  "season": "Late summer plumes.",
+  "lookalikes": [
+   {
+    "name": "Giant cane / rivercane (native)",
+    "ourKey": null,
+    "tell": "Has no big flower plume, and leaf shape differs {3}."
+   }
+  ],
+  "remove": [
+   "Dig small clumps completely; fragments left behind regrow {3}.",
+   "Repeated mowing only partly works {3}.",
+   "Big or waterside stands need help. Near water only specially labeled products may be used {3}. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: roots and stem pieces, which can float downstream {3}.",
+  "dispose": "Keep every piece out of creeks and ditches; bag or fully dry, never compost {3} {7}.",
+  "careful": "Catches fire easily and burns hot; do not burn it yourself {3}. Before digging, call 811 at least two days ahead, above all with any machine {8} {9}.",
+  "swaps": [
+   "switchgrass",
+   "gamagrass",
+   "bushybluestem"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in Central Texas (archived)",
+    "https://tfsweb.tamu.edu/?p=9718"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=ARDO4"
+   ],
+   [
+    "4 Tex. Admin. Code 19.300 (copy, as in effect 10/22/2025)",
+    "https://www.texasinvasives.org/invaders/Trainer_Resources/TDA_Noxious_Register.pdf"
+   ],
+   [
+    "Texas Dept. of Agriculture presentation on the state list (2013)",
+    "https://www.tiscc.texas.gov/wp-content/uploads/2013/09/Awinash-Bhatkar-Invasive-Plant-List-TISCCA-Meeting-3-12-2013.pdf"
+   ],
+   [
+    "NC State Extension Plant Toolbox, arundo donax",
+    "https://plants.ces.ncsu.edu/plants/arundo-donax/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "mimosa",
+  "name": "Mimosa (silk tree)",
+  "sci": "Albizia julibrissin",
+  "kind": "tree",
+  "group": "invasive",
+  "regions": "East, North and South Texas {1} {2} {3}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {4}. Named by Texas A&M Forest Service {2}.",
+  "know": [
+   "Fern-like leaves divided twice {4} {2}.",
+   "Pink powder-puff flowers {4} {5}.",
+   "Flat tan-brown pods about 6 inches that hang into winter {4} {5}."
+  ],
+  "season": "Early summer flowers; winter pods.",
+  "lookalikes": [],
+  "remove": [
+   "Pull seedlings early (our inference).",
+   "Cut at ground level when it starts to flower, before seed. Expect sprouts; keep cutting {4}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {4}"
+  ],
+  "resprouts": "Yes: fast sprouts; seeds stay alive for many years {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {6} {7}.",
+  "careful": "Brittle wood; get an arborist for large trees {4}. Look for active bird nests before cutting; occupied nests are protected {8} {9}.",
+  "swaps": [
+   "desertwillow",
+   "redbud"
+  ],
+  "src": [
+   [
+    "Texas A&M Forest Service, Invasive Plants in East Texas",
+    "https://tfsweb.tamu.edu/?p=9719"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in North Texas",
+    "https://tfsweb.tamu.edu/?p=9720"
+   ],
+   [
+    "Texas A&M Forest Service, Invasive Plants in South Texas",
+    "https://tfsweb.tamu.edu/?p=9722"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=ALJU"
+   ],
+   [
+    "NC State Extension Plant Toolbox, albizia julibrissin",
+    "https://plants.ces.ncsu.edu/plants/albizia-julibrissin/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "City of Sugar Land, migratory birds",
+    "https://www.sugarlandtx.gov/2387/Migratory-Birds"
+   ],
+   [
+    "Texas Parks and Wildlife news release on nesting waterbirds",
+    "https://tpwd.texas.gov/newsmedia/releases/?req=20240328a"
+   ]
+  ]
+ },
+ {
+  "key": "elephantear",
+  "name": "Elephant ear (taro)",
+  "sci": "Colocasia esculenta",
+  "kind": "flower",
+  "group": "invasive",
+  "regions": "Central Texas {1}; stream, ditch and lake edges {2}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Huge arrowhead or heart-shaped leaves, up to 2 to 3 feet {2} {3}.",
+   "The leaf stalk joins the back of the leaf inside the blade, not at the notch {2}.",
+   "Grows from a fat underground corm and runners {2}."
+  ],
+  "season": "Summer.",
+  "lookalikes": [],
+  "remove": [
+   "Dig out whole, including corms and runners, keeping it intact; leftover pieces sprout {2}.",
+   "Repeat. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. Near water, ask before using any product."
+  ],
+  "resprouts": "Yes: corms, runners, fragments {2}.",
+  "dispose": "Keep out of waterways; bag and trash {2} {4}.",
+  "careful": "Raw plant is poisonous to people and pets; wear gloves {3}. Before digging, call 811 at least two days ahead, above all with any machine {5} {6}.",
+  "swaps": [
+   "spiderlily",
+   "blueflag",
+   "hibiscus"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=COES"
+   ],
+   [
+    "NC State Extension Plant Toolbox, colocasia esculenta",
+    "https://plants.ces.ncsu.edu/plants/colocasia-esculenta/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "mexicanpetunia",
+  "name": "Mexican petunia (ruellia)",
+  "sci": "Ruellia simplex (R. caerulea)",
+  "kind": "flower",
+  "group": "invasive",
+  "regions": "Naturalized in Texas {1}; region not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}.",
+  "know": [
+   "Upright, woody-based stems, 2 to 4 feet, often purplish {1} {2}.",
+   "Very long, narrow leaves (6 to 12 inches, under 1 inch wide) in opposite pairs {1}.",
+   "Purple, pink or white trumpet flowers spring to fall {2}."
+  ],
+  "season": "Summer.",
+  "lookalikes": [
+   {
+    "name": "Wild petunia (native)",
+    "ourKey": "wildpetunia",
+    "tell": "Shorter plant without the long willow-like leaves {1}. One common kind carries its flowers in a loose spray at the top {3}."
+   }
+  ],
+  "remove": [
+   "Dig out the whole root mass with a shovel, everything above and below ground {2}.",
+   "Remove seed pods first; capsules shoot seeds out {1} {2}.",
+   "If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office."
+  ],
+  "resprouts": "Yes: side roots and runners, plus seed {2} {1}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {4} {5}.",
+  "careful": "Wet seeds are sticky; clean shoes and tools {2}. Before digging, call 811 at least two days ahead, above all with any machine {6} {7}.",
+  "swaps": [
+   "wildpetunia",
+   "mistflower",
+   "snakeherb"
+  ],
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, ruellia simplex",
+    "https://plants.ces.ncsu.edu/plants/ruellia-simplex/"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=RUCA19"
+   ],
+   [
+    "Jim Conrad, backyardnature.net, Ruellia nudiflora",
+    "https://www.backyardnature.net/n/h/ruellia5.htm"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ],
+   [
+    "Railroad Commission of Texas, call 811",
+    "https://rrc.texas.gov/news/081120-811-day"
+   ],
+   [
+    "City of Grapevine, locate before you dig",
+    "https://grapevinetexas.gov/940/Utility-Lines-In-My-Yard"
+   ]
+  ]
+ },
+ {
+  "key": "bermudagrass",
+  "name": "Bermudagrass in garden beds",
+  "sci": "Cynodon dactylon",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "Central Texas {1}; common lawn grass, other regions not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {2}. On Austin's list {1}.",
+  "know": [
+   "Low creeping grass with runners above and below ground that root at the joints {2} {3}.",
+   "A ring of white hairs where the leaf blade meets the stem {3}.",
+   "Seed head of 3 to 7 thin spikes spread from one point {3}."
+  ],
+  "season": "Summer; it browns after frost {2}.",
+  "lookalikes": [],
+  "remove": [
+   "Small areas: keep pulling every runner and root {2}. LSU warns hand pulling alone often fails {4}.",
+   "Before planting a bed: mow close, water, then cover with CLEAR plastic for the sunniest summer weeks, about 4 to 6 {3} {5} {2}.",
+   "Get it out before you plant {5}."
+  ],
+  "resprouts": "Yes: rhizomes, runners and seed {2} {4}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {6} {7}.",
+  "careful": "Can irritate skin in some people {2}. Keep your mower and tools clean {2}.",
+  "swaps": [
+   "frogfruit",
+   "horseherb",
+   "buffalograss"
+  ],
+  "src": [
+   [
+    "City of Austin top invasive plants to avoid (copy hosted by Round Rock)",
+    "https://www.roundrocktexas.gov/wp-content/uploads/2026/01/Plants-to-Avoid-list.pdf"
+   ],
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=CYDA"
+   ],
+   [
+    "UC IPM, bermudagrass",
+    "https://ipm.ucanr.edu/home-and-landscape/bermudagrass/"
+   ],
+   [
+    "LSU AgCenter, non-chemical weed control",
+    "https://apps.lsuagcenter.com/news_archive/2010/october/news_you_can_use/Trynonchemicalenvironmentallyfriendlyweedcontrol.htm"
+   ],
+   [
+    "Clemson HGIC, non-chemical weed control in landscapes",
+    "https://hgic.clemson.edu/factsheet/weed-control-in-landscapes-non-chemical-measures/"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ]
+  ]
+ },
+ {
+  "key": "nutsedge",
+  "name": "Nutsedge (nutgrass)",
+  "sci": "Cyperus rotundus, C. esculentus",
+  "kind": "grass",
+  "group": "invasive",
+  "regions": "Garden beds; Texas region not stated in sources read",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {1}. That page covers purple nutsedge only.",
+  "know": [
+   "Shiny grass-like leaves in sets of three; flower stem is triangular {1}.",
+   "Small tubers ('nuts') underground, 8 to 14 inches deep at most {2} {1}.",
+   "Purple nutsedge has reddish-brown heads and chains of tubers; yellow has single round tubers {2} {1}."
+  ],
+  "season": "Late spring and summer; it dies back in fall {2}.",
+  "lookalikes": [
+   {
+    "name": "Native sedges (cedar sedge and others)",
+    "ourKey": "sedge",
+    "tell": "Tell: unsupported in sources read. Nutsedge makes tubers {2}; dig one up and look before pulling a whole patch."
+   }
+  ],
+  "remove": [
+   "Pull or hoe while small, fewer than 5 or 6 leaves, about every 2 to 3 weeks, before new tubers form {2}.",
+   "Do not rototill; it spreads tubers {2}.",
+   "Dig small patches at least 8 inches deep {2}.",
+   "Weed fabric and pulling often do not stop established patches {3}."
+  ],
+  "resprouts": "Yes: tubers sprout repeatedly {2}.",
+  "dispose": "Trash tubers; do not compost {4}.",
+  "careful": "Do not move soil from infested beds {2}.",
+  "swaps": [
+   "sedge",
+   "texassedge",
+   "frogfruit"
+  ],
+  "src": [
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=CYRO"
+   ],
+   [
+    "UC IPM, nutsedge",
+    "https://ipm.ucanr.edu/home-and-landscape/nutsedge/"
+   ],
+   [
+    "LSU AgCenter, non-chemical weed control",
+    "https://apps.lsuagcenter.com/news_archive/2010/october/news_you_can_use/Trynonchemicalenvironmentallyfriendlyweedcontrol.htm"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ]
+  ]
+ },
+ {
+  "key": "bastardcabbage",
+  "name": "Bastard cabbage (turnipweed)",
+  "sci": "Rapistrum rugosum",
+  "kind": "flower",
+  "group": "invasive",
+  "regions": "Roadsides, ditches and disturbed ground; Texas region not stated in sources read {1}",
+  "listed": "Not marked on the plant-noxious list {1}, but TexasInvasives says its seed is a state noxious weed seed {1} (a seed rule, not the same list).",
+  "know": [
+   "Low rosette of deep green, wrinkled, lobed leaves with a big end lobe; fall and winter {1}.",
+   "Branched plant 1 to 5 feet with small yellow flower clusters, spring into summer {1}.",
+   "Odd two-part seed pod with a long beak {1}."
+  ],
+  "season": "Late winter rosettes (easiest to pull) and spring flowers.",
+  "lookalikes": [],
+  "remove": [
+   "Pull the whole plant with the taproot before seed; mowing only reduces seed {1}."
+  ],
+  "resprouts": "Annual that returns from seed {1}. Taproot regrowth: unsupported.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {2} {3}.",
+  "careful": "Never scatter it with seed pods on. Check that wildflower seed mixes are clean {1}.",
+  "swaps": [
+   "bluebonnet",
+   "indianblanket",
+   "coreopsis",
+   "engelmann",
+   "goldenwave"
+  ],
+  "src": [
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=RARU"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ]
+  ]
+ },
+ {
+  "key": "maltastarthistle",
+  "name": "Malta star-thistle",
+  "sci": "Centaurea melitensis",
+  "kind": "flower",
+  "group": "invasive",
+  "regions": "Open disturbed ground; Texas region not stated in sources read {1}",
+  "listed": "Not on the Texas Dept. of Agriculture (state) list: its TexasInvasives page shows that box unmarked {1}.",
+  "know": [
+   "Stiff branched winter annual, about 3 feet, with yellow flower heads ringed by spines {1}.",
+   "Leaf bases run down the stem, making it look winged {1}.",
+   "Ground rosette leaves have usually withered by flowering {1}."
+  ],
+  "season": "Spring, before flower heads set seed (our inference).",
+  "lookalikes": [],
+  "remove": [
+   "Our inference: pull or cut below the crown before seed, wearing thick gloves.",
+   "Clean shoes, clothes and tools so seed does not travel {1}."
+  ],
+  "resprouts": "Annual; returns from seed {1}.",
+  "dispose": "Bag seeds, berries and roots, and put them in the trash. Do not compost them {2} {3}.",
+  "careful": "Sharp spines {1}.",
+  "swaps": [
+   "indianblanket",
+   "engelmann",
+   "coreopsis"
+  ],
+  "src": [
+   [
+    "TexasInvasives.org (Texas Invasive Species Institute)",
+    "https://www.texasinvasives.org/plant_database/detail.php?symbol=CEME2"
+   ],
+   [
+    "Penn State Extension, disposing of invasive plants",
+    "https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species"
+   ],
+   [
+    "University of New Hampshire Extension, disposing of invasive plants",
+    "https://extension.unh.edu/resource/methods-disposing-non-native-invasive-plants"
+   ]
+  ]
+ },
+ {
+  "key": "poisonivy",
+  "name": "Poison ivy (native: do not touch)",
+  "sci": "Toxicodendron radicans",
+  "kind": "vine",
+  "group": "do-not-touch",
+  "regions": "Woods, fence rows, disturbed ground {1} {2}",
+  "listed": "Native. Not an invasive; included for safety.",
+  "know": [
+   "Three leaflets; the middle one has a longer stalk; leaves take turns along the stem (alternate) {3} {2}.",
+   "Edges can be smooth, toothed or lobed; shiny or dull {1} {4}.",
+   "Old climbing vines look hairy {1} {5}.",
+   "Whitish berries {1} {2}. Red leaves in spring and fall; bare vines in winter still matter {1} {5}."
+  ],
+  "season": "All year. Treat bare hairy vines as poison ivy too.",
+  "lookalikes": [
+   {
+    "name": "Virginia creeper (native)",
+    "ourKey": "virginiacreeper",
+    "tell": "Usually five leaflets, blue-black berries, tendrils with sticky pads. Young growth can show three, so look at several leaves {1} {5} {6}."
+   },
+   {
+    "name": "Boxelder seedling (native tree)",
+    "ourKey": null,
+    "tell": "Leaves sit directly across from each other; poison ivy's alternate {3} {5} {7}."
+   }
+  ],
+  "remove": [
+   "If in doubt, leave it and get help.",
+   "If you remove a small plant: gloves inside a heavy bag, pull from moist soil, turn the bag over it {1}.",
+   "Never use a string trimmer; it flings the oil {1}.",
+   "Big patches take years. If hand work is not enough, a paint-on treatment of the fresh cut may be an option. Read the label and ask your county Extension office. {1}"
+  ],
+  "resprouts": "Yes: seeds and underground stems {1}.",
+  "dispose": "Bag it for the trash. NEVER burn or compost {1} {2}.",
+  "careful": "Every part carries the rash oil, even dead {1}. Smoke can harm lungs and eyes {1} {2}. Wash skin with warm water and oil-cutting soap right away; wash clothes and tools; see a doctor for severe rash {1}. Keep children and pets away {1}.",
+  "swaps": [],
+  "src": [
+   [
+    "Penn State Extension, Virginia Creeper and Poison Ivy",
+    "https://extension.psu.edu/virginia-creeper-and-poison-ivy-identification-with-control"
+   ],
+   [
+    "NC State Extension Plant Toolbox, toxicodendron radicans",
+    "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/"
+   ],
+   [
+    "University of Maryland Extension, How to Identify Poison Ivy",
+    "https://extension.umd.edu/resource/how-identify-poison-ivy"
+   ],
+   [
+    "Oklahoma State University Extension, Identifying Poison Ivy",
+    "https://extension.okstate.edu/programs/pest-and-hazard-management/poison-ivy/identifying-poison-ivy"
+   ],
+   [
+    "LSU AgCenter, Distinguishing Poison Ivy from its Look-Alikes",
+    "https://www.lsuagcenter.com/profiles/mhferguson/articles/page1622649857104"
+   ],
+   [
+    "NC State Extension Plant Toolbox, parthenocissus quinquefolia",
+    "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+   ],
+   [
+    "NC State Extension Plant Toolbox, acer negundo",
+    "https://plants.ces.ncsu.edu/plants/acer-negundo/"
+   ]
+  ]
+ },
+ {
+  "key": "poisonoak",
+  "name": "Poison oak (native: do not touch)",
+  "sci": "Toxicodendron pubescens",
+  "kind": "shrub",
+  "group": "do-not-touch",
+  "regions": "Dry sandy woods and thickets {1}; Texas range unsupported in sources read",
+  "listed": "Native. Included for safety.",
+  "know": [
+   "Low shrub with three leaflets shaped like small oak leaves, fuzzy on both sides, alternate {1} {2}.",
+   "Fuzzy greenish-white to tan berries {1}."
+  ],
+  "season": "Spring to fall.",
+  "lookalikes": [],
+  "remove": [
+   "Leave it, or get help."
+  ],
+  "resprouts": "Spreads by underground stems {1}.",
+  "dispose": "Never burn or compost (same rash oil as poison ivy) {2} {3}.",
+  "careful": "Causes the same kind of rash {2} {1}.",
+  "swaps": [],
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, toxicodendron pubescens",
+    "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/"
+   ],
+   [
+    "LSU AgCenter, Distinguishing Poison Ivy from its Look-Alikes",
+    "https://www.lsuagcenter.com/profiles/mhferguson/articles/page1622649857104"
+   ],
+   [
+    "Penn State Extension, Virginia Creeper and Poison Ivy",
+    "https://extension.psu.edu/virginia-creeper-and-poison-ivy-identification-with-control"
+   ]
+  ]
+ },
+ {
+  "key": "poisonhemlock",
+  "name": "Poison hemlock (deadly: do not touch)",
+  "sci": "Conium maculatum",
+  "kind": "flower",
+  "group": "do-not-touch",
+  "regions": "Roadsides, fences, ditches and creek banks {1}; Texas region unsupported in sources read",
+  "listed": "State list status: not checked.",
+  "know": [
+   "Tall (to 6 to 10 feet) with lacy parsley-like leaves and umbrella-shaped white flower clusters {1}.",
+   "Smooth hollow stems with purple or red spots; bad smell when crushed {1}.",
+   "Starts as a ferny rosette in early spring {1}."
+  ],
+  "season": "Spring.",
+  "lookalikes": [],
+  "remove": [
+   "Do not handle it casually. Ask your county Extension office."
+  ],
+  "resprouts": "Returns from seed {1}.",
+  "dispose": "Do not burn, mow or compost it (our caution). Ask your county Extension office.",
+  "careful": "Highly toxic; can kill people and livestock {1}. Never taste anything that looks like wild carrot or parsley.",
+  "swaps": [],
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, conium maculatum",
+    "https://plants.ces.ncsu.edu/plants/conium-maculatum/"
+   ]
+  ]
+ }
+]

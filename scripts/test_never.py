@@ -1,7 +1,7 @@
 """Don't suggest this again: the plant leaves, something that fits takes its spots, every bed remembers, and it can be taken back.
 Usage: python scripts/test_never.py [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True

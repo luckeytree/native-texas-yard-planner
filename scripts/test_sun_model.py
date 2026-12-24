@@ -2,7 +2,7 @@
 door that is NOT drawn, takes pretend scans in December with the trees bare, and compares the layer with the truth.
 Usage: python scripts/test_sun_model.py"""
 import pathlib, sys
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 JS = r"""() => {
   const S = SunModel, K = SkyMath, lat = 40, lon = -90, out = {};

@@ -1,8 +1,8 @@
 """Bed map checks: the math, then the whole trip (save a spot in the scanner, send the file, place it, draw a bed).
 The aerial photo and building outlines are faked, so no location leaves this machine. --live fetches a generic public point.
 Usage: python scripts/test_map.py [--shots DIR] [--live]"""
-import json, pathlib, sys, tempfile
-from playwright.sync_api import sync_playwright
+import json, pathlib, re, sys, tempfile
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 site = root / __import__("os").environ.get("YARD_SITE", "site")
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
@@ -153,7 +153,15 @@ with sync_playwright() as p:
         mp.click("summary:has-text('Add a rectangle by size')"); mp.click("#rectGo"); check("rectangle by size, and totals", "32 sq ft" in mp.inner_text("#detail") and "All 2 beds" in mp.inner_text("#totals"), mp.inner_text("#totals").replace("\n", " "))
         with mp.expect_download() as d2: mp.click("#save")
         j = tmp / "my-yard.json"; d2.value.save_as(j); before = mp.inner_text("#list")
-        mp.wait_for_timeout(500); mp.reload(); check("map survives a reload", mp.inner_text("#list") == before)
+        KEPT = "() => JSON.stringify(JSON.parse(localStorage.getItem('yardMap')).objs, (k, v) => k === 'id' ? undefined : v)"; plain = lambda t: re.sub(r"(sq ft), .*", r"\1", t)  # sun estimates fill in on their own time
+        def settled():  # the list once its sun numbers have stopped changing
+            was = None
+            for _ in range(20):
+                now = mp.inner_text("#list")
+                if now == was: return now
+                was = now; mp.wait_for_timeout(700)
+            return was
+        before = settled(); held = mp.evaluate(KEPT); mp.reload(); mp.wait_for_timeout(500); check("the saved yard is the same after a reload", mp.evaluate(KEPT) == held, (held[:300], mp.evaluate(KEPT)[:300])); after = settled(); check("map survives a reload", plain(after) == plain(before), (before, after))
         if shots:
             for nm, w, h, sch in (("map-dark", 1366, 768, "dark"), ("map-phone", 390, 844, "light"), ("map-wide", 1920, 1080, "light"), ("map-1024", 1024, 768, "light")):
                 mp.emulate_media(color_scheme=sch); mp.set_viewport_size({"width": w, "height": h}); mp.wait_for_timeout(200); mp.click("#fit"); mp.screenshot(path=str(shots / f"{nm}.png"), full_page=nm == "map-phone")
@@ -164,7 +172,7 @@ with sync_playwright() as p:
         mp.unroute("**/services.arcgis.com/**"); mp.route("**/services.arcgis.com/**", lambda r: r.abort()); mp.fill("#loc", "40.0, -90.0"); mp.click("#air")
         mp.wait_for_function("/outlined|draw your house/.test(document.getElementById('airMsg').textContent)", timeout=30000)
         check("OpenStreetMap steps in when that source fails", "1 building outlined" in mp.inner_text("#airMsg") and "OpenStreetMap" in mp.inner_text("#credit"), mp.inner_text("#credit"))
-        mp.set_input_files("#open", str(j)); mp.wait_for_function("/opened/.test(document.getElementById('saveMsg').textContent)"); check("saved file opens again", mp.inner_text("#list") == before)
+        mp.set_input_files("#open", str(j)); mp.wait_for_function("/opened/.test(document.getElementById('saveMsg').textContent)"); after = settled(); mp.wait_for_timeout(400); A = json.loads(held); B = json.loads(mp.evaluate(KEPT)); D = [(x.get("name"), k, x.get(k), y.get(k)) for x, y in zip(A, B) for k in {**x, **y} if x.get(k) != y.get(k)]; check("saved file opens again", plain(after) == plain(before) and len(A) == len(B) and not D, (len(A), len(B), D, before, after))
         bad = tmp / "bad.json"; bad.write_text(json.dumps({"app": "yard-map", "bg": {"src": "https://evil.example/x.png", "x": 0, "y": 0, "w": 1, "h": 1}, "objs": [{"type": "constructor"}, {"type": "bed", "pts": [[0, 0], [1, "x"], [2, 2]]}, {"type": "tree", "x": 1, "y": 1, "name": "<img src=x onerror=boom()>"}]}))
         mp.set_input_files("#open", str(bad)); mp.wait_for_timeout(400); check("hostile file is defanged", mp.locator("#map image").count() == 0 and mp.locator("#list li").count() == 1 and mp.locator("#list img").count() == 0)
         # a picture added over an existing map must line up by two corners

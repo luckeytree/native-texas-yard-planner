@@ -1,6 +1,6 @@
 """Bigger text and stronger contrast on every page, sharp plants left out, and the request for a school or church. python scripts/test_see.py [--shots DIR]"""
 import functools, http.server, json, os, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]).resolve() if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
@@ -38,6 +38,6 @@ with sync_playwright() as pw:
     p.evaluate("()=>document.querySelectorAll('#list [data-pick]')[0].click()"); p.wait_for_timeout(200); p.evaluate("()=>document.getElementById('mixMore').open=true"); p.check("#f-gentle"); p.wait_for_timeout(900); check("the choice stays checked and focused", p.is_checked("#f-gentle") and p.evaluate("document.activeElement.id") == "f-gentle")
     p.evaluate("()=>document.querySelectorAll('#list [data-pick]')[1].click()"); p.wait_for_timeout(200); check("another bed starts with it", p.is_checked("#f-gentle") and not p.is_checked("#f-safe")); p.uncheck("#f-gentle"); p.wait_for_timeout(900); p.reload(); p.wait_for_timeout(900)
     p.evaluate("()=>document.querySelectorAll('#list [data-pick]')[0].click()"); p.wait_for_timeout(200); check("each bed keeps its own answer after a reload", p.is_checked("#f-gentle"))
-    n = p.evaluate("()=>{const S=window.YardSuggest,L=window.YardPlants.LIST;const f=g=>L.filter(p=>S.fits(p,{gentle:g,place:null,inGround:false}).includes('thorny or sharp')).length;return [f(true),f(false),Object.keys(S.SHARP).filter(k=>!window.PlantData.some(p=>p.key===k))]}"); check("sharp plants are left out only when asked", n[0] >= 15 and n[1] == 0 and not n[2], n)
+    n = p.evaluate("()=>{const S=window.YardSuggest,L=window.YardPlants.LIST;const f=g=>L.filter(p=>S.fits(p,{gentle:g,place:null,inGround:false}).includes('thorny or sharp')).length;return [f(true),f(false),Object.keys(S.SHARP).filter(k=>!L.concat(window.PlantData).some(p=>p.key===k))]}"); check("sharp plants are left out only when asked", n[0] >= 15 and n[1] == 0 and not n[2], n)
     b.close()
 print("FAILED" if bad else "all good"); sys.exit(1 if bad else 0)

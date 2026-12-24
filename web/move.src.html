@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bring your yards along</title><meta name="robots" content="noindex">
+<style>
+/*TOKENS*/
+/*QUIZCSS*/
+.card { max-width: 640px; margin: 6vh auto; padding: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; } .card h1 { font-size: 28px; line-height: 1.2; margin: 0 0 12px; } .card p { margin: 0 0 14px; } .card .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; } @media (max-width: 700px) { .card { margin: 16px; padding: 20px; } }
+</style></head><body>
+<main class="card"><h1 id="t" tabindex="-1">Bring your yards along</h1><p id="p" role="status" aria-live="polite"></p><p id="q"></p><div class="row" id="b"></div></main>
+<script>
+// Saved yards belong to the web address they were made on. This page is on both addresses: the old one hands the yards over, and only to the new one.
+(function () {
+  'use strict';
+  var TO = '/*MOVETO*/', FROM = '/*MOVEDFROM*/', KEYS = ['yardMap', 'yardShelf', 'skySpots'], $ = function (i) { return document.getElementById(i); };
+  function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function count() { var m = read('yardMap'), S = read('yardShelf'); return (m && m.objs && (m.objs.length || m.bg || m.origin) ? 1 : 0) + (Array.isArray(S) ? S.length : 0); }
+  function yards(n) { return n + (n === 1 ? ' yard' : ' yards'); }
+  function button(text, go, main) { var b = document.createElement('button'); b.type = 'button'; b.className = 'btn' + (main ? ' primary' : ''); b.textContent = text; b.onclick = go; $('b').appendChild(b); return b; }
+  function link(text, href, main) { var a = document.createElement('a'); a.className = 'btn' + (main ? ' primary' : ''); a.textContent = text; a.href = href; $('b').appendChild(a); return a; }
+  if (TO) { // the old address
+    var n = count(), site = new URL(TO), spots = read('skySpots'), scans = Array.isArray(spots) ? spots.length : 0; $('t').textContent = 'We\'ve moved to ' + site.host;
+    if (!n && !scans) { $('p').textContent = 'You don\'t have any yards saved here, so there\'s nothing to bring.'; link('Go to the new site', TO, true); return; }
+    $('p').textContent = 'You have ' + (n ? yards(n) : scans + (scans === 1 ? ' sun scan' : ' sun scans')) + ' saved in this browser. The new site can\'t see ' + (n + (n ? 0 : scans) === 1 ? 'it' : 'them') + ' until you bring ' + (n + (n ? 0 : scans) === 1 ? 'it' : 'them') + ' over.';
+    $('q').textContent = 'Everything goes straight from this page to the new one, inside your browser. Your copy here stays too.';
+    var go = button('Bring everything to the new site', function () {
+      var w = window.open(TO + 'move.html', 'yards'), done = false; if (!w) { $('p').textContent = 'Your browser blocked the new page. Allow pop-ups for this site, then try again. Or save a file from the map and open it on the new site.'; return; }
+      $('p').textContent = 'Opening the new site. Keep this page open until it says it\'s done.'; go.disabled = true;
+      addEventListener('message', function on(e) {
+        if (e.origin !== site.origin || !e.data) return;
+        if (e.data.yard === 'ready') { var all = { yard: 'here' }; KEYS.forEach(function (k) { all[k] = read(k); }); e.source.postMessage(all, site.origin); }
+        if (e.data.yard === 'got') { done = true; removeEventListener('message', on); $('p').textContent = 'Done. Your saved work is on the new site now.'; $('q').textContent = 'Use the new site from here on. Changes you make on this one won\'t follow you.'; $('b').innerHTML = ''; link('Go to the new site', TO + 'yard-map.html', true); }
+      });
+      setTimeout(function () { if (!done) { $('p').textContent = 'That\'s taking longer than it should. Try again, or save a file from the map and open it on the new site.'; go.disabled = false; } }, 20000);
+    }, true); link('Open my yards here', 'yard-map.html').onclick = function () { try { sessionStorage.setItem('stayHere', '1'); } catch (e) { /* it asks again */ } }; return;
+  }
+  if (FROM && window.opener) { // the new address, opened by the old one
+    var from = new URL(FROM).origin; $('p').textContent = 'Waiting for the old site.';
+    addEventListener('message', function on(e) {
+      if (e.origin !== from || !e.data || e.data.yard !== 'here') return; removeEventListener('message', on);
+      var L = [e.data.yardMap].concat((Array.isArray(e.data.yardShelf) ? e.data.yardShelf : []).map(function (y) { return y && y.doc; })).filter(function (d) { return d && Array.isArray(d.objs) && (d.objs.length || d.bg || d.origin); });
+      try {
+        if (L.length) localStorage.setItem('yardIncoming', JSON.stringify({ yards: L }));
+        var S = Array.isArray(e.data.skySpots) ? e.data.skySpots : [], have = read('skySpots'); have = Array.isArray(have) ? have : []; var seen = {}; have.forEach(function (s) { seen[JSON.stringify(s)] = 1; }); S = S.filter(function (s) { return s && !seen[JSON.stringify(s)]; }); if (S.length) localStorage.setItem('skySpots', JSON.stringify(have.concat(S)));
+      } catch (x) { $('p').textContent = 'This browser is out of room, so your yards couldn\'t be saved here. They\'re still safe on the old site.'; return; }
+      e.source.postMessage({ yard: 'got' }, from); $('t').textContent = 'Your yards are here'; $('p').textContent = L.length ? yards(L.length) + ' came over.' : 'Your sun scans came over.'; link('Open the map', 'yard-map.html', true).focus();
+    });
+    window.opener.postMessage({ yard: 'ready' }, from); return;
+  }
+  $('p').textContent = 'There\'s nothing to bring over right now.'; link('Open the map', 'yard-map.html', true);
+})();
+</script></body></html>

@@ -1,7 +1,7 @@
 """A bed under a live oak, in a map with nothing looked up: what gets suggested, where it goes, and telling the app it is wrong about the light.
 Usage: python scripts/test_shade.py [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True

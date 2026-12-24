@@ -1,6 +1,6 @@
 """The "Which plant goes here?" quiz. python scripts/test_spot.py [--shots DIR]"""
 import functools, http.server, os, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[2]) if "--shots" in sys.argv else None; site = root / os.environ.get("YARD_SITE", "site")
 if shots: shots.mkdir(parents=True, exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):

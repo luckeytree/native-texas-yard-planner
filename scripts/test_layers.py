@@ -1,6 +1,6 @@
 """A selected bed under locked trees can still be reshaped and moved."""
 import json, pathlib, sys, tempfile
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; ok = True
 def check(n, g, d=""):
     global ok; ok = ok and bool(g); print(("PASS " if g else "FAIL ") + n + " : " + str(d))

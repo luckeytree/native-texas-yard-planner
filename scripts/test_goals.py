@@ -1,7 +1,7 @@
 """The opening question and each path: a new bed with its plan, changing an old bed, a new tree. Also the plan in print and after a reload.
 Usage: python scripts/test_goals.py [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True

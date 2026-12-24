@@ -3,7 +3,7 @@
 (function (g) {
   'use strict';
   var Y = g.YardMath, N = 64;
-  var ALL = g.PlantData, LIST = ALL.filter(function (p) { return !p.tree; }); // facts and sources live in plant-data.js. LIST can go in a bed; trees go on the map with the Tree tool.
+  var ALL = g.PlantData.concat(g.PlantStandins || []), LIST = ALL.filter(function (p) { return !p.tree; }); // facts and sources live in plant-data.js. LIST can go in a bed; trees go on the map with the Tree tool.
 
   // Kinds of tree. A kind whose key is also in plant-data.js has its own page. leaf and fall are leaf colors, bloom is [first month, last month, color],
   // fruit the same (it can run past December). early kinds flower on bare branches.
@@ -38,6 +38,9 @@
   ];
   ['texaspersimmon', 'arizonacypress', 'escarpmentoak'].forEach(function (k) { TREES.unshift(TREES.splice(TREES.findIndex(function (t) { return t.key === k; }), 1)[0]); }); // their names contain a more general one, so they're matched first
   var WALLS = { brick: '#a9674e', siding: '#d9d2c0', stucco: '#d8c7a8', stone: '#b9ab95' }; // starting colors
+  // General kinds for store trees we don't have pages for. The first two go ahead of anything their names contain.
+  TREES.unshift({ key: 'narrowtree', name: 'Tall narrow evergreen (Italian cypress, Thuja Green Giant)', green: true, leaf: '#3f6e4a', re: /italian cypress|arborvitae|thuja|skyrocket|spartan juniper|hollywood juniper/i }, { key: 'conifertree', name: 'Other cone tree (deodar cedar, spruce, Leyland cypress)', green: true, leaf: '#5a7f78', re: /deodar|atlas cedar|spruce|leyland/i });
+  TREES.push({ key: 'shadetree', name: 'Other shade tree (ash, maple, sycamore, ginkgo)', leaf: '#669a44', fall: '#d8a034', re: /\bash\b|maple|sycamore|ginkgo|zelkova|willow|poplar|plane tree/i }, { key: 'bloomtree', name: 'Other flowering tree (cherry, crabapple, tulip magnolia)', early: true, leaf: '#6a9a4c', fall: '#c87a3c', bloom: [2, 4, '#f4b4cc'], re: /cherry|crab ?apple|mimosa|golden ?rain/i }, { key: 'vitex', name: 'Vitex, or chaste tree', leaf: '#6f9470', fall: '#b0a458', bloom: [5, 9, '#8a78cc'], re: /vitex|chaste/i }, { key: 'hollytree', name: 'Other evergreen tree (holly, loquat, olive)', green: true, leaf: '#3f6e3c', fruit: [11, 2, '#c42a24'], re: /holly|loquat|\bolive|blueberry tree/i });
   function treeKind(o) { return TREES.find(function (t) { return t.key === o.kind; }) || (o.kind ? null : TREES.find(function (t) { return t.re.test(o.name); })) || null; }
   function get(k) { return LIST.find(function (p) { return p.key === k; }); } // a plant a bed can hold
   function any(k) { return ALL.find(function (p) { return p.key === k; }); } // that, or a tree
@@ -225,6 +228,9 @@
     wisteria: { G: ['#457c38', '#62994e', '#93c276'], n: 150, leaf: 'oval', f: 'chain', c: ['#7d68c4', '#a493e2', '#d6ccf6'], nf: 11 }, mustanggrape: { G: ['#3f7034', '#5a8d48', '#d3dccb'], n: 95, leaf: 'grape', f: 'bunch', c: ['#1c1428', '#3a2850', '#8872a4'], nf: 11 }
   };
   var MATS = { stemodia: 1, greggdalea: 1, frogfruit: 1, winecup: 1, horseherb: 1, buffalograss: 1, verbena: 1, primrose: 1, asianjasmine: 1, ponyfoot: 1, scarletpea: 1 }; // low plants that spread into a carpet, wider than they are tall
+  // Stand-ins bring their own drawings, or borrow another plant's
+  var TABLES = { SHRUB: SHRUB, SPIKY: SPIKY, WILD: WILD, TUFT: TUFT, VINE4: VINE4, MOUND: MOUND }, LIKE = {}, PALM = {}, BAMBOO = {};
+  (g.PlantStandins || []).forEach(function (p) { var t = p.art[0]; if (t === 'LIKE') LIKE[p.key] = p.art[1]; else if (t === 'PALM') PALM[p.key] = p.art[1]; else if (t === 'BAMBOO') BAMBOO[p.key] = 1; else TABLES[t][p.key] = p.art[1]; if (p.art[1].mat && p.key !== 'stsucculent') MATS[p.key] = 1; });
   function look(k, month) { // month 1 to 12, northern hemisphere
     var p = any(k), cold = month === 12 || month <= 2;
     if (p.tree) { var K = TREES.find(function (t) { return t.key === k; }), has = K.fruit && (K.fruit[0] <= K.fruit[1] ? month >= K.fruit[0] && month <= K.fruit[1] : month >= K.fruit[0] || month <= K.fruit[1]);
@@ -233,10 +239,11 @@
     if (p.annual && p.adapted) return (p.bloom[0] <= p.bloom[1] ? month >= p.bloom[0] && month <= p.bloom[1] : month >= p.bloom[0] || month <= p.bloom[1]) ? 'bloom' : 'gone'; // store annuals go in blooming and come out dead
     if (p.warm && (month > 10 || month < 4)) return 'gone'; // comes up in spring, dies with the cold
     if (p.annual) return month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : month > p.bloom[1] && month < 10 ? 'gone' : 'green';
-    if (SHRUB[k]) return (cold ? 'winter' : month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : 'green') + (month >= 9 && month <= 11 ? '-fall' : '');
+    if (SHRUB[k]) return (cold ? 'winter' : (p.bloom[0] <= p.bloom[1] ? month >= p.bloom[0] && month <= p.bloom[1] : month >= p.bloom[0] || month <= p.bloom[1]) ? 'bloom' : 'green') + (month >= 9 && month <= 11 ? '-fall' : '');
     if (WILD[k] && WILD[k].base && !p.annual) return month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : 'green'; // a green tuft or mat all winter
     if (k === 'lyreleaf' || k === 'groundsel') return month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : 'green';
     if (SPIKY[k] || CACTUS[k]) return month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : 'green';
+    if (PALM[k] || BAMBOO[k]) return 'green';
     if (p.key === 'palmetto') return month >= p.bloom[0] && month <= p.bloom[1] ? 'bloom' : 'green'; // a palm stays green
     if (p.vine && cold) return p.bare ? 'winter' : 'green';
     if (k === 'virginiacreeper' && month >= 10) return 'dry'; // red leaves in fall
@@ -264,7 +271,7 @@
     texaspersimmon: { rx: 22, ry: 23, cy: 27, w: 3, trunk: 2, stems: 5, bark: ['#a59d92', '#c4beb4', '#e2ddd4'], best: 'green-fruit' }
   };
   function mix(a, b, t) { var A = parseInt(a.slice(1), 16), B = parseInt(b.slice(1), 16), o = '#'; [16, 8, 0].forEach(function (s) { o += ('0' + Math.round((A >> s & 255) + ((B >> s & 255) - (A >> s & 255)) * t).toString(16)).slice(-2); }); return o; }
-  function draw(k, state, v, wall) { // wall: a vine spread over a fence, with no trellis. state can carry the season too, like 'green-fall'
+  function draw(k, state, v, wall) { k = LIKE[k] || k; // wall: a vine spread over a fence, with no trellis. state can carry the season too, like 'green-fall'
     var extra = (state.match(/-(bloom|fruit)$/) || [])[1]; state = state.replace(/-(bloom|fruit)$/, ''); var month = /-fall$/.test(state) ? 'fall' : ''; state = state.replace('-fall', '');
     var c = document.createElement('canvas'); c.width = c.height = N; var x = c.getContext('2d'), R = dice(v * 97 + k.length * 31 + 5), i;
     function P(a, b, col, w, h) { x.fillStyle = col; x.fillRect(Math.round(a), Math.round(b), w || 1, h || 1); }
@@ -623,6 +630,12 @@
       for (i = 0; i < (gg ? 64 : 92); i++) { spread = R() - 0.5; stem(32 + spread * (gg ? 24 : 30), 32 + spread * (gg ? 60 : 44), (gg ? 20 : 14) + Math.abs(spread) * (gg ? 40 : 20) + R() * 14, blade(G), gg ? 2 : 1.4); }
       if (state !== 'green') for (i = 0; i < (gg ? 8 : 14); i++) { var g7 = i - (gg ? 3.5 : 6.5); tx = 32 + g7 * (gg ? 6.4 : 3.1) + (R() - 0.5) * 3; ty = (gg ? 4 : 9) + Math.abs(g7) * (gg ? 2 : 0.9) + R() * 5; stem(32 + g7 * 2, tx, ty + 4, [G[1], G[1]], 1.6);
         if (gg) [-2, 0, 2].forEach(function (d) { for (var e = 0; e < 11; e++) P(tx + d * (1 - e / 14), ty + e, e < 6 ? any(['#d98a4a', '#c06f3a', '#f0b878']) : '#a8b06a', 1, 1); }); else { P(tx - 1, ty, '#8a6b3a', 2, 6); P(tx, ty + 1, '#c4a062', 1, 4); } }
+    } else if (PALM[k]) { // a trunk with a crown of arching fronds
+      var tall1 = PALM[k]; for (i = 0; i < tall1; i++) P(30 + (i % 4 < 2 ? 0 : 1), N - 3 - i, i % 3 ? '#8a6a48' : '#6a4e34', 4, 1); for (i = 0; i < tall1; i += 3) P(29 + i % 2, N - 3 - i, '#a88660', 2, 1);
+      G = ['#2f6236', '#4a8248', '#74a864', '#a8cc88']; for (i = 0; i < 15; i++) { var ap1 = 0.05 + i / 14 * 3.04, Lp = 27 + i % 3 * 2, dp = i % 2; for (var ep1 = 2; ep1 < Lp; ep1++) { var up1 = ep1 / Lp, xp = 32 + Math.cos(ap1) * ep1 * 1.02, yp = N - 4 - tall1 - Math.sin(ap1) * ep1 * 0.78 + up1 * up1 * 15; if (xp < 0 || xp > 63) continue; P(xp, yp, G[dp + 1], 1, 2); if (ep1 > 5 && ep1 % 2) { P(xp - 1, yp + 1, G[dp], 1, 4 * (1 - up1 * 0.6)); P(xp + 1, yp - 1, G[dp + 2], 1, 2); } } }
+    } else if (BAMBOO[k]) { // a clump of jointed canes with narrow leaves
+      G = ['#4a7a34', '#6a9c44', '#a0c868']; for (i = 0; i < 13; i++) { var xb = 32 + (i - 6) * 1.7, xt = 32 + (i - 6) * 4.2 + (R() - 0.5) * 3, tb = 3 + Math.abs(i - 6) * 2 + R() * 6; stem(xb, xt, tb, i % 2 ? ['#7a8c34', '#9aac48', '#a8ba58'] : ['#8e9c3c', '#b0be58', '#bccb6c'], 1.5, 2); }
+      for (i = 0; i < 190; i++) { var yb = 3 + Math.pow(R(), 0.8) * 46, wb = 27 - yb * 0.32, xl = 32 + (R() - 0.5) * 2 * wb; leaf(xl, yb, xl < 32 ? -1 : 1, 5 + R() * 3, R() < 0.5 ? [G[0], G[1]] : [G[1], G[2]]); }
     } else if (k === 'palmetto') { // fans of stiff leaves on short stalks
       G = ['#2f5a3c', '#4f7f5b', '#7aa883', '#a9cda8'];
       [[32, 27, 16, 0], [19, 32, 14, -0.45], [45, 32, 14, 0.45], [12, 45, 11, -0.95], [52, 45, 11, 0.95], [24, 45, 13, -0.3], [40, 46, 13, 0.3]].forEach(function (f, n7) { // back fans first, darker

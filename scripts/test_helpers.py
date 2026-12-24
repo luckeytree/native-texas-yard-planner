@@ -1,6 +1,6 @@
 """The two design helpers on a planted bed: flowers for an empty month, and tall plants moved to the back. python scripts/test_helpers.py [--shots DIR]"""
 import functools, http.server, json, os, pathlib, sys, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent
 shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]).resolve() if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)

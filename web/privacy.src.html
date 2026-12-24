@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your privacy</title>
+<meta name="description" content="What stays on your device, what goes to public services, and how to erase it.">
+<style>
+/*TOKENS*/
+/*QUIZCSS*/
+main { max-width: 1080px; margin: 0 auto; padding: 24px 28px 48px; } h1 { font-size: 36px; line-height: 1.12; margin: 0 0 12px; } h2 { font-size: 22px; line-height: 1.25; margin: 0; text-wrap: balance; } .first { font-size: 20px; line-height: 1.45; margin: 0 0 26px; } p { margin: 0 0 12px; } ul { margin: 0 0 12px; padding-left: 22px; } li { margin: 0 0 9px; }
+section { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 40px; padding: 24px 0 14px; border-top: 1px solid var(--border); }
+@media (max-width: 800px) { main { padding: 16px 16px 32px; } h1 { font-size: 30px; } section { grid-template-columns: minmax(0, 1fr); } }
+</style></head><body><main>
+<p class="nav"><a href="yard-map.html">Yard map</a><a href="plant.html">Plant list</a><a href="learn.html">Learn</a><button type="button" class="seeGo" data-see>Text and contrast</button></p>
+<h1>Your privacy</h1>
+<p class="first">Your saved yards stay on your device unless you share them. There are no accounts, no ads and no cookies, and we don't track who uses these pages.</p>
+<section><h2>What stays with you</h2><div><ul><li>Your yards, your photos and your sun scans are saved in this browser, on this device. We never get a copy.</li><li>The map also keeps a few earlier copies of each yard here, so you can go back if something goes wrong.</li><li>That also means we can't get them back for you. Clearing your browser's data erases your yards and the copies. On an iPhone or iPad, Safari can also clear them if you go about a week without opening the map. To keep your own file, use <strong>Save a file</strong> on the map.</li></ul></div></section>
+<section><h2>Where your address goes</h2><div><p>When you look up your yard, your browser asks these public services directly.</p>
+<!--TELL-->
+<p>Like any website, each one can see your internet address. They have their own privacy rules.</p></div></section>
+<section><h2>When you share a link</h2><div><p>The whole design is packed inside the link, so anyone who has the link can open it.</p><ul><li>It includes your shapes, your plants, the names you gave things and your general area, within about half a mile.</li><li>It leaves out your photo and your scans.</li><li>The shapes are true to size, so someone could match your house's outline to a public map. Send it to people you trust.</li></ul></div></section>
+<section><h2>The site itself</h2><div><p>GitHub hosts these pages. It sees the internet address of everyone who visits, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">says it keeps those for security</a>. We don't add any tracking of our own.</p></div></section>
+<section><h2>How to erase your yards</h2><div><p>This removes every yard, photo, scan and earlier copy saved in this browser. You can't undo it, so save a file first if you want a copy.</p><p id="has" role="status"></p><div id="ask"><button type="button" class="btn" id="wipe">Erase my yards from this device</button></div></div></section>
+</main><footer class="proj"><!--PROJECT--></footer>
+<!--KEEP-->
+<script>
+(function () {
+  'use strict';
+  var COPIES = window.YardCopies, kept = 0, KEYS = ['yardMap', 'yardShelf', 'skySpots', 'yardIncoming', 'yardTips', 'skyReaderPrefs'], $ = function (i) { return document.getElementById(i); };
+  function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function count() { var y = read('yardMap'), s = read('yardShelf'), c = read('skySpots'); return [(y && y.objs && y.objs.length ? 1 : 0) + (Array.isArray(s) ? s.length : 0), Array.isArray(c) ? c.length : 0]; }
+  function some(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
+  function show() { var n = count(), any = KEYS.some(function (k) { try { return localStorage.getItem(k) !== null; } catch (e) { return false; } }); $('has').textContent = n[0] || n[1] ? 'Saved here now: ' + some(n[0], 'yard') + ' and ' + some(n[1], 'sun scan') + '.' : kept ? 'Only earlier copies of your yards are saved here.' : 'No yards or scans are saved here.'; $('ask').hidden = !any && !kept; }
+  function look() { return COPIES.list().then(function (L) { kept = L.length; if ($('wipe')) show(); }); }
+  function start() { $('ask').innerHTML = '<button type="button" class="btn" id="wipe">Erase my yards from this device</button>'; $('wipe').onclick = sure; show(); }
+  function sure() {
+    var n = count(); $('ask').innerHTML = '<p><strong>' + (n[0] || n[1] ? 'Erase ' + [n[0] && some(n[0], 'yard'), n[1] && some(n[1], 'sun scan')].filter(Boolean).join(' and ') + ' for good?' : 'Erase what\'s saved here for good?') + '</strong></p><div style="display:flex;flex-wrap:wrap;gap:10px"><button type="button" class="btn" id="no">Keep them</button><button type="button" class="btn danger" id="yes">Yes, erase them</button></div>'; $('no').focus();
+    $('no').onclick = function () { start(); $('wipe').focus(); };
+    $('yes').onclick = async function () { this.disabled = true; var ok = await COPIES.wipe(); KEYS.forEach(function (k) { try { localStorage.removeItem(k); } catch (e) { /* nothing there */ } }); await look(); start(); $('has').textContent = ok ? 'Erased. If the map is open in another tab, close that tab too.' : 'Your yards and scans are erased. We couldn\'t check that the earlier copies are gone, so reload this page to see.'; $('has').tabIndex = -1; $('has').focus(); };
+  }
+  start(); look();
+})();
+</script></body></html>

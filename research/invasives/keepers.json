@@ -1,0 +1,180 @@
+[
+ {
+  "key": "horseherb",
+  "name": "Horseherb (straggler daisy)",
+  "sci": "Calyptocarpus vialis",
+  "ourKey": "horseherb",
+  "know": [
+   "Low mat with small toothed leaves in opposite pairs and rough, hairy stems {1} {2}.",
+   "Tiny yellow daisy flowers, spring to fall {1}."
+  ],
+  "tellFromWeeds": "Tiny yellow daisies plus paired, slightly triangular leaves. It can spread into lawns {1}.",
+  "season": "Spring to fall",
+  "careful": "",
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, calyptocarpus vialis",
+    "https://plants.ces.ncsu.edu/plants/calyptocarpus-vialis/"
+   ],
+   [
+    "USGS PlantID, horseherb",
+    "https://warcapps.usgs.gov/PlantID/Species/Details/3614"
+   ]
+  ]
+ },
+ {
+  "key": "frogfruit",
+  "name": "Frogfruit",
+  "sci": "Phyla nodiflora",
+  "ourKey": "frogfruit",
+  "know": [
+   "Flat creeping stems that root at the joints; small thick toothed leaves in opposite pairs {1}.",
+   "Small white-and-purple flowers around a short upright knob {1}."
+  ],
+  "tellFromWeeds": "The matchstick-head flower cluster, and leaves toothed mostly toward the tip {1} {2}.",
+  "season": "Late spring to fall",
+  "careful": "",
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, phyla nodiflora",
+    "https://plants.ces.ncsu.edu/plants/phyla-nodiflora/"
+   ],
+   [
+    "USGS PlantID, frogfruit",
+    "https://warcapps.usgs.gov/PlantID/Species/Details/4057"
+   ]
+  ]
+ },
+ {
+  "key": "pigeonberry",
+  "name": "Pigeonberry",
+  "sci": "Rivina humilis",
+  "ourKey": "pigeonberry",
+  "know": [
+   "Soft low plant for shade with oval to lance-shaped, wavy-edged leaves {1}.",
+   "Little pink-white flower spikes and shiny red berries at the same time {1}."
+  ],
+  "tellFromWeeds": "Flowers and red berries on the same plant; a herb, not a woody cane like nandina {1}.",
+  "season": "Summer to fall",
+  "careful": "Berries are toxic to people if eaten {1}.",
+  "src": [
+   [
+    "Dallas County Master Gardeners, pigeonberry",
+    "https://dallascountymastergardeners.org/rivina-humilis-pigeonberry/"
+   ]
+  ]
+ },
+ {
+  "key": "turkscap",
+  "name": "Turk's cap",
+  "sci": "Malvaviscus arboreus var. drummondii",
+  "ourKey": "turkscap",
+  "know": [
+   "Large heart-shaped, often 3-lobed leaves with broad teeth, velvety underneath {1}.",
+   "Red flowers that stay twisted shut with a long tongue sticking out {1} {2}."
+  ],
+  "tellFromWeeds": "Twisted red flower; velvety leaf underside. Seedling look: unsupported.",
+  "season": "Summer and fall",
+  "careful": "",
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, malvaviscus arboreus var drummondii",
+    "https://plants.ces.ncsu.edu/plants/malvaviscus-arboreus-var-drummondii/"
+   ],
+   [
+    "Henderson County Master Gardeners, Turk's cap",
+    "https://txmg.org/hendersonmg/plant-library/turks-cap-red/"
+   ]
+  ]
+ },
+ {
+  "key": "frostweed",
+  "name": "Frostweed",
+  "sci": "Verbesina virginica",
+  "ourKey": "frostweed",
+  "know": [
+   "Tall plant with thin leafy 'wings' running down the stem {1} {2}.",
+   "Alternate, hairy leaves; white flower clusters {1} {2}."
+  ],
+  "tellFromWeeds": "Run your fingers down the stem and feel for wings before pulling a tall 'weed'.",
+  "season": "Late summer and fall",
+  "careful": "",
+  "src": [
+   [
+    "Missouri Dept. of Conservation, white crownbeard",
+    "https://mdc.mo.gov/discover-nature/field-guide/white-crownbeard"
+   ],
+   [
+    "UT Austin, Vascular Plants of Williamson County, frostweed",
+    "https://w3.biosci.utexas.edu/prc/K12/pdf/Verbesina%20virginica"
+   ]
+  ]
+ },
+ {
+  "key": "wildonion",
+  "name": "Wild onion",
+  "sci": "Allium canadense",
+  "ourKey": "wildonion",
+  "know": [
+   "Grass-like flat leaves; strong onion smell when crushed {1}.",
+   "Round clusters of pink or white star flowers, sometimes with tiny bulbs {1}."
+  ],
+  "tellFromWeeds": "Smell it. Crow poison (false garlic) looks alike but does not smell of onion {2} {3}.",
+  "season": "Winter leaves, spring flowers (timing for Texas unsupported)",
+  "careful": "Do not eat anything from the yard on smell alone; crow poison's safety is unknown {2}.",
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, allium canadense",
+    "https://plants.ces.ncsu.edu/plants/allium-canadense/"
+   ],
+   [
+    "Missouri Dept. of Conservation, false garlic",
+    "https://mdc.mo.gov/discover-nature/field-guide/false-garlic"
+   ],
+   [
+    "University of Arizona Extension, crowpoison",
+    "https://yavapaiplants.extension.arizona.edu/nothoscordum-bivalve"
+   ]
+  ]
+ },
+ {
+  "key": "violets",
+  "name": "Violets",
+  "sci": "Viola sororia and relatives",
+  "ourKey": null,
+  "know": [
+   "Heart-shaped scalloped leaves from the base; 5-petal purple to white flowers in early spring {1}."
+  ],
+  "tellFromWeeds": "Heart-shaped leaves all coming from one crown, no upright stem.",
+  "season": "Early spring",
+  "careful": "Spreads freely; may become weedy {1}. Which violet species are native in Texas: unsupported.",
+  "src": [
+   [
+    "NC State Extension Plant Toolbox, viola sororia",
+    "https://plants.ces.ncsu.edu/plants/viola-sororia/"
+   ]
+  ]
+ },
+ {
+  "key": "wildpetunia",
+  "name": "Wild petunia",
+  "sci": "Ruellia species",
+  "ourKey": "wildpetunia",
+  "know": [
+   "Low native with lavender trumpet flowers; some have them in a loose spray on top {1}."
+  ],
+  "tellFromWeeds": "No long willow-like leaves, unlike Mexican petunia {2}.",
+  "season": "Spring to fall",
+  "careful": "Can self-seed around {1}.",
+  "src": [
+   [
+    "Jim Conrad, backyardnature.net, Ruellia nudiflora",
+    "https://www.backyardnature.net/n/h/ruellia5.htm"
+   ],
+   [
+    "NC State Extension Plant Toolbox, ruellia simplex",
+    "https://plants.ces.ncsu.edu/plants/ruellia-simplex/"
+   ]
+  ]
+ }
+]

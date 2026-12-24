@@ -1,6 +1,6 @@
 """Replace some lawn: the path from the first screen, the seed amounts, the dates, the printout and the 3D view. Run from the project root."""
 import sys, json, threading, functools, http.server, pathlib
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 class H(http.server.SimpleHTTPRequestHandler):

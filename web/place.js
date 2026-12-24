@@ -176,7 +176,7 @@
   // One sentence naming the plants known to be toxic if eaten. Silence about the rest isn't a promise that they're safe.
   function toxic(L) {
     var T = L.filter(function (p) { return p.tox; }); if (!T.length) return '';
-    return 'Toxic if eaten: ' + T.map(function (p) { return p.name + ' (' + (p.tox === 'both' ? 'people and pets' : p.toxWho || (p.tox === 'livestock' ? 'livestock, pets unknown' : p.tox)) + ')'; }).join(', ') + '.';
+    return 'Toxic if eaten: ' + T.map(function (p) { return p.name + ' (' + (p.tox === 'both' ? 'people and pets' : p.toxWho || (p.tox === 'livestock' ? 'livestock, pets unknown' : p.tox)) + ')'; }).join(', ') + '.' + (T.some(function (p) { return p.standin; }) ? ' For most stand-ins we only checked dogs and cats, so keep children from eating them too.' : '');
   }
   function soilHere(place) { return place && (place.mySoil || place.soil && place.soil.kind) || ''; }
   // Reasons this plant could struggle here. inGround is false for pots and raised beds, which get their own soil.

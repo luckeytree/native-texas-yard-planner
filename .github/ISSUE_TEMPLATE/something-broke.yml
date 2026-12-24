@@ -1,0 +1,11 @@
+name: Something broke
+description: A page stopped working or did something strange
+labels: [bug]
+body:
+  - type: textarea
+    id: doing
+    attributes: { label: "What were you doing when it happened?", placeholder: "I was dragging a tree" }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: "Details from the page", description: "If the page showed a message, choose Report this problem, then copy the details here. Please leave out your address. Anyone can read this." }

@@ -1,7 +1,7 @@
 """Vines on fences: place, cover, slide, remove, undo, reload, bend the fence, share, print and see them in View.
 Usage: python scripts/test_vines.py [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True
@@ -22,7 +22,7 @@ with sync_playwright() as p:
     F = lambda: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs.find(o => o.type === 'fence')"))[1]
     onit = lambda f: all(g.evaluate("([o, q]) => YardPlants.cling(o, [q.x, q.y]).d < .01", [f, q]) for q in f.get("own", []))
     check("only vines load onto a fence", "own" not in F(), F().get("own"))
-    g.click("#list button[data-pick]:has-text('Back fence')"); g.wait_for_timeout(200); check("the fence offers every vine", g.locator("[data-vine]").count() == g.evaluate("PlantData.filter(p => p.vine && !p.adapted).length") >= 5)
+    g.click("#list button[data-pick]:has-text('Back fence')"); g.wait_for_timeout(200); check("the fence offers every vine", g.locator("[data-vine]").count() == g.evaluate("YardPlants.LIST.filter(p => p.vine).length") >= 5)
     m = g.locator("#map").bounding_box(); S = g.evaluate("(() => { const b = document.querySelector('#map g polyline').getBoundingClientRect(); return [b.x, b.y, b.width, b.height]; })()"); X = lambda t: (S[0] + S[2] * t, S[1] + S[3] - 9)
     g.click("[data-vine=crossvine]"); g.mouse.click(X(.5)[0], X(.5)[1] - 150); check("a click off the fence explains itself", "own" not in F() and "fence itself" in g.inner_text("#tip"), g.inner_text("#tip"))
     g.mouse.click(*X(.3)); g.mouse.click(*X(.7)); f = F(); check("vines land on the fence", len(f["own"]) == 2 and onit(f), f["own"]); g.click("#f-done"); snap("placed")

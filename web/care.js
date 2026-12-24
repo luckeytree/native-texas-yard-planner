@@ -27,6 +27,7 @@
   var FRUIT = { peach: 1, plum: 1, apple: 1, fig: 1, blackberry: 1, dewberry: 1 }, NOCUT = { redyucca: 1, paleyucca: 1, arkansasyucca: 1, palmetto: 1, twistleafyucca: 1, texassotol: 1, sacahuista: 1, centuryplant: 1, candelilla: 1, leatherstem: 1, pricklypear: 1, claretcup: 1, lacecactus: 1, spicelily: 1, maidenhair: 1 };
   // Which kind of care a plant gets
   function kind(p) {
+    if (p.standin) return 'standin'; // a whole group at once, so only the jobs every plant shares
     if (OAK.test(p.key)) return 'oak'; if (FRUIT[p.key]) return 'fruit'; if (p.tree) return SPRINGTREE[p.key] ? 'springtree' : 'tree'; if (SEDGE[p.key]) return 'sedge'; if (TURF[p.key]) return 'turf';
     if (p.grass) return 'grass'; if (p.annual) return p.adapted ? 'potcolor' : p.warm ? 'summerseed' : 'seed'; if (NOCUT[p.key]) return 'nocut'; if (p.key === 'frogfruit') return 'frog'; if (p.key === 'horseherb') return 'horse';
     if (p.vine) return p.bloom[0] <= 5 && p.bloom[1] <= 6 ? 'springshrub' : 'vine';

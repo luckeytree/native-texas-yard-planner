@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What's already growing here?</title>
+<meta name="description" content="Photos of plants you may find in a Texas yard: which to leave alone, which to take out, and which natives to keep.">
+<style>
+/*TOKENS*/
+/*QUIZCSS*/
+main { max-width: 1080px; margin: 0 auto; padding: 24px 28px 48px; } h1 { font-size: 36px; line-height: 1.12; margin: 0 0 12px; } h2 { font-size: 24px; line-height: 1.25; margin: 0; text-wrap: balance; } h3 { font-size: 18px; line-height: 1.3; margin: 0 0 6px; } p { margin: 0 0 12px; max-width: none; } ul { margin: 0 0 12px; padding-left: 22px; } li { margin: 0 0 9px; } .first { font-size: 20px; line-height: 1.45; margin: 0 0 18px; } sup { font-size: 12px; line-height: 0; white-space: nowrap; } sup a { text-decoration: none; padding: 9px 6px; margin: 0 -4px; }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; } .pick .btn { min-height: 44px; padding: 7px 16px; } .pick .btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.part { padding: 26px 0 0; margin: 18px 0 0; border-top: 1px solid var(--border); } .part > p { margin: 6px 0 16px; }
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 16px; } .grid li { margin: 0; } .grid a { color: inherit; text-decoration: none; display: block; line-height: 1.3; } .grid strong { display: block; margin-top: 7px; font-size: 17px; } .grid a:hover strong { text-decoration: underline; } .grid small { font-size: 15px; color: var(--muted); } .grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0 0 22px; } .two img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.verdict { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 14px; padding: 7px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-weight: 600; } .verdict svg { width: 18px; height: 18px; flex: none; } .sci { color: var(--muted); margin: -6px 0 12px; font-style: italic; }
+.sec { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 40px; padding: 24px 0 12px; border-top: 1px solid var(--border); } .twin { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; margin: 0 0 16px; align-items: start; } .twin img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; } .twin.bare { grid-template-columns: minmax(0, 1fr); } .twin p { margin: 0; }
+.src { font-size: 15px; padding-left: 26px; overflow-wrap: anywhere; } .small { font-size: 15px; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } } @media (max-width: 760px) { main { padding: 16px 16px 32px; } h1 { font-size: 30px; } .sec { grid-template-columns: minmax(0, 1fr); } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; } .two { gap: 8px; } .twin { grid-template-columns: 110px minmax(0, 1fr); } }
+</style></head><body><main id="main"></main><footer class="proj"><!--PROJECT--></footer>
+<!--DATA-->
+<script>
+(function () {
+  'use strict';
+  var L = window.YardWeeds, K = window.YardKeep, D = window.PlantData, M = document.getElementById('main'), key = new URLSearchParams(location.search).get('p'), p = L.find(function (x) { return x.key === key; });
+  var NAV = '<p class="nav"><a href="yard-map.html">Yard map</a>' + (p ? '<a href="growing.html">All of these plants</a>' : '<a href="plant.html">Plant list</a>') + '<a href="learn.html">Learn</a><button type="button" class="seeGo" data-see>Text and contrast</button></p>';
+  var ASK = 'https://agrilifeextension.tamu.edu/county-offices/', SAFE = [
+    ['Not sure what it is?', 'Don\'t pull it yet. Ask your <a href="' + ASK + '">county Extension office</a>, or post a photo on <a href="https://www.inaturalist.org/">iNaturalist</a>, where people help name it.'],
+    ['Digging?', 'Call 811 first, at least two business days ahead. It\'s free, and they mark the buried lines. <a href="https://rrc.texas.gov/news/081120-811-day">Railroad Commission of Texas</a>'],
+    ['Cutting a tree or a big shrub?', 'Look for birds first. Nests with eggs or chicks are protected. <a href="https://www.sugarlandtx.gov/2387/Migratory-Birds">City of Sugar Land</a>'],
+    ['Throwing it out?', 'Bag the seeds, berries and roots for the trash. Don\'t compost them. <a href="https://extension.psu.edu/how-to-properly-dispose-of-invasive-plant-species">Penn State Extension</a>'],
+    ['Thinking about weed killer?', 'Read the whole label, and ask your county Extension office what\'s right for that plant and spot.']];
+  function plant(k) { return D.find(function (x) { return x.key === k; }); }
+  function refs(t) { return t.replace(/ ?\{([\d,]+)\}/g, function (_, n) { return '<sup>' + n.split(',').map(function (i) { return '<a href="#s' + i + '" aria-label="Source ' + i + '">' + i + '</a>'; }).join(', ') + '</sup>'; }); }
+  function sec(h, b) { return b ? '<section class="sec"><h2>' + h + '</h2><div>' + b + '</div></section>' : ''; }
+  function list(A) { return '<ul>' + A.map(function (t) { return '<li>' + refs(t) + '</li>'; }).join('') + '</ul>'; }
+  function card(href, img, name, sub) { return '<li><a href="' + href + '"><img loading="lazy" alt="" src="' + img + '"><strong>' + name + '</strong>' + (sub ? '<small>' + sub + '</small>' : '') + '</a></li>'; }
+  function mine(k) { var x = plant(k); return card('plant.html?p=' + k, 'plants/' + k + '-1.jpg', x.name, x.needs || ''); }
+  var before = '<ul>' + (p && p.group === 'leave' ? [[SAFE[0][0], SAFE[0][1].replace('Don\'t pull it yet.', 'Don\'t touch it.')]] : SAFE).map(function (s) { return '<li><strong>' + s[0] + '</strong> ' + s[1] + '</li>'; }).join('') + '</ul>';
+  var WARN = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.5l8 14.5H1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 7v4M9 13v1.2" stroke="currentColor" stroke-width="2"/></svg>';
+  if (p) {
+    document.title = p.name + ': how to know it';
+    M.innerHTML = NAV + '<h1>' + p.name + '</h1><p class="sci">' + p.sci + '</p><p class="verdict">' + (p.group === 'leave' ? WARN : '') + (p.key === 'poisonivy' ? 'Don\'t touch it with bare skin' : p.group === 'leave' ? 'Don\'t touch it' : p.key === 'chinesepistache' ? 'Pull the seedlings' : 'Worth taking out') + '</p>' +
+      '<div class="two">' + p.alt.map(function (a, i) { return '<img src="weeds/' + p.key + '-' + (i + 1) + '.jpg" alt="' + a + '">'; }).join('') + '</div>' +
+      sec('How to know it', list(p.know) + '<p><strong>Easiest to spot:</strong> ' + p.when + '</p>') +
+      sec('What people mix it up with', p.twins.map(function (t) { var x = t[0] && plant(t[0]); return '<div class="twin' + (x ? '' : ' bare') + '">' + (x ? '<img loading="lazy" alt="" src="plants/' + t[0] + '-1.jpg">' : '') + '<div><h3>' + (x ? '<a href="plant.html?p=' + t[0] + '">' + t[1] + '</a>, a native to keep' : t[1]) + '</h3><p>' + refs(t[2]) + '</p></div></div>'; }).join('')) +
+      sec('What to do', list(p.do) + '<p><strong>Does it come back?</strong> ' + refs(p.back) + '</p>') +
+      sec('Good to know', '<p>' + refs(p.care) + '</p>' + (p.law ? '<p>' + refs(p.law) + '</p>' : '')) +
+      sec('Before you start', before) +
+      sec('Natives to plant there instead', p.swaps.length ? '<ul class="grid">' + p.swaps.slice(0, 4).map(mine).join('') + '</ul>' : '') +
+      sec('Sources', '<ol class="src">' + p.src.map(function (s, i) { return '<li id="s' + (i + 1) + '"><a href="' + s[1] + '">' + s[0] + '</a></li>'; }).join('') + '</ol><p class="small">Photos: ' + p.photos.map(function (f, i) { return '<a href="' + f[3] + '">' + f[0] + '</a> (<a href="' + f[2] + '">' + f[1] + '</a>)'; }).join(', ') + ', from iNaturalist, cropped. We put these facts together with AI help, and no botanist has checked them yet.</p>');
+    return;
+  }
+  var KINDS = [['', 'All'], ['tree', 'Trees'], ['shrub', 'Shrubs'], ['vine', 'Vines'], ['grass', 'Grasses'], ['flower', 'Flowers and groundcovers']];
+  M.innerHTML = NAV + '<h1>What\'s already growing here?</h1><p class="first">Before you plant, see what you have. Some of it may be worth keeping, and some of it will crowd out whatever you add.</p>' +
+    '<div class="pick" role="group" aria-label="Kind of plant">' + KINDS.map(function (k, i) { return '<button type="button" class="btn" data-kind="' + k[0] + '" aria-pressed="' + !i + '">' + k[1] + '</button>'; }).join('') + '</div><p class="small" id="say" role="status"></p>' +
+    [['leave', 'Don\'t touch these', 'These can hurt you. Learn them first, and keep children and pets away. The line under each name says when it\'s easiest to spot.'], ['out', 'Worth taking out', 'These spread where they aren\'t wanted. Open one to see how to know it, and which natives look like it.'], ['keep', 'Worth keeping', 'These natives come up by themselves, and they often get pulled as weeds.']].map(function (g) { return '<section class="part" id="' + g[0] + '" data-part><h2>' + g[1] + '</h2><p>' + g[2] + '</p><ul class="grid"></ul></section>'; }).join('') +
+    '<section class="part"><h2>Before you pull anything</h2><p></p>' + before + '</section>' +
+    '<section class="part"><h2>About this list</h2><p></p><p>These are plants that Texas A&amp;M Forest Service, TexasInvasives.org, the City of Austin or a garden expert calls invasive or weedy, plus three that are dangerous to touch. It isn\'t every weed in Texas. We put it together with AI help, and no botanist has checked it yet.</p><p class="small">This plant list is only a recommendation and has no legal effect in the State of Texas. It is lawful to sell, distribute, import, or possess a plant on this list unless the Texas Department of Agriculture labels the plant as noxious or invasive on the department\'s plant list.</p></section>';
+  function show(k) {
+    var n = 0; [].forEach.call(M.querySelectorAll('[data-kind]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.kind === k)); });
+    function fits(x) { return !k || x === k || k === 'flower' && x === 'groundcover'; }
+    ['leave', 'out', 'keep'].forEach(function (g) {
+      var A = g === 'keep' ? Object.keys(K).filter(function (q) { return fits(plant(q).kind === 'shrub' ? 'shrub' : 'flower'); }).map(function (q) { return card('plant.html?p=' + q, 'plants/' + q + '-1.jpg', plant(q).name, K[q]); }) : L.filter(function (x) { return x.group === g && fits(x.kind); }).map(function (x) { return card('growing.html?p=' + x.key, 'weeds/' + x.key + '-1.jpg', x.name, x.when.replace(/\.$/, '')); });
+      n += A.length; var s = document.getElementById(g); s.hidden = !A.length; s.querySelector('.grid').innerHTML = A.join('');
+    });
+    document.getElementById('say').textContent = k ? 'Showing ' + n + '.' : '';
+  }
+  M.addEventListener('click', function (e) { var b = e.target.closest('[data-kind]'); if (b) show(b.dataset.kind); }); show('');
+  if (location.hash) { var at = document.getElementById(location.hash.slice(1)); if (at) at.scrollIntoView(); }
+})();
+</script></body></html>

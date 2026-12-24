@@ -1,7 +1,7 @@
 """Planting in pots with no yard: the questions, the finished pots, changing one, the printout, a phone, and pots beside a mapped yard.
 Usage: python scripts/test_pots.py [--shots DIR]"""
 import re, functools, http.server, json, pathlib, sys, tempfile, threading
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None
 if shots: shots.mkdir(parents=True, exist_ok=True)
 ok = True

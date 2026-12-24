@@ -1,8 +1,10 @@
 {
-  "_": "The names and addresses the site shows. Change them here, then run scripts/build_site.py. Leave site or source empty until there is one.",
+  "_": "The names and addresses the site shows. Change them here, then run scripts/build_site.py. Leave site or source empty until there is one. When the site changes address: on the old copy set moveTo to the new address, on the new copy set movedFrom to the old one, each ending in a slash. Visitors can then bring their saved yards along (web/move.src.html).",
   "project": "Native Texas Yard Planner",
   "map": "Yard Bed Map",
   "scanner": "Sky Sun Reader",
   "site": "https://luckeytree.github.io/sky-sun-reader/",
+  "moveTo": "",
+  "movedFrom": "",
   "source": "https://github.com/luckeytree/native-texas-yard-planner"
 }
