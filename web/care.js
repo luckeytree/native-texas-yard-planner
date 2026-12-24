@@ -1,5 +1,5 @@
 // What to do through the year for the plants in a plan, how to water while they settle in, where to buy, and what an HOA wants to see.
-// Pure rules, no page access. Evidence: research/facts/care.json and buy.json. Months are for North Texas.
+// Pure rules, no page access. Evidence: research/facts/care.json and buy.json. Months are for North Texas. Spring cleanup moves with the usual last freeze.
 (function (g) {
   'use strict';
   var SRC = {
@@ -21,10 +21,10 @@
     basics: ['North Texas water utilities, landscape basics (PDF)', 'https://waterisawesome.com/wp-content/uploads/2025/06/Landscape-Basics_Guide-to-Gardening-in-North-Texas.pdf']
   };
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  var OAK = /^(liveoak|shumard|buroak|chinquapin|postoak|texasredoak|oak)$/, SEDGE = { sedge: 1, emorysedge: 1, creeksedge: 1 }, TURF = { buffalograss: 1 };
+  var OAK = /^(liveoak|escarpmentoak|shumard|buroak|chinquapin|postoak|texasredoak|oak)$/, SEDGE = { sedge: 1, texassedge: 1, whitetopsedge: 1, emorysedge: 1, creeksedge: 1 }, TURF = { buffalograss: 1 };
   // Trees whose flowers come early, so a winter trim would cut them off. In the plant facts, a tree's months can mean fall color or fruit.
-  var SPRINGTREE = { redbud: 1, mexplum: 1, blackhaw: 1, evesnecklace: 1, mexbuckeye: 1, mountainlaurel: 1, redbuckeye: 1, cherrylaurel: 1, pear: 1 };
-  var FRUIT = { peach: 1, plum: 1, apple: 1, fig: 1, blackberry: 1, dewberry: 1 }, NOCUT = { redyucca: 1, paleyucca: 1, arkansasyucca: 1, palmetto: 1 };
+  var SPRINGTREE = { redbud: 1, mexplum: 1, blackhaw: 1, evesnecklace: 1, mexbuckeye: 1, mountainlaurel: 1, redbuckeye: 1, cherrylaurel: 1, pear: 1, dogwood: 1, magnolia: 1, huisache: 1 };
+  var FRUIT = { peach: 1, plum: 1, apple: 1, fig: 1, blackberry: 1, dewberry: 1 }, NOCUT = { redyucca: 1, paleyucca: 1, arkansasyucca: 1, palmetto: 1, twistleafyucca: 1, texassotol: 1, sacahuista: 1, centuryplant: 1, candelilla: 1, leatherstem: 1, pricklypear: 1, claretcup: 1, lacecactus: 1, spicelily: 1, maidenhair: 1 };
   // Which kind of care a plant gets
   function kind(p) {
     if (OAK.test(p.key)) return 'oak'; if (FRUIT[p.key]) return 'fruit'; if (p.tree) return SPRINGTREE[p.key] ? 'springtree' : 'tree'; if (SEDGE[p.key]) return 'sedge'; if (TURF[p.key]) return 'turf';
@@ -39,11 +39,11 @@
     { m: [1, 2], k: ['tree'], t: 'Prune, if a branch needs to go', d: 'Shade trees are easiest to prune while they\'re bare. Young ones rarely need much.', s: ['prune'] },
     { m: [1], k: ['oak'], t: 'Prune oaks now, if you must', d: 'Finish before February. From February through June, a fresh cut can spread oak wilt, a disease that can kill the tree. Paint every cut right away, in any month.', s: ['oak'] },
     { m: [2, 3, 4, 5, 6], k: ['oak'], t: 'Don\'t prune oaks', d: 'Oak wilt spreads through fresh cuts from February through June. If a branch breaks, paint the wound right away.', s: ['oak'], quiet: true },
-    { m: [2], k: ['grass'], t: 'Cut grasses back before they wake up', d: 'If they look untidy, cut them to 6 or 8 inches before new green shows. The plant doesn\'t need it.', s: ['grass'], not: ['oats'] },
-    { m: [2], only: ['oats'], t: 'Cut back the sea oats', d: 'Cut them to about 4 inches. They drop a lot of seed, so do it sooner if you don\'t want more.', s: ['oats'] },
-    { m: [2], k: ['frog'], t: 'Cut frogfruit to 3 inches', d: 'It turns brown in winter and comes back from low stems.', s: ['frog'] },
-    { m: [3], k: ['flower'], t: 'Cut old stems, and leave some stubble', d: 'Cut last year\'s dead stems to between 8 and 24 inches. Native bees nest inside, and new leaves soon hide them.', s: ['stems', 'start'] },
-    { m: [3], k: [''], t: 'Top up the mulch', d: 'Bring it back to 2 or 3 inches, and keep it off stems and trunks. Leave some bare soil where you want flowers to reseed.', s: ['trees', 'basics'] },
+    { m: [2], f: 1, k: ['grass'], t: 'Cut grasses back before they wake up', d: 'If they look untidy, cut them to 6 or 8 inches before new green shows. The plant doesn\'t need it.', s: ['grass'], not: ['oats'] },
+    { m: [2], f: 1, only: ['oats'], t: 'Cut back the sea oats', d: 'Cut them to about 4 inches. They drop a lot of seed, so do it sooner if you don\'t want more.', s: ['oats'] },
+    { m: [2], f: 1, k: ['frog'], t: 'Cut frogfruit to 3 inches', d: 'It turns brown in winter and comes back from low stems.', s: ['frog'] },
+    { m: [3], f: 1, k: ['flower'], t: 'Cut old stems, and leave some stubble', d: 'Cut last year\'s dead stems to between 8 and 24 inches. Native bees nest inside, and new leaves soon hide them.', s: ['stems', 'start'] },
+    { m: [3], f: 1, k: [''], t: 'Top up the mulch', d: 'Bring it back to 2 or 3 inches, and keep it off stems and trunks. Leave some bare soil where you want flowers to reseed.', s: ['trees', 'basics'] },
     { m: [3, 4, 5, 9, 10], k: [''], t: 'Pull weeds while they\'re small', d: 'A few minutes a week now saves hours later. Check your plants\' photos first, since seedlings look alike.', s: [], own: true, quiet: true },
     { m: [6], k: ['springshrub', 'springtree'], t: 'Trim spring bloomers now that they\'re done', d: 'A light trim is plenty. If you wait until fall or winter, you\'ll cut off next year\'s flowers.', s: ['prune'] },
     { m: [6, 7], k: ['seed'], t: 'Let the flowers drop their seed', d: 'Wait until the seed heads are dry and empty before you cut or pull them. That\'s next spring\'s flowers.', s: ['seed'] },
@@ -60,12 +60,14 @@
     { m: [4, 10], k: ['potcolor'], t: 'Swap out seasonal color', d: 'These last one season. A native perennial in the same spot can come back each year.', s: [], own: true }
   ];
   // calendar: twelve months, each with the jobs these plants need and which plants they're for
-  function calendar(plants) {
+  // weather.last is the usual last freeze in days after July 1. North Texas is around the first half of March, or 245 to 260. Our own estimate, a month at a time.
+  function shift(weather) { var d = weather && weather.last; return d == null ? 0 : d < 230 ? -1 : d > 305 ? 2 : d > 275 ? 1 : 0; }
+  function calendar(plants, by) {
     var K = plants.map(function (p) { return { p: p, k: kind(p) }; });
     return MONTHS.map(function (name, i) {
-      var L = []; JOBS.forEach(function (j) { if (j.m.indexOf(i + 1) < 0) return;
+      var L = []; JOBS.forEach(function (j) { var M = j.f && by ? j.m.map(function (n) { return n + by; }) : j.m; if (M.indexOf(i + 1) < 0) return;
         var who = K.filter(function (q) { return j.only ? j.only.indexOf(q.p.key) >= 0 : (j.k[0] === '' || j.k.indexOf(q.k) >= 0) && !(j.not && j.not.indexOf(q.p.key) >= 0); }).map(function (q) { return q.p; });
-        if (who.length) L.push({ title: j.t, text: j.d, who: j.k && j.k[0] === '' ? [] : who, quiet: !!j.quiet, src: j.s, first: j.m[0] === i + 1 || j.m.indexOf(i === 0 ? 12 : i) < 0 }); });
+        if (who.length) L.push({ title: j.t, text: j.d, who: j.k && j.k[0] === '' ? [] : who, quiet: !!j.quiet, src: j.s, first: M[0] === i + 1 || M.indexOf(i === 0 ? 12 : i) < 0 }); });
       return { m: i + 1, name: name, jobs: L };
     });
   }
@@ -102,5 +104,10 @@
     steps: ['Read your HOA\'s landscaping rules first, and follow its steps for sending a request.', 'Send this plan before you start. Work done without approval may have to come out.', 'Add a photo or two of a yard you like that has these plants.', 'Include your city\'s water-wise planting guide, if it has one.'],
     src: [['Native Plant Society of Texas, working with your HOA', 'https://www.npsot.org/posts/tips-for-working-with-your-hoa/'], ['Save Tarrant Water, HOA guide', 'https://savetarrantwater.com/hoaguide/'], ['Texas Property Code 202.007', 'https://texas.public.law/statutes/tex._prop._code_section_202.007']]
   };
-  g.YardCare = { SRC: SRC, MONTHS: MONTHS, JOBS: JOBS, kind: kind, calendar: calendar, firstYear: firstYear, sources: sources, buy: buy, ASK: ASK, HOA: HOA };
+  // the same request, for a school, church or other shared place
+  var GROUP = {
+    steps: ['Ask who owns the land and who mows it. You may need a yes from both.', 'Get a name for each week of the first summer, when new plants need water and schools are out.', 'Ask where the sprinkler lines run, and call 811 at least two business days before you dig.', 'Keep plants off the paths. A wheelchair route needs a clear width of at least 36 inches.'],
+    src: [['National Wildlife Federation, gardens at school', 'https://www.nwf.org/schoolyard'], ['U.S. Access Board, walking surfaces', 'https://www.access-board.gov/ada/chapter/ch04/']]
+  };
+  g.YardCare = { SRC: SRC, MONTHS: MONTHS, JOBS: JOBS, kind: kind, calendar: calendar, shift: shift, firstYear: firstYear, sources: sources, buy: buy, ASK: ASK, HOA: HOA, GROUP: GROUP };
 })(typeof window !== 'undefined' ? window : globalThis);

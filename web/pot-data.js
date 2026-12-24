@@ -72,7 +72,20 @@ window.PotData = {
  lizardtail: {"fit": "yes", "src": ["Native Plant Society of Texas", "https://www.npsot.org/posts/native-plant/saururus-cernuus/"]},
  feathergrass: {"fit": "yes", "src": ["Native Plant Society of Texas", "https://www.npsot.org/posts/native-plant/nassella-tenuissima/"]},
  yellowpassion: {"fit": "yes", "src": ["Native Plant Society of Texas", "https://www.npsot.org/posts/native-plant/passiflora-lutea/"]},
- jessamine: {"fit": "yes", "src": ["Clemson Cooperative Extension", "https://hgic.clemson.edu/factsheet/carolina-jessamine/"]}
+ jessamine: {"fit": "yes", "src": ["Clemson Cooperative Extension", "https://hgic.clemson.edu/factsheet/carolina-jessamine/"]},
+ esperanza: {"fit": "yes", "src": ["Henderson County Master Gardeners", "https://txmg.org/hendersonmg/plant-library/esperanza/"]},
+ barbadoscherry: {"fit": "yes", "src": ["University of Florida IFAS (PDF)", "https://edis.ifas.ufl.edu/publication/FP390/pdf"]},
+ texassotol: {"fit": "yes", "src": ["Buchanan's Native Plants (Texas)", "https://buchanansplants.com/plant-library/texas-native-perennials/texas-sotol/"]},
+ sacahuista: {"fit": "yes", "src": ["Arizona-Sonora Desert Museum (PDF)", "https://desertmuseum.org/visit/sheets/Noltex.pdf"]},
+ candelilla: {"fit": "yes", "src": ["Arizona Municipal Water Users Association", "https://www.amwua.org/plant/candelilla"]},
+ leatherstem: {"fit": "yes", "src": ["University of Arizona Campus Arboretum", "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=983"]},
+ pricklypear: {"fit": "yes", "src": ["Grayson County Master Gardeners", "https://txmg.org/grayson/spineless-pricly-pear/"]},
+ claretcup: {"fit": "yes", "src": ["Arizona State University", "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/echinocereuscoccineus.html"]},
+ lacecactus: {"fit": "yes", "src": ["Royal Horticultural Society", "https://www.rhs.org.uk/plants/6265/wd/details"]},
+ spicelily: {"fit": "yes", "src": ["Garden Style San Antonio, San Antonio Water System", "https://www.gardenstylesanantonio.com/plants/manfreda"]},
+ maidenhair: {"fit": "yes", "src": ["NC State Extension", "https://plants.ces.ncsu.edu/plants/adiantum-capillus-veneris/"]},
+ snapdragonvine: {"fit": "yes", "src": ["NC State Extension", "https://plants.ces.ncsu.edu/plants/maurandella-antirrhiniflora/"]},
+ stemodia: {"fit": "yes", "src": ["City of Austin plant guide", "https://www.austintexas.gov/watershed-protection/plant-guide/wooly-stemodia"]}
 };
 window.PlantData.forEach(function (p) { p.pot = window.PotData[p.key]; });
 // Looking after pots. [what to do, [source name, link]]

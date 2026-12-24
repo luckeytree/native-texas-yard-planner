@@ -49,7 +49,7 @@ with sync_playwright() as p:
     f = c.new_page(); f.goto(U + "quiz.html?of=natives"); f.click("[data-pick]"); f.wait_for_timeout(100)
     for w in (320, 360, 375, 389, 390, 480, 760, 761, 768, 899, 939, 940, 1000, 1280):
         f.set_viewport_size({"width": w, "height": 800}); cut = f.evaluate("""()=>{const e=document.querySelector('.names span'),s=getComputedStyle(e),x=document.createElement('canvas').getContext('2d');x.font=s.fontSize+' '+s.fontFamily;const room=e.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight),soft=s.hyphens!=='none';
-          return PlantData.flatMap(p=>p.name.replace(/([a-z]{4,})(flower|grass|bush|berry|weed|lace|bonnet|suckle|feather|stem|horn)/gi,soft?'$1- $2':'$1$2').split(/ |(?<=-)/)).filter(t=>x.measureText(t).width>room)}"""); check(f"names fit at {w}", not cut, cut)
+          return PlantData.flatMap(p=>p.name.replace(/([a-z]{4,})(flower|grass|bush|berry|weed|lace|bonnet|suckle|feather|stem|horn|mallow)/gi,soft?'$1- $2':'$1$2').split(/ |(?<=-)/)).filter(t=>x.measureText(t).width>room)}"""); check(f"names fit at {w}", not cut, cut)
     f.close()
     for w, h in ((390, 700), (390, 844), (320, 568), (320, 640), (640, 400), (1280, 700)):  # answers and Next in sight, small phones and 200% zoom included
         f = c.new_page(); f.set_viewport_size({"width": w, "height": h}); f.goto(U + "quiz.html?of=natives"); f.wait_for_timeout(300); x = f.locator(".picks li").last.bounding_box(); check(f"answers in sight {w}x{h}", x["y"] + x["height"] <= h, x); snap(f"s{w}x{h}-ask", f)

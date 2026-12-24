@@ -17,7 +17,10 @@ def png(n):  # the same sprout as a picture, for a phone's home screen
     part = lambda t, d: struct.pack(">I", len(d)) + t + d + struct.pack(">I", zlib.crc32(t + d)); return b"\x89PNG\r\n\x1a\n" + part(b"IHDR", struct.pack(">IIBBBBB", n, n, 8, 2, 0, 0, 0)) + part(b"IDAT", zlib.compress(rows, 9)) + part(b"IEND", b"")
 KEEP = """<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
 <script>if ('serviceWorker' in navigator && (location.protocol === 'https:' || /[?&]offline\\b/.test(location.search))) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { /* it only means no signal, no page */ }); });</script>"""  # web/sw.js keeps the pages for when there's no signal
-def icon(t): return t.replace("<title>", ICON + "\n" + KEEP + "\n<title>", 1)
+def grow(css): return re.sub(r"(?<![\w-])font: ([^;}]*?)([\d.]+px)", r"font: \1calc(\2 * var(--big))", re.sub(r"font-size: ?([\d.]+px)", r"font-size: calc(\1 * var(--big))", css))  # every text size follows the Text size setting
+def icon(t):  # the last step for every page: its icon, offline copy, and the text and contrast settings
+    see = lambda f: (root / "web" / f).read_text(encoding="utf-8"); t = t.replace("</style>", see("see.css") + "</style>", 1); t = re.sub(r"(?s)<style>.*?</style>", lambda m: grow(m[0]), t)
+    return t.replace("<title>", ICON + "\n" + KEEP + "\n<script>\n" + see("see.js") + "</script>\n<title>", 1)
 def about():  # the line every page ends with
     s = brand["source"].strip().rstrip("/"); n = html.escape(brand["project"].strip())
     return f'<strong>{n}</strong> is free, and anyone can help improve it. <a href="{s}/issues/new/choose">Suggest a plant or report a mistake</a> (you\'ll need a free GitHub account), or <a href="{s}">see the source code</a>.' if s else f"<strong>{n}</strong> is free to use."
@@ -36,7 +39,7 @@ m = (root / "web" / "yard-map.src.html").read_text(encoding="utf-8").replace("/*
 F = re.findall(r"^  (?:async )?function (\w+)\(", m, re.M); twice = [n for n in set(F) if F.count(n) > 1]; assert not twice, f"two functions share a name, so the second one wins: {twice}"
 i = h.index('<script id="sky-math">'); m = m.replace("<!--SUNMODEL-->", h[i:h.index("</script>", i)] + "</script>\n<script>\n" + (root / "web" / "sun-model.js").read_text(encoding="utf-8") + "</script>")
 W = lambda f: (root / "web" / f).read_text(encoding="utf-8")
-m = m.replace("<!--PLANTS-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("pot-data.js") + W("plants.js") + W("place.js") + W("ground.js") + W("rain.js") + W("soil.js") + W("plant-wild.js") + W("gardens.js") + W("suggest.js") + W("pots.js") + W("prep.js") + W("turf.js") + W("share.js") + W("sample-yard.js") + W("lesson.js") + W("care.js") + W("grow.js") + W("paper.js") + "</script>")
+m = m.replace("<!--PLANTS-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("pot-data.js") + W("plants.js") + W("place.js") + W("ground.js") + W("rain.js") + W("soil.js") + W("plant-wild.js") + W("gardens.js") + (W("account.js") if os.environ.get("YARD_ACCOUNTS") else "") + W("suggest.js") + W("pots.js") + W("prep.js") + W("turf.js") + W("share.js") + W("sample-yard.js") + W("lesson.js") + W("care.js") + W("grow.js") + W("paper.js") + "</script>")
 # one page shows any plant (plant.html?p=milkweed), or the whole list
 q = W("plant.src.html").replace("/*TOKENS*/", css).replace("<!--DATA-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("plant-more.js") + W("plant-photos.js") + W("plants.js") + W("place.js") + "</script>")
 (out / "plant.html").write_text(icon(named(q)), encoding="utf-8", newline="\n"); print(out / "plant.html", len(q))

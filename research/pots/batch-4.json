@@ -1,0 +1,389 @@
+{
+ "damianita": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "desertmarigold": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "greggdalea": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "desertgoldeneye": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "globemallow": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "fleabane": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "rockpenstemon": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "silversunflower": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "clammyweed": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "paperflower": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "prairiegoldenrod": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "kidneywood": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "evergreensumac": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "esperanza": {
+  "fit": "yes",
+  "w": null,
+  "why": "Henderson County Master Gardeners say it can be grown in containers.",
+  "src": [
+   "Henderson County Master Gardeners",
+   "https://txmg.org/hendersonmg/plant-library/esperanza/"
+  ]
+ },
+ "barbadoscherry": {
+  "fit": "yes",
+  "w": null,
+  "why": "University of Florida lists it for containers and raised planters.",
+  "src": [
+   "University of Florida IFAS (PDF)",
+   "https://edis.ifas.ufl.edu/publication/FP390/pdf"
+  ]
+ },
+ "whitebrush": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "fragrantmimosa": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "coralbean": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "apacheplume": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "woollybutterflybush": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "whiteplumbago": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "spicebush": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "texaspersimmon": {
+  "fit": "unknown",
+  "w": null,
+  "why": "We don't know yet how it does in a pot.",
+  "src": null
+ },
+ "texassotol": {
+  "fit": "yes",
+  "w": null,
+  "why": "A Texas nursery says it does well in outdoor pots.",
+  "src": [
+   "Buchanan's Native Plants (Texas)",
+   "https://buchanansplants.com/plant-library/texas-native-perennials/texas-sotol/"
+  ]
+ },
+ "sacahuista": {
+  "fit": "yes",
+  "w": null,
+  "why": "The Arizona-Sonora Desert Museum says it's outstanding in containers.",
+  "src": [
+   "Arizona-Sonora Desert Museum (PDF)",
+   "https://desertmuseum.org/visit/sheets/Noltex.pdf"
+  ]
+ },
+ "twistleafyucca": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "candelilla": {
+  "fit": "yes",
+  "w": null,
+  "why": "An Arizona water group says it does well in containers.",
+  "src": [
+   "Arizona Municipal Water Users Association",
+   "https://www.amwua.org/plant/candelilla"
+  ]
+ },
+ "leatherstem": {
+  "fit": "yes",
+  "w": null,
+  "why": "The University of Arizona says it works as a container plant.",
+  "src": [
+   "University of Arizona Campus Arboretum",
+   "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=983"
+  ]
+ },
+ "pricklypear": {
+  "fit": "yes",
+  "w": null,
+  "why": "Grayson County Master Gardeners list it for containers.",
+  "src": [
+   "Grayson County Master Gardeners",
+   "https://txmg.org/grayson/spineless-pricly-pear/"
+  ]
+ },
+ "claretcup": {
+  "fit": "yes",
+  "w": null,
+  "why": "Arizona State lists container culture as a use.",
+  "src": [
+   "Arizona State University",
+   "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/echinocereuscoccineus.html"
+  ]
+ },
+ "lacecactus": {
+  "fit": "yes",
+  "w": null,
+  "why": "Britain's Royal Horticultural Society grows it in pots under glass.",
+  "src": [
+   "Royal Horticultural Society",
+   "https://www.rhs.org.uk/plants/6265/wd/details"
+  ]
+ },
+ "centuryplant": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "spicelily": {
+  "fit": "yes",
+  "w": null,
+  "why": "San Antonio says it performs well in containers.",
+  "src": [
+   "Garden Style San Antonio, San Antonio Water System",
+   "https://www.gardenstylesanantonio.com/plants/manfreda"
+  ]
+ },
+ "whitetopsedge": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "texassedge": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "leadtree": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "bigtoothmaple": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "escarpmentoak": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "dogwood": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "sweetgum": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "loblolly": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "magnolia": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "arizonacypress": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "mexicanolive": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "huisache": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "smoketree": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source I opened says whether it suits a container.",
+  "src": null
+ },
+ "maidenhair": {
+  "fit": "yes",
+  "w": null,
+  "why": "NC State says it can be grown in containers.",
+  "src": [
+   "NC State Extension",
+   "https://plants.ces.ncsu.edu/plants/adiantum-capillus-veneris/"
+  ]
+ },
+ "blueflag": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "saltmarshmallow": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "scarletleather": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "snapdragonvine": {
+  "fit": "yes",
+  "w": null,
+  "why": "NC State calls it a good container plant.",
+  "src": [
+   "NC State Extension",
+   "https://plants.ces.ncsu.edu/plants/maurandella-antirrhiniflora/"
+  ]
+ },
+ "wisteria": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "mustanggrape": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "gulfcordgrass": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "alkalisacaton": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "stemodia": {
+  "fit": "yes",
+  "w": null,
+  "why": "The City of Austin calls it a good cascading plant for pots.",
+  "src": [
+   "City of Austin plant guide",
+   "https://www.austintexas.gov/watershed-protection/plant-guide/wooly-stemodia"
+  ]
+ },
+ "mountainmint": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ },
+ "blackgrama": {
+  "fit": "unknown",
+  "w": null,
+  "why": "No source read says whether it suits a container.",
+  "src": null
+ }
+}

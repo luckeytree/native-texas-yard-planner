@@ -1,4 +1,4 @@
-// Written by scripts/plant_ranges.py. tx: Texas level 3 ecoregions where it's native (Native Plant Society of Texas). states: states with
+// Written by scripts/plant_ranges.py. tx: Texas level 3 ecoregions where it's native (Native Plant Society of Texas; for later plants, worked out from county plant records). states: states with
 // wild records (USDA PLANTS, public domain; these can include garden escapes). zones: where it comes back each year. ground: soils it takes.
 window.PlantRanges = {
  milkweed: {"tx": ["24", "26", "27", "29", "32", "33", "35"], "states": ["AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "IA", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "NC", "NE", "NH", "NJ", "NM", "NY", "OH", "OK", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WI", "WV"], "zones": [3, 9], "ground": ["clay", "loam", "sand"]},

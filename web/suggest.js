@@ -25,6 +25,8 @@
   function share(p, spots) { return spots.filter(function (h) { return off(p, h) <= 0.25; }).length / spots.length; }
   // o: { spots (hours at points across the bed) and sunAt(x, y) when the sun map knows them, texas (no lookup yet, but it's in North Texas) }
   // o: { pts, list, sun (hours or null), place, inGround, tallest, natives, backs, roll }
+  // Thorns, spines, prickles, or leaves that end in a point. From each plant's own warnings.
+  var SHARP = {}; 'texaslantana paleyucca agarita mexplum dewberry arkansasyucca osageorange mesquite whitebrush fragrantmimosa coralbean texassotol sacahuista twistleafyucca pricklypear claretcup lacecactus centuryplant huisache gulfcordgrass loblolly burford rose blackberry'.split(' ').forEach(function (k) { SHARP[k] = 1; });
   function fits(p, o) {
     var why = [];
     if (o.spots && o.spots.length ? share(p, o.spots) < 0.25 : o.sun != null && off(p, o.sun)) why.push(o.sun < p.sun[0] ? 'needs more sun' : 'needs more shade'); // a bed with a sunny end and a shady end can hold both kinds
@@ -32,15 +34,17 @@
     if (g.YardGround && o.inGround) g.YardGround.doubts(p, o.ground, o.rock).forEach(function (t) { why.push(t); });
     var n = g.YardPlace.native(p, o.place).is; if (o.natives && (n !== 'yes' && n !== 'state')) why.push('not native here');
     if (o.safe && (p.tox || p.maybeTox)) why.push('toxic if eaten');
+    if (o.gentle && SHARP[p.key]) why.push('thorny or sharp');
     if (o.tallest && p.tall > o.tallest) why.push('too tall');
     if (o.pot && g.YardPots) g.YardPots.doubts(p, o.pot).forEach(function (t) { why.push(t); });
     if (o.skip && o.skip.indexOf(p.key) >= 0) why.push('you said not to suggest it');
     return why;
   }
+  function able(p, o, wide) { return !p.vine && !p.adapted && !p.byHand && (!o.theme || g.YardGardens.allows(o.theme, p)) && (!o.pot || g.YardPots.suits(p)) && !fits(p, o).length && p.gap <= Math.max(1.5, wide * 1.15); }
   // have and gone: replace one plant. have are the kinds staying, gone is the one leaving, and only its replacement comes back.
   function pick(o, wide, have, gone) {
     var area = Y.area(o.pts), want = area < 6 ? 1 : area < 20 ? 2 : area < 45 ? 3 : area < 90 || o.theme === 'tidy' ? 4 : area < 180 ? 5 : area < 350 ? 6 : 7, R = dice((o.roll || 0) * 101 + 17), got = [], months = {}, spots = o.spots && o.spots.length ? o.spots : null, open = spots ? spots.map(function () { return true; }) : null;
-    var pool = o.list.filter(function (p) { return !p.vine && !p.adapted && !p.byHand && (!o.theme || g.YardGardens.allows(o.theme, p)) && (!o.pot || g.YardPots.suits(p)) && !fits(p, o).length && p.gap <= Math.max(1.5, wide * 1.15); }).map(function (p) { return { p: p, luck: R() * (o.roll ? 4 : 1.6) }; });
+    var pool = o.list.filter(function (p) { return able(p, o, wide); }).map(function (p) { return { p: p, luck: R() * (o.roll ? 4 : 1.6) }; });
     function take(p) { got.push(p); if (spots) spots.forEach(function (h, i) { if (!off(p, h)) open[i] = false; }); if (form(p) !== 'grass') for (var m = p.bloom[0]; m <= p.bloom[1]; m++) months[m] = 1; }
     if (have) { have.forEach(take); if (spots) open = spots.map(function () { return true; }); want = have.length + 1; pool = pool.filter(function (c) { return c.p !== gone && have.indexOf(c.p) < 0; }); }
     while (got.length < want && pool.length) {
@@ -115,11 +119,16 @@
   function faults(used, own, asked, S) {
     if (!own.length) return 99;
     var n = (asked - used.length) * 1.5, B = bloomMonths(used); if (used.length > 2) for (var m = 4; m <= 10; m++) if (!B[m - 1].length) n += 0.6;
+    return n + fronts(used, own, S).length;
+  }
+  // Pairs where the tall kind stands in front of one at least 1.5 ft shorter, by where each kind stands on average
+  function fronts(used, own, S) {
+    var bad = [];
     if (S.back && used.length > 1) {
-      var at = used.map(function (p) { var Q = own.filter(function (q) { return q.k === p.key; }); return { t: p.tall, d: Q.reduce(function (a, q) { var b = 0.5, d = Infinity; S.P.forEach(function (c) { var e = Math.abs(c.p[0] - q.x) + Math.abs(c.p[1] - q.y); if (e < d) { d = e; b = c.deep; } }); return a + b; }, 0) / Q.length }; });
-      at.forEach(function (a, i) { at.slice(i + 1).forEach(function (b) { var hi = a.t > b.t ? a : b, lo = hi === a ? b : a; if (hi.t - lo.t >= 1.5 && hi.d < lo.d - 0.1) n += 1; }); });
+      var at = used.map(function (p) { var Q = own.filter(function (q) { return q.k === p.key; }); return { p: p, t: p.tall, d: Q.reduce(function (a, q) { var b = 0.5, d = Infinity; S.P.forEach(function (c) { var e = Math.abs(c.p[0] - q.x) + Math.abs(c.p[1] - q.y); if (e < d) { d = e; b = c.deep; } }); return a + b; }, 0) / Q.length }; });
+      at.forEach(function (a, i) { at.slice(i + 1).forEach(function (b) { var hi = a.t > b.t ? a : b, lo = hi === a ? b : a; if (hi.t - lo.t >= 1.5 && hi.d < lo.d - 0.1) bad.push([hi.p, lo.p]); }); });
     }
-    return n;
+    return bad;
   }
   function suggest(o) {
     // Some picks find no room, or leave a month with nothing in flower. Plan it a few ways and keep the best; the first wins a tie.
@@ -136,5 +145,35 @@
     var q = Object.assign({}, o); if (o.sunAt && at.length) { q.spots = at.map(function (p) { return o.sunAt(p.x, p.y); }); q.sun = q.spots.reduce(function (n, h) { return n + h; }, 0) / q.spots.length; }
     return pick(q, survey(o.pts, o.backs).wide, have, gone)[have.length] || null;
   }
-  g.YardSuggest = { suggest: suggest, instead: instead, fits: fits, survey: survey, bloomMonths: bloomMonths, form: form };
+  // The tall kinds in front of short ones in a bed someone arranged by hand, and the same plants set out again with the tall ones at the back
+  function inFront(o, kinds, own) { return own.length > 600 ? [] : fronts(kinds, own, survey(o.pts, o.backs)); }
+  function reorder(o, kinds) {
+    var S = survey(o.pts, o.backs), top = null, best = Infinity;
+    for (var t = 0; t < 8 && best > 0; t++) { var A = arrange(Object.assign({}, o, { roll: (o.roll || 0) + t * 1000 }), kinds, S); if (!kinds.every(function (p) { return A.some(function (q) { return q.k === p.key; }); })) continue; var f = fronts(kinds, A, S).length; if (f < best) { best = f; top = A; } }
+    return top;
+  }
+  // A plant that flowers in months nothing else does, tucked into a planted bed. Returns { p, n, own, gone: kinds it took room from } or null.
+  function fillMonth(o, have, own, gap) {
+    var S = survey(o.pts, o.backs), W = Object.assign({}, o, { theme: '' }), L = W.list.filter(function (p) { return have.indexOf(p) < 0 && form(p) !== 'grass' && !p.bloomWord && able(p, W, S.wide) && gap.some(function (m) { return inBloom(p, m); }); }).map(function (p) {
+      var n = g.YardPlace.native(p, o.place).is, s = 3 * gap.filter(function (m) { return inBloom(p, m); }).length + (n === 'yes' ? 3 : n === 'state' ? 1.5 : n === 'near' ? -1.5 : n === 'unknown' && o.texas && p.ntx === 'yes' ? 3 : 0) - (p.runs ? 2 : 0) - (p.annual ? 1 : 0) - Math.max(0, p.gap - 2.5) * 1.5;
+      if (o.theme && g.YardGardens.allows(o.theme, p)) s += 4 * g.YardGardens.likes(o.theme, p); if (g.YardGround && o.inGround) s += g.YardGround.score(p, o.ground);
+      have.forEach(function (q) { if ((q.pairs || []).some(function (r) { return r[0] === p.key; }) || (p.pairs || []).some(function (r) { return r[0] === q.key; })) s += 0.8; }); return { p: p, s: s };
+    }).sort(function (a, b) { return b.s - a.s || (a.p.key < b.p.key ? -1 : 1); });
+    var gapOf = {}; have.forEach(function (p) { gapOf[p.key] = p.gap; });
+    function deep(q) { var b = 0.5, d = Infinity; S.P.forEach(function (c) { var e = Math.abs(c.p[0] - q.x) + Math.abs(c.p[1] - q.y); if (e < d) { d = e; b = c.deep; } }); return b; }
+    var D = own.map(deep);
+    for (var i = 0; i < Math.min(L.length, 6); i++) {
+      var p = L[i].p, aim = have.length ? have.filter(function (q) { return q.tall < p.tall; }).length / have.length : 0.5, most = form(p) === 'shrub' || p.gap > 2.4 ? 1 : p.gap > 1.7 ? 2 : 3;
+      var seeds = own.map(function (q, j) { return { q: q, c: Math.abs(D[j] - aim) * 5 + (o.sunAt ? off(p, o.sunAt(q.x, q.y)) * 8 : 0) + (gapOf[q.k] > 2.4 ? 3 : 0) }; }).sort(function (a, b) { return a.c - b.c; });
+      for (var j = 0; j < Math.min(seeds.length, 40); j++) for (var n = most; n > 0; n--) {
+        var s = seeds[j].q, at = [], near = own.slice().sort(function (a, b) { return Y.dist([a.x, a.y], [s.x, s.y]) - Y.dist([b.x, b.y], [s.x, s.y]); });
+        near.some(function (q) { if (at.every(function (w) { return Y.dist([w.x, w.y], [q.x, q.y]) >= p.gap * 0.87; }) && Y.dist([q.x, q.y], [s.x, s.y]) <= p.gap * 2.2 && (!o.sunAt || off(p, o.sunAt(q.x, q.y)) <= 1)) at.push({ k: p.key, x: q.x, y: q.y }); return at.length >= n; }); if (at.length < n) continue;
+        var keep = own.filter(function (q) { return at.every(function (w) { return Y.dist([w.x, w.y], [q.x, q.y]) >= (p.gap + (gapOf[q.k] || 1)) * 0.4; }); });
+        if (!have.every(function (q) { return keep.some(function (r) { return r.k === q.key; }); })) continue; // never push a whole kind out
+        return { p: p, n: at.length, own: keep.concat(at), gone: have.filter(function (q) { return own.filter(function (r) { return r.k === q.key; }).length > keep.filter(function (r) { return r.k === q.key; }).length; }) };
+      }
+    }
+    return null;
+  }
+  g.YardSuggest = { inFront: inFront, reorder: reorder, fillMonth: fillMonth, SHARP: SHARP, suggest: suggest, instead: instead, fits: fits, survey: survey, bloomMonths: bloomMonths, form: form };
 })(typeof window !== 'undefined' ? window : globalThis);

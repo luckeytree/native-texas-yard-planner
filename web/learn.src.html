@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Learn about native plants</title>
-<meta name="description" content="Short reads for Texas yards: why native plants, keeping them tidy, living with deer, making a new bed, and working with your HOA. Plus a plant quiz.">
+<meta name="description" content="Short reads for Texas yards: why native plants, keeping them tidy, living with deer, making a new bed, working with your HOA, and planting at a school or church. Plus a plant quiz.">
 <style>
 /*TOKENS*/
 :root { --v-lawn: #6d8f45; }
@@ -17,8 +17,8 @@ details { margin: 0 0 14px; } summary { cursor: pointer; color: var(--accent); f
 @media (max-width: 800px) { main { padding: 16px 16px 40px; } h1 { font-size: 30px; } .top, .read { grid-template-columns: minmax(0, 1fr); gap: 22px; } .read { gap: 12px; padding: 28px 0 18px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 footer.proj { width: calc(100% - 56px); max-width: 1024px; margin: 0 auto; padding: 18px 0 32px; border-top: 1px solid var(--border); font-size: 15px; color: var(--muted); } footer.proj strong { color: var(--text); } footer.proj a { color: var(--accent); } @media (max-width: 860px) { footer.proj { width: calc(100% - 32px); padding: 16px 0 28px; } }
 </style></head><body><main>
-<p class="nav"><a href="yard-map.html">Yard map</a><a href="plant.html">Plant list</a></p>
-<div class="top"><div><h1>Learn about native plants</h1><ul class="jump"><li><a href="#why">Why grow native plants?</a></li><li><a href="#tidy">Can native plants look tidy?</a></li><li><a href="#deer">What about deer?</a></li><li><a href="#bed">How do I start a new bed?</a></li><li><a href="#hoa">What if I have an HOA?</a></li></ul></div>
+<p class="nav"><a href="yard-map.html">Yard map</a><a href="plant.html">Plant list</a><button type="button" class="seeGo" data-see>Text and contrast</button></p>
+<div class="top"><div><h1>Learn about native plants</h1><ul class="jump"><li><a href="#why">Why grow native plants?</a></li><li><a href="#tidy">Can native plants look tidy?</a></li><li><a href="#deer">What about deer?</a></li><li><a href="#bed">How do I start a new bed?</a></li><li><a href="#hoa">What if I have an HOA?</a></li><li><a href="#shared">Can we plant at a school or church?</a></li></ul></div>
 <section class="quiz" aria-labelledby="h-quiz"><canvas id="art" width="288" height="96" aria-hidden="true"></canvas><div><h2 id="h-quiz">Name that plant</h2><p>We show a photo and you pick the name. Get it right and the plant grows in a little garden on your screen.</p><p id="mineSay" hidden></p><a class="btn primary" href="quiz.html">Start the quiz</a><h2 class="also">Which plant goes here?</h2><p>Six little yards, each with a catch. Pick the plant that would do well there, and see why.</p><a class="btn" href="spot.html">Find the right plant</a></div></section></div>
 
 <section class="read" id="why"><h2>Why grow native plants?</h2><div>
@@ -74,6 +74,18 @@ Texas Property Code 202.007 covers drought-resistant landscaping. Please let me 
 Thank you,
 [Your name and address]</div><p class="copy"><button type="button" class="btn" id="copy">Copy the note</button><span id="copied" role="status"></span></p></div></section>
 
+<section class="read" id="shared"><h2>Can we plant at a school or church?</h2><div>
+<p class="first">Yes, and a shared garden can teach a lot of people at once. The planting is the easy part. Agree on who will look after it before you dig.</p>
+<h3>Before you plant</h3><ul><li><strong>Ask the owner and the people who mow.</strong> They may be two different groups. Mark the bed's edge clearly so nobody mows it by mistake.</li>
+<li><strong>Name who will water.</strong> New plants need water through their first summer, when schools are out. Write down a name for each week.</li>
+<li><strong>Start with one small bed.</strong> A small bed that stays weeded makes a better case for the next one.</li>
+<li><strong>Call 811 at least two business days before you dig.</strong>{10,11} Ask the grounds crew where the sprinkler lines run too.</li></ul>
+<h3>Choosing plants</h3><ul><li><strong>Skip toxic, thorny and sharp plants where children play.</strong> On the map, choose a bed, open <strong>More choices</strong> and check both boxes, then ask for a new mix. The boxes don't take out plants that are already there. No list is complete, so read each plant's page too.</li>
+<li><strong>Keep plants off the path.</strong> A wheelchair route needs a clear width of at least 36 inches.{14} Plants flop, so leave extra room.</li>
+<li><strong>Keep it low by doors, windows and driveways</strong> so people can see over it.</li></ul>
+<h3>Help that's out there</h3><p>The National Wildlife Federation has free programs for school gardens, from early childhood through college, and it certifies school habitats.{15}</p>
+<p>The map can draft the request for you. Once your map has plants, find <strong>Take it outside</strong> and choose <strong>Request to plant</strong>. Under <strong>Who is it for?</strong>, pick <strong>A school, church or group</strong>.</p><p><a class="btn" href="yard-map.html">Open the yard map</a></p></div></section>
+
 <section class="read src" id="sources"><h2>Sources</h2><ol id="srcs"></ol></section>
 </main>
 <footer class="proj"><!--PROJECT--></footer>
@@ -83,7 +95,7 @@ Thank you,
   'use strict';
   var D = window.PlantData, X = window.PlantMore, F = window.PlantPhotos, P = window.YardPlants, $ = function (i) { return document.getElementById(i); };
   var S = [['Native Plant Society of Texas, why native plants?', 'https://www.npsot.org/resources/native-plants/'], ['Native Plant Society of Texas, working with your HOA (page and guide)', 'https://www.npsot.org/resources/wildscaping-and-your-hoa/'], ['Texas Water Development Board, a watering guide for Texas landscapes (PDF)', 'https://www.twdb.texas.gov/publications/brochures/conservation/doc/Texas-Landscape-Water-Guide-2505_eBook.pdf'], ['Native Plant Society of Texas, having it your way in an HOA', 'https://www.npsot.org/posts/having-it-your-way-in-an-hoa/'], ['Native Plant Society of Texas, tips for working with your HOA', 'https://www.npsot.org/posts/tips-for-working-with-your-hoa/'], ['Texas A&amp;M AgriLife Extension, protecting landscapes from deer (PDF)', 'https://agrilifeextension.tamu.edu/wp-content/uploads/2026/03/Protecting-Landscapes-from-White-Tailed-Deer-Damage.pdf'],
-    ['University of California Extension, removing a lawn (PDF)', 'https://class.ucanr.edu/sites/default/files/2014-03/187332.pdf'], ['Texas A&amp;M AgriLife, solarizing soil (PDF)', 'https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/soil_solarization.pdf'], ['University of California, Bermuda grass', 'https://ipm.ucanr.edu/home-and-landscape/bermudagrass/'], ['Texas Utilities Code 251.151, when to call before you dig', 'https://texas.public.law/statutes/tex._util._code_section_251.151'], ['Railroad Commission of Texas, call 811', 'https://rrc.texas.gov/news/081120-811-day'], ['Native Plant Society of Texas, starting a native garden', 'https://npsot.org/resources/start-a-native-garden'], ['Texas Property Code 202.007, full text', 'https://texas.public.law/statutes/tex._prop._code_section_202.007']];
+    ['University of California Extension, removing a lawn (PDF)', 'https://class.ucanr.edu/sites/default/files/2014-03/187332.pdf'], ['Texas A&amp;M AgriLife, solarizing soil (PDF)', 'https://aggie-horticulture.tamu.edu/vegetable/files/2013/09/soil_solarization.pdf'], ['University of California, Bermuda grass', 'https://ipm.ucanr.edu/home-and-landscape/bermudagrass/'], ['Texas Utilities Code 251.151, when to call before you dig', 'https://texas.public.law/statutes/tex._util._code_section_251.151'], ['Railroad Commission of Texas, call 811', 'https://rrc.texas.gov/news/081120-811-day'], ['Native Plant Society of Texas, starting a native garden', 'https://npsot.org/resources/start-a-native-garden'], ['Texas Property Code 202.007, full text', 'https://texas.public.law/statutes/tex._prop._code_section_202.007'], ['U.S. Access Board, how wide a walking route has to be', 'https://www.access-board.gov/ada/chapter/ch04/'], ['National Wildlife Federation, gardens at school', 'https://www.nwf.org/schoolyard']];
   $('srcs').innerHTML = S.map(function (s, i) { return '<li id="s' + (i + 1) + '"><a href="' + s[1] + '" target="_blank" rel="noopener">' + s[0] + '</a></li>'; }).join('');
   document.querySelectorAll('.read p, .read li').forEach(function (e) { if (/\{[\d,]+\}/.test(e.innerHTML)) e.innerHTML = e.innerHTML.replace(/\{([\d,]+)\}/g, function (_, n) { return '<sup>' + n.split(',').map(function (i) { return '<a href="#s' + i + '" aria-label="Source ' + i + '">' + i + '</a>'; }).join(', ') + '</sup>'; }); });
   var N = D.filter(function (p) { return !p.adapted; }), cats = N.filter(function (p) { return X[p.key] && X[p.key].wildlife && X[p.key].wildlife.caterpillars; }).length, calm = N.filter(function (p) { return X[p.key] && X[p.key].deer && X[p.key].deer.level === 'rarely'; });
