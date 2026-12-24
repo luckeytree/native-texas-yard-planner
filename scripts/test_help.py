@@ -26,7 +26,7 @@ with sync_playwright() as p:
     def swap(g, n):  # change the name of the house, then take it back
         for i in range(n): g.evaluate("i=>{const L=document.querySelector('#list [data-pick]');L.click();const f=document.getElementById('f-name');f.value='House '+i;f.dispatchEvent(new Event('change',{bubbles:true}));f.dispatchEvent(new Event('blur'))}", i); g.clock.run_for(100)
     def pull(g, n):  # drag a corner of the house, a little further each time
-        g.locator('#list [data-pick]').first.click(); g.clock.run_for(100)
+        g.locator('#list [data-pick]').first.click(); g.evaluate('scrollTo(0, 0)'); g.clock.run_for(100)
         for i in range(n): r = g.locator('#map [data-v="0"]').last.bounding_box(); x, y = r['x'] + r['width'] / 2, r['y'] + r['height'] / 2; g.mouse.move(x, y); g.mouse.down(); g.mouse.move(x + 8, y + 9, steps=3); g.mouse.up(); g.clock.run_for(100)
     # tapping where nothing happens
     g = tab(); empty(g, 3); check("three taps on nothing: quiet", not said(g), said(g)); empty(g, 2); check("four: it says how to add something", "First pick what it is" in said(g), said(g)); snap(g, "tap")
@@ -58,6 +58,14 @@ with sync_playwright() as p:
     for w, h, big in ((375, 667, 0), (320, 640, 2)):
         g = tab(w=w, h=h, has_touch=True, is_mobile=True)
         if big: g.evaluate("localStorage.setItem('yard-see-v1','{\"big\":2}')"); g.reload(); g.clock.run_for(800)
-        empty(g, 6); r = g.locator("#coach").bounding_box(); check(f"{w}: the tip fits the screen", r and r["x"] >= 0 and r["x"] + r["width"] <= w and r["y"] >= 0 and r["y"] + r["height"] <= h, r); check(f"{w}: and says tap", said(g) and "click" not in said(g).lower(), said(g)); check(f"{w}: buttons are easy to hit", g.evaluate("[...document.querySelectorAll('#coach button')].every(b=>b.getBoundingClientRect().height>=44)")); snap(g, f"phone-{w}"); g.tap("#coachOk"); g.clock.run_for(300); r = g.locator("[data-tool=bed]").bounding_box(); check(f"{w}: Show me brings the Bed button into view", r["x"] >= 0 and r["x"] + r["width"] <= w and r["y"] >= 0, r); snap(g, f"phone-{w}-after"); g.context.close()
+        empty(g, 6); r = g.locator("#coach").bounding_box(); check(f"{w}: the tip fits the screen", r and r["x"] >= 0 and r["x"] + r["width"] <= w and r["y"] >= 0 and r["y"] + r["height"] <= h, r); check(f"{w}: and says tap", said(g) and "click" not in said(g).lower(), said(g)); check(f"{w}: buttons are easy to hit", g.evaluate("[...document.querySelectorAll('#coach button')].every(b=>b.getBoundingClientRect().height>=44)")); snap(g, f"phone-{w}"); r = g.locator("[data-tool=bed]").bounding_box(); check(f"{w}: the Bed button it names is in view", r["x"] >= 0 and r["x"] + r["width"] <= w, r); g.tap("#coachOk"); g.clock.run_for(300); r = g.locator("[data-tool=bed]").bounding_box(); check(f"{w}: Show me brings the Bed button into view", r["x"] >= 0 and r["x"] + r["width"] <= w and r["y"] >= 0, r); snap(g, f"phone-{w}-after"); g.context.close()
+    for w, h, big in ((375, 667, 0), (320, 640, 2)):  # the undo tip leaves the shape in view, and Show me shows every corner
+        g = tab(w=w, h=h, has_touch=True, is_mobile=True)
+        if big: g.evaluate("localStorage.setItem('yard-see-v1','{\"big\":2}')"); g.reload(); g.clock.run_for(800)
+        pull(g, 5)
+        for i in range(4): g.locator("#undo").scroll_into_view_if_needed(); g.tap("#undo"); g.clock.run_for(700)
+        c = g.locator("#coach").bounding_box(); m = g.locator("#map").bounding_box(); check(f"{w}: the undo tip sits low", "drag its corners" in said(g) and c["y"] + c["height"] > h - 20, [said(g), c]); snap(g, f"undo-{w}"); g.tap("#coachOk"); g.clock.run_for(400)
+        m = g.locator("#map").bounding_box(); t = g.locator("#tip").bounding_box(); top = max(m["y"], t["y"] + t["height"] if t["y"] < m["y"] + 40 else m["y"]); V = g.evaluate("[...document.querySelectorAll('#map [data-v]')].map(e=>{const r=e.getBoundingClientRect();return[r.x,r.y,r.right,r.bottom]})")
+        check(f"{w}: every corner can be reached", len(V) >= 4 and all(v[0] >= 0 and v[2] <= w and v[1] >= top - 1 and v[3] <= min(h, m["y"] + m["height"]) for v in V), [top, m, V]); snap(g, f"undo-{w}-after"); g.context.close()
     check("no errors on the page", not errs, errs[:3]); b.close()
 srv.shutdown(); print(bad, "problems"); sys.exit(1 if bad else 0)
