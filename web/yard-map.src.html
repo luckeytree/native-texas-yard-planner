@@ -517,7 +517,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     var B = 1e5, out = { bg: null, origin: null, objs: [], had: [] };
     function num(n, lo, hi) { return typeof n === 'number' && isFinite(n) && n >= lo && n <= hi; }
     function img(s) { return typeof s === 'string' && /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(s); }
-    if (!d || !Array.isArray(d.objs)) return null;
+    if (!d || !Array.isArray(d.objs) || d.objs.length > 3000) return null; // no real yard has this many things in it
     if (d.bg && img(d.bg.src) && num(d.bg.x, -B, B) && num(d.bg.y, -B, B) && num(d.bg.w, 0.1, B) && num(d.bg.h, 0.1, B)) out.bg = { src: d.bg.src, x: d.bg.x, y: d.bg.y, w: d.bg.w, h: d.bg.h, own: !!d.bg.own, from: String(d.bg.from || 'USGS').slice(0, 40), homes: String(d.bg.homes || '').slice(0, 40) };
     if (d.plain) out.plain = true;
     if (d.noGuide) out.noGuide = true;
@@ -556,6 +556,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
         }
       } else {
         if (!Array.isArray(o.pts) || o.pts.length < (OPEN[o.type] && !o.loop ? 2 : 3) || o.pts.length > 500 || !o.pts.every(function (p) { return Array.isArray(p) && num(p[0], -B, B) && num(p[1], -B, B); })) return;
+        if (Math.max.apply(null, o.pts.map(function (p) { return Math.max(Math.abs(p[0] - o.pts[0][0]), Math.abs(p[1] - o.pts[0][1])); })) > 5000) return; // about a mile
         n.pts = o.pts.map(function (p) { return [p[0], p[1]]; });
         if (o.type === 'line' && o.loop) n.loop = true;
         if (o.type === 'house' && num(o.tall, 3, 150)) n.tall = o.tall;
@@ -563,7 +564,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
         if (o.type === 'bed' && Array.isArray(o.plants)) n.plants = PL.LIST.map(function (p) { return p.key; }).filter(function (k) { return o.plants.indexOf(k) >= 0; });
         if (o.type === 'bed' && Array.isArray(o.own)) { n.own = o.own.filter(function (q) { return q && PL.get(q.k) && num(q.x, -B, B) && num(q.y, -B, B); }).slice(0, 800).map(function (q) { return { k: q.k, x: q.x, y: q.y }; }); n.plants = keysOf(n.own); }
         if (o.type === 'bed' && o.mix) n.mix = { theme: Object.prototype.hasOwnProperty.call(GD.THEMES, o.mix.theme) ? o.mix.theme : '', roll: num(o.mix.roll, 0, 1e6) ? Math.floor(o.mix.roll) : 0, tallest: num(o.mix.tallest, 0, 20) ? o.mix.tallest : 0, natives: !!o.mix.natives, fill: /^(open|start)$/.test(o.mix.fill) ? o.mix.fill : '', back: !!o.mix.back, sun: num(o.mix.sun, 0, 24) ? o.mix.sun : null, lo: num(o.mix.lo, 0, 24) ? o.mix.lo : null, hi: num(o.mix.hi, 0, 24) ? o.mix.hi : null, made: !!o.mix.made, gr: /^[a-z]*\/[a-z]*\/[a-z]*$/.test(o.mix.gr) ? o.mix.gr : '//' }; if (n.mix) ['safe', 'gentle'].forEach(function (k) { if (typeof o.mix[k] === 'boolean') n.mix[k] = o.mix[k]; });
-        if ((o.type === 'bed' || o.type === 'lawn') && LIGHT[o.light]) n.light = o.light;
+        if ((o.type === 'bed' || o.type === 'lawn') && Object.prototype.hasOwnProperty.call(LIGHT, o.light)) n.light = o.light;
         if (o.type === 'lawn' && window.YardTurf.clean(o.turf)) n.turf = o.turf;
         if (o.type === 'bed' && window.YardGround.clean(o.ground)) n.ground = window.YardGround.clean(o.ground);
         if (o.type === 'bed' && window.YardGrow.clean(o.grow, PL.get)) n.grow = window.YardGrow.clean(o.grow, PL.get);
@@ -1314,7 +1315,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       (o.cover === 'bare' ? '' : '<dt>' + coverName(o) + '</dt><dd>' + (o.mulch ? vol(Y.volume(a, o.mulch)) : 'None') + '</dd>') + '<dt>Soil</dt><dd>' + (o.soil ? vol(Y.volume(a, o.soil)) : 'None') + '</dd></dl><p class="hint">' + esc(s.note) + '</p>' +
       (Y.crosses(o.pts) ? '<div class="msg warn">This outline crosses itself, so its size is wrong. Drag a corner to untangle it.</div>' : '');
   }
-  function options(list, on) { return list.map(function (t) { return '<option value="' + t[0] + '"' + (t[0] === on ? ' selected' : '') + '>' + t[1] + '</option>'; }).join(''); }
+  function options(list, on) { return list.map(function (t) { return '<option value="' + esc(t[0]) + '"' + (t[0] === on ? ' selected' : '') + '>' + esc(t[1]) + '</option>'; }).join(''); }
   function scanFacts(o) {
     return (o.placed ? '' : '<div class="msg warn">Phone location can be off by 10 to 30 feet. Drag this to where you stood, or confirm it. Beds don\'t use it until then.</div><button id="f-ok" class="btn primary" type="button">This spot is right</button>') +
       '<dl><dt>Growing season</dt><dd>' + r1(o.sun) + ' h a day, ' + Y.category(o.sun).toLowerCase() + '</dd>' + (o.out >= 0.25 ? '<dt>Not seen</dt><dd>up to ' + r1(o.out) + ' h more</dd>' : '') + (o.date ? '<dt>Scanned</dt><dd>' + esc(o.date) + '</dd>' : '') + '</dl>' +

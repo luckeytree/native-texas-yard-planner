@@ -73,12 +73,14 @@
       var c = Y.mid(bed.pts), r = keys.length > 1 ? Math.min(0.9, Math.sqrt(Y.area(bed.pts)) * 0.25) : 0;
       return keys.map(function (k, i) { var a = i / keys.length * 6.283 + 0.6; return { k: k, x: c[0] + Math.cos(a) * r, y: c[1] + Math.sin(a) * r, v: i % 3, flip: i % 2 === 1, size: 0.8 }; });
     }
+    var cell = Math.max.apply(null, keys.map(function (k) { return get(k).gap; })) * 0.72, near = {}, at = function (a, b) { return Math.floor(a / cell) + ',' + Math.floor(b / cell); };
+    function crowded(q, gap) { for (var a = -1; a < 2; a++) for (var b = -1; b < 2; b++) if ((near[at(q[0] + a * cell, q[1] + b * cell)] || []).some(function (o) { return Y.dist([o.x, o.y], q) < (gap + get(o.k).gap) * 0.36; })) return true; return false; }
     keys.forEach(function (k) {
-      var gap = get(k).gap, row = 0;
-      for (var y = y0 + gap * 0.4; y < y1; y += gap * 0.87, row++) for (var x = x0 + gap * (row % 2 ? 0.9 : 0.4); x < x1; x += gap) {
+      var gap = get(k).gap, row = 0, step = gap * Math.max(1, Math.sqrt((x1 - x0) * (y1 - y0) / gap / gap / 20000)); // a field gets a sample, so a page never freezes
+      for (var y = y0 + gap * 0.4; y < y1; y += step * 0.87, row++) for (var x = x0 + gap * (row % 2 ? 0.9 : 0.4); x < x1; x += step) {
         var q = [x + (R() - 0.5) * gap * 0.35, y + (R() - 0.5) * gap * 0.35]; if (!Y.inside(q, bed.pts)) continue;
         var best = null, d = Infinity; seeds.forEach(function (s) { var e = Y.dist(s.p, q); if (e < d) { d = e; best = s; } });
-        if (best && best.k === k && !out.some(function (o) { return Y.dist([o.x, o.y], q) < (gap + get(o.k).gap) * 0.36; })) out.push({ k: k, x: q[0], y: q[1], v: Math.floor(R() * 3), flip: R() < 0.5, size: 0.88 + R() * 0.24 });
+        if (best && best.k === k && !crowded(q, gap)) { var one = { k: k, x: q[0], y: q[1], v: Math.floor(R() * 3), flip: R() < 0.5, size: 0.88 + R() * 0.24 }, w = at(q[0], q[1]); out.push(one); (near[w] = near[w] || []).push(one); }
       }
     });
     return out;
