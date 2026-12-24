@@ -151,6 +151,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
 #sheet .pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0; } #sheet figure { margin: 0; break-inside: avoid; } #sheet figure img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; display: block; } #sheet figcaption { font-size: 14px; margin-top: 4px; } #sheet .cred { font-size: 12px; color: #555; }
 @media (max-width: 700px) { .paperBar { padding: 8px; gap: 6px; } .paperBar .btn { padding-left: 9px; padding-right: 9px; font-size: 14px; } #paperMsg:empty { display: none; } #sheet { margin: 0; padding: 18px 16px; border: 0; } #sheet table { font-size: 14px; } #sheet th, #sheet td { padding-right: 6px; } @media (max-width: 360px) { #sheet { padding: 16px 10px; } #sheet table { font-size: 13px; } #sheet th { font-size: 13px; } #sheet th, #sheet td { padding-right: 4px; } } #sheet dl div { display: block; } #sheet .draw { overflow-x: auto; } #sheet .draw svg { width: 720px; max-height: none; } #sheet .potpage .draw svg { width: 100%; } #sheet dd { text-align: left; } #sheet .year { grid-template-columns: 1fr; } #sheet .pics { grid-template-columns: 1fr 1fr; } #letter { padding: 4px 12px; } }
 @media print { .noprint { display: none !important; } #letter { border: 0; padding: 0; } #sheet .buy dt a::after { content: ' (' attr(href) ')'; font-weight: 400; font-size: 12px; word-break: break-all; } #sheet a { color: inherit; } @page { margin: 14mm; } html, body { background: #fff; } body.reading .app, .paperBar { display: none; } #paper { position: static; overflow: visible; background: none; } #sheet { margin: 0; padding: 0; border: 0; max-width: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; } #sheet svg { max-height: 150mm; } .bedpage, #sheet .steps div { break-inside: avoid; } #sheet .bedpage svg { max-height: 105mm; } #sheet .bedpage div:not(.draw) > svg { max-height: 150mm; } #sheet .potpage svg { max-height: 65mm; } #sheet tr, #sheet svg, #sheet .stuff, #sheet li { break-inside: avoid; } #sheet h3 { break-after: avoid; } #sheet h2 { break-after: avoid; } }
+@media (min-width: 801px) and (max-width: 1150px) and (min-height: 561px) { .app:has(.inspect:not(.none)) #quick { left: calc((100% - 320px) / 2); width: max-content; max-width: calc(100% - 336px); flex-wrap: wrap; justify-content: center; } } /* clear of the options panel */
 @media (max-width: 1150px) { /* no room for three columns: the inspector floats over the map while something is selected */
   .app { grid-template: "bar bar" auto "side stage" minmax(0, 1fr) "lesson lesson" auto / 280px minmax(0, 1fr); }
   .inspect { grid-area: stage; justify-self: end; align-self: start; width: 310px; max-height: calc(100% - 90px); margin: 48px 10px 0 0; border: 1px solid var(--border); border-radius: 12px; z-index: 2; }
@@ -1141,6 +1142,8 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     var by = Math.max(0, Math.min(hi - room, lo - 20)); if (by < 1) by = Math.max(0, (lo + hi) / 2 - room / 2); view.x += by / view.s; render();
   }
   function panel() {
+    if (sel != null) $('mineAsk').hidden = true; // picking something on the map answers the question
+   
     quick(); uncover(); tickSoon(); if (sel !== tipSel) { tipSel = sel; if (sel != null) { clearTimeout(coachT); coachT = setTimeout(function () { placeCoach(); tips(); }, 400); } }
     var inList = $('list').contains(document.activeElement) ? document.activeElement.dataset : null;
     var o = get(sel), d = $('detail'), had = d.contains(document.activeElement) ? document.activeElement.id : null;
@@ -1611,7 +1614,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     ['Say what\'s there now', 'You\'ll get steps with dates for clearing it and sowing seed.', function () { return since('lawn').some(function (o) { return o.prep; }); }, function () { toLawn('f-grass'); }]);
   var STEP = { patch: 14, turf: 15, now: 16, pots: 13, find: 0, house: 1, shade: 2, sun: 3, bed: 4, plants: 5, view: 6, list: 7, prep: 8, old: 9, swap: 10, tree: 11, kind: 12 };
   function guide() {
-    $('nextUp').hidden = true; $('notMine').hidden = !!visiting || !doc.origin || !doc.bg || !!doc.bg.own; if (visiting || !doc.bg || sel) $('mineAsk').hidden = true; // picking something on the map answers the question
+    $('nextUp').hidden = true; $('notMine').hidden = !!visiting || !doc.origin || !doc.bg || !!doc.bg.own; if (visiting || !doc.bg) $('mineAsk').hidden = true;
     var G = $('guide'), path = GOALS[goal()][2].filter(function (k) { return k !== 'find' || !doc.blank || doc.origin; }).map(function (k) { return STEP[k]; }), n = path.map(function (i) { return STEPS[i][2](); }), now = n.indexOf(false);
     $('hello').hidden = !potsOpen && !!(started || visiting || viewing || doc.bg || doc.origin || doc.objs.length || doc.noGuide || doc.blank);
     G.hidden = !$('hello').hidden || !!visiting; if (G.hidden) { G.innerHTML = ''; return; }

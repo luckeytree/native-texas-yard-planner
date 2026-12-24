@@ -40,6 +40,16 @@ with sync_playwright() as pw:
         g.click("#toHome"); snap(g, n + "-6-two"); check(n + ": it's listed, as plain text", "Mom's <b>yard</b>" in g.inner_text("#homeBox") and g.locator("#homeBox b").count() == 0); g.click("[data-open]"); g.wait_for_timeout(1500); s3 = saved(g)
         check(n + ": opening it brings everything back, photo too", len(s3["objs"]) == 2 and s3["bg"] and s3["bg"]["w"] == 400 and "Microsoft" in s3["bg"]["homes"] and not shelf(g), (len(s3["objs"]), bool(s3["bg"]), len(shelf(g)))); check(n + ": and doesn't ask about the house", not g.is_visible("#mineAsk"))
         g.click("#toHome"); g.click("[data-to=new]"); g.wait_for_timeout(300); g.click("#toHome"); g.click("[data-drop]"); check(n + ": deleting asks first", "Delete for good?" in g.inner_text("#homeBox") and len(shelf(g)) == 1); g.click("[data-drop]"); g.wait_for_timeout(200); check(n + ": then deletes", not shelf(g)); g.keyboard.press("Escape"); check(n + ": Escape closes it", not g.is_visible("#homeBox")); g.close()
+    mode["point"] = True
+    for how in ("list", "map"):
+        g = page(1000, 700); find(g); was = g.is_visible("#mineAsk")
+        if how == "list": g.locator("#list [data-pick]").first.click()
+        else: m = g.locator("#map").bounding_box(); g.mouse.click(m["x"] + m["width"] / 2, m["y"] + m["height"] / 2)
+        g.wait_for_timeout(200); check(f"picking the house on the {how} clears the question", was and g.is_visible("#h-detail") and not g.is_visible("#mineAsk"), (was, g.is_visible("#h-detail"))); snap(g, "picked-" + how)
+        for w in (1000, 1100, 820): g.set_viewport_size({"width": w, "height": 700}); g.wait_for_timeout(150); q, i = g.locator("#quick").bounding_box(), g.locator(".inspect").bounding_box(); check(f"{w} wide: It matches is clear of the panel", q and q["x"] + q["width"] <= i["x"] + 1 and q["x"] >= 0, (q, i))
+        snap(g, "picked820-" + how); 
+        for w, h in ((390, 844), (844, 390)): g.set_viewport_size({"width": w, "height": h}); g.wait_for_timeout(150); q, m = g.locator("#f-fits").bounding_box(), g.locator("#map").bounding_box(); check("on a phone it's centered and on one line, " + str(w), q["height"] < 48 and abs(q["x"] + q["width"] / 2 - m["x"] - m["width"] / 2) < 3, q)
+        g.close()
     mode["point"] = False; g = page(390, 844, has_touch=True); find(g); s = saved(g); check("only the street found: shows the block and asks you to tap", "find your exact house. Tap it" in g.inner_text("#tip") and s["bg"]["w"] == 1200 and not s["objs"], g.inner_text("#tip")); snap(g, "street"); g.close()
     g = page(); g.add_init_script("""if (!localStorage.getItem('yardShelf')) localStorage.setItem('yardMap', JSON.stringify({objs:[{id:1,type:'tree',name:'Tree',x:0,y:0,r:9}],bg:null,origin:null}))"""); g.reload(); g.evaluate("Storage.prototype.setItem = function () { throw new Error('full'); }; 0"); g.click("#toHome"); g.click("[data-to=new]"); check("a full browser keeps your yard and says so", "out of room" in g.inner_text("#homeMsg") and g.evaluate("(()=>{const m=document.getElementById('homeMsg').getBoundingClientRect(),b=document.getElementById('homeBox').getBoundingClientRect();return m.top>=b.top&&m.bottom<=b.bottom})()") and g.locator("#list [data-pick]").count() == 1, g.inner_text("#homeMsg"))
     for w, h in ((1366, 768), (390, 844), (844, 390)):
