@@ -10,7 +10,7 @@ logs = root / a.logs; logs.mkdir(parents=True, exist_ok=True); py = [sys.executa
 SPLIT = {"test_gardens.py": [["--only", o] for o in ("1366", "375", "320", "rest")], "test_lesson_fit.py": [[*"dlt"], [*"pwz"]]}  # long ones, in pieces
 ARGS = {"test_view.py": ["scripts/test-yard.json"], "test_first.py": ["--shots", str(logs / "first")], "test_spot.py": ["--shots", str(logs / "spot")]}
 SLOW = {"test_gardens.py": 60, "test_lesson_fit.py": 80, "test_touch.py": 60, "test_first.py": 60, "test_map.py": 45, "test_oops.py": 45, "test_plants.py": 40, "test_view.py": 40, "test_keep.py": 35, "test_safe.py": 30}  # rough seconds, only to share the work out evenly
-OWN = {"test_sky.py", "test_account.py"}  # need things that aren't in the public copy
+OWN = {"test_sky.py", "test_account.py", "test_tell.py"}  # need things that aren't in the public copy
 runs = []
 for f in sorted([*here.glob("test_*.py"), *here.glob("test_*.js"), *here.glob("test_*.mjs")]):
     if f.name in OWN and not a.names or a.names and re.sub(r"^test_|\.\w+$", "", f.name) not in a.names: continue

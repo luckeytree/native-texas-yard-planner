@@ -52,8 +52,8 @@ with sync_playwright() as p:
     g = tab()
     for i in range(12): g.locator("#list [data-pick]").first.click(); g.clock.run_for(40000)
     check("a tap every 40 seconds is just reading", not said(g), said(g)); g.context.close()
-    g = tab(); g.evaluate("document.getElementById('demo').click()"); g.clock.run_for(500); empty(g, 8); check("the sample yard stays quiet", not said(g), said(g)); g.context.close()
-    g = tab(); g.evaluate("document.getElementById('practice').click()"); g.clock.run_for(3000); empty(g, 8); check("so does June's lesson", not said(g), said(g)); g.context.close()
+    g = tab(); g.evaluate("document.getElementById('demo').click()"); g.click("#nameForm [type=submit]"); g.clock.run_for(500); empty(g, 8); check("the sample yard stays quiet", not said(g), said(g)); g.context.close()
+    g = tab(); g.evaluate("document.getElementById('practice').click()"); g.click("#nameForm [type=submit]"); g.clock.run_for(3000); empty(g, 8); check("so does June's lesson", not said(g), said(g)); g.context.close()
     # phones
     for w, h, big in ((375, 667, 0), (320, 640, 2)):
         g = tab(w=w, h=h, has_touch=True, is_mobile=True)

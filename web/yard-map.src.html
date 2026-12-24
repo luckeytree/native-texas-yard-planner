@@ -86,6 +86,9 @@ h2 small { font-weight: 400; font-size: 14px; color: var(--muted); }
 #mineAsk { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); font-weight: 600; position: absolute; z-index: 2; left: 50%; bottom: 44px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); justify-content: center; } #mineAsk[hidden] { display: none; } #mineAsk span { display: flex; gap: 8px; }
 @media (min-width: 1151px) and (max-width: 1500px) { .app > .bar { column-gap: 6px; } .app > .bar .btn { padding-left: 9px; padding-right: 9px; } .app > .bar span { column-gap: 4px; } }
 #homeBox { border: 1px solid var(--border); border-radius: 16px; padding: 20px; color: var(--text); background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22); width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; } #homeBox h2 { margin: 0 0 10px; } #homeBox h3 { font-size: 15px; margin: 16px 0 6px; } #homeBox ul { list-style: none; margin: 0; padding: 0; } #homeBox li { display: flex; align-items: center; gap: 12px; } #homeBox .big { display: block; width: 100%; text-align: left; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin: 0 0 8px; cursor: pointer; } #homeBox .big.main { background: var(--accent-soft); border-color: var(--accent); } #homeBox .big:hover { border-color: var(--accent); background: var(--accent-soft); } #homeBox .big strong { display: block; font-size: 17px; } #homeBox .big span { font-size: 15px; color: var(--muted); } #homeBox li .big { flex: 1; min-width: 0; } #homeBox .big { overflow-wrap: anywhere; } #homeBox li .link { flex: none; min-height: 44px; padding: 0 6px; } #homeBox .small a { display: inline-block; padding: 12px 0; } #homeBox .btn, #homeBox input { min-height: 44px; } #homeMsg:not(:empty) { margin: 0 0 12px; }
+#homeBox .big .ok, .kept .ok { display: flex; align-items: center; gap: 6px; color: var(--accent); font-weight: 600; } #homeBox .big .ok { margin-top: 2px; } .ok svg { width: 1.1em; height: 1.1em; flex: none; } .ok.no, #homeBox .big .ok.no { color: var(--error); } #homeBox.asking > #homeList ~ * { display: none; } #homeBox li .link { width: 4.6em; text-align: left; } @media (pointer: coarse), (max-width: 480px) { #homeBox .small .link { display: inline-flex; align-items: center; min-height: 44px; text-align: left; } } #helloNote, #tip { overflow-wrap: anywhere; } #nameForm p { margin: 0 0 12px; } 
+@media (max-width: 420px) { #homeBox li { flex-wrap: wrap; gap: 0 12px; margin: 0 0 14px; } #homeBox li .link { width: auto; } #homeBox li .big { flex: 1 1 100%; margin: 0; } } #nameForm .row { margin-top: 12px; }
+.kept { margin: 4px 0 12px; font-size: 15px; overflow-wrap: anywhere; } .kept .link { min-height: 44px; }
 .goals .new { display: grid !important; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--accent-soft) !important; border-color: var(--accent) !important; } .goals .new img { background: none; } .goals + .or { margin: 4px 0; font-weight: 600; }
 ::highlight(unsaid) { color: transparent; }
 #lesson .row .link, #homeBox .row .link { min-height: 44px; padding: 0 6px; } #helloNote { margin: 0 0 10px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); font-size: 15px; } #helloNote:empty { display: none; } .swipe { display: none; }
@@ -249,6 +252,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   </div>
   <main class="side">
     <h1>{{map}}</h1>
+    <p id="kept" class="kept" hidden></p>
     <p class="small"><a href="learn.html">Learn about native plants</a><br><button type="button" class="link" id="practice">Practice in June's yard</button></p>
 
     <section id="guide" aria-labelledby="h-guide" hidden></section><p id="guideSay" class="hide" role="status"></p>
@@ -491,16 +495,22 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   function mark() { past.push(JSON.stringify(doc.objs)); if (past.length > 100) past.shift(); future = []; }
   function step(from, to) { if (!from.length) return; var was = doc.objs; to.push(JSON.stringify(doc.objs)); doc.objs = JSON.parse(from.pop()); selV = selQ = null; if (!get(sel)) sel = null; changed(); if (from === past) stuck(STUCK.undo(), doc.objs.find(function (o) { var w = o.pts && was.find(function (q) { return q.id === o.id; }); return w && w.pts && !o.locked && JSON.stringify(w.pts) !== JSON.stringify(o.pts); })); }
   var coachT, saveT, visiting = '', started = false, focusStep = false;
-  function changed() { if (STUCK) STUCK.moved(); if (ACCT && !visiting) ACCT.touched(); freshen(); rainSoon(); render(); panel(); guide(); clearTimeout(coachT); coachT = setTimeout(function () { placeCoach(); tips(); }, 400); if (!$('placeBox').innerHTML && doc.origin) placeCard(); viewSoon(); clearTimeout(saveT); saveT = setTimeout(store, 300); }
+  function changed() { keptLine(); if (STUCK) STUCK.moved(); if (ACCT && !visiting) ACCT.touched(); freshen(); rainSoon(); render(); panel(); guide(); clearTimeout(coachT); coachT = setTimeout(function () { placeCoach(); tips(); }, 400); if (!$('placeBox').innerHTML && doc.origin) placeCard(); viewSoon(); clearTimeout(saveT); saveT = setTimeout(store, 300); }
   function store() {
     if (visiting || onHold) return; // a sample or a shared design never replaces your own map
     keepPhotos(); var j = JSON.stringify(doc), now = raw();
-    if (now !== wrote) { if (j === ours) return; if (now) COPIES.put({ name: 'From your other tab', text: now }); } // another tab saved since this one last looked, so an idle tab stays out of its way and a busy one keeps a copy of it first
+    if (now !== wrote) { if (j === ours) { keptLine(); return; } if (now) COPIES.put({ name: 'From your other tab', text: now }); } // another tab saved since this one last looked, so an idle tab stays out of its way and a busy one keeps a copy of it first
     try { localStorage.setItem(KEY, j); wrote = j; ours = j; if (Date.now() - copied > 6e5) copy(doc); if ($('saveMsg').dataset.full) { msg('saveMsg', ''); delete $('saveMsg').dataset.full; } }
     catch (e) { msg('saveMsg', 'This browser couldn\'t save your map. Save a file so you don\'t lose it.', 'error'); $('saveMsg').dataset.full = '1'; }
+    keptLine();
   }
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   // Saved yards are never written over blindly. wrote is the save this tab last read or made, ours is this tab's map at that moment, onHold means a damaged save is still waiting to be copied.
   var COPIES = window.YardCopies, onHold = false, wrote = null, ours = '', copied = 0;
+  function savedMark() { var no = onHold || !!$('saveMsg').dataset.full; return '<span class="ok' + (no ? ' no">' : '">' + CHECK) + (onHold ? 'Not saved. Save a file so you don\'t lose it.' : no ? 'Latest changes not saved. Save a file so you don\'t lose them.' : 'Saved in this browser') + '</span>'; }
+  function keptLine() { // the yard's name, and whether it's saved, always at the top of the panel
+    var K = $('kept'); K.hidden = !!visiting || !worth(doc); var h = K.hidden ? '' : '<strong>' + esc(nameOf(doc)) + '</strong> <button type="button" class="link" id="nameIt">' + (doc.name ? 'Rename' : 'Name it') + '</button>' + savedMark(); if (K.dataset.h !== h) { K.dataset.h = h; K.innerHTML = h; }
+  }
   function raw() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   window.YardFile = saveAll; window.YardSaved = function () { if (visiting) return 'visiting'; if (onHold) return false; clearTimeout(saveT); store(); return raw() === JSON.stringify(doc) || JSON.stringify(doc) === ours; }; // web/oops.js asks this when something breaks
   function synced() { wrote = raw(); ours = JSON.stringify(doc); }
@@ -1840,7 +1850,6 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   }
 
   // ---------- the first few steps ----------
-  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   function some(t) { return doc.objs.some(function (o) { return t.indexOf(o.type) >= 0; }); }
   function did(k) { doc.did = doc.did || {}; doc.did[k] = true; }
   function planted() { return doc.objs.find(function (o) { return o.type === 'bed' && (o.plants || []).length || o.type === 'lawn' && o.turf; }); }
@@ -1913,6 +1922,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     var G = $('guide'), path = GOALS[goal()][2].filter(function (k) { return k !== 'find' || !doc.blank || doc.origin; }).map(function (k) { return STEP[k]; }), n = path.map(function (i) { return STEPS[i][2](); }), now = n.indexOf(false);
     $('hello').hidden = !potsOpen && !readyOpen && !!(started || visiting || viewing || doc.bg || doc.origin || doc.objs.length || doc.noGuide || doc.blank);
     if ($('hello').hidden) $('helloNote').textContent = ''; G.hidden = !$('hello').hidden || !!visiting; if (G.hidden) { G.innerHTML = ''; return; }
+    if (window.YardTell && !LSN && doc.goal && !doc.noGuide) window.YardTell.reached(goal(), path.map(function (i) { return Object.keys(STEP).find(function (k) { return STEP[k] === i; }); }), now);
     if (doc.noGuide || now < 0) { // done or hidden: one line that starts something new
       var in1 = document.activeElement && document.activeElement.id === 'goalPick'; G.innerHTML = '<label id="h-guide" for="goalPick">' + (now < 0 && doc.goal && !doc.noGuide ? 'That\'s every step. What\'s next?' : 'Walk me through') + '</label><select id="goalPick"><option value="">Choose something to do</option>' + Object.keys(GOALS).map(function (k) { return '<option value="' + k + '">' + GOALS[k][0] + '</option>'; }).join('') + '</select>'; if (in1) $('goalPick').focus(); return;
     }
@@ -1967,10 +1977,22 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   function worth(d) { return !!(d && (d.objs.length || d.bg || d.origin)); }
   function tally(d) { var B = d.objs.filter(function (o) { return o.type === 'bed'; }), n = B.length, k = B.reduce(function (t, o) { return t + (o.own || []).length; }, 0); return n ? n + (n === 1 ? ' bed' : ' beds') + (k ? ', ' + k + (k === 1 ? ' plant' : ' plants') : '') : 'No beds yet'; }
   function nameOf(d) { if (d.name) return d.name; var used = shelf().map(function (y) { return y.doc.name; }), n = 1; while (used.indexOf('Yard ' + n) >= 0) n++; return 'Yard ' + n; }
+  // Leaving a yard: make sure it's saved, and ask for a name the first time. ownSafe means go() already refuses to leave when the browser is full.
+  function leave(go, ownSafe) {
+    if (visiting || !worth(doc)) { go(); return; }
+    if (!window.YardSaved()) { if (ownSafe) { go(); return; } asking('Your latest changes aren\'t saved', '<p>This browser couldn\'t save them. Save a file before you leave this yard, or you\'ll lose them.</p><div class="row"><button type="button" class="btn primary" id="leaveFile">Save a file</button><button type="button" class="btn" id="leaveBack">Stay here</button><button type="button" class="link" id="leaveLose">Leave and lose these changes</button></div>'); $('leaveFile').onclick = function () { $('save').click(); msg('homeMsg', 'Look for the file in your downloads before you leave.', 'ok'); }; $('leaveBack').onclick = function () { $('homeBox').close(); }; $('leaveLose').onclick = function () { $('homeBox').close(); go(); }; return; }
+    if (doc.name) { go(); return; } nameYard(go, ownSafe);
+  }
+  function asking(title, h) { hideCoach(); $('homeBox').classList.add('asking'); $('h-home').textContent = title; $('homeList').innerHTML = h; msg('homeMsg', ''); if (!$('homeBox').open) $('homeBox').showModal(); $('homeBox').scrollTop = 0; $('h-home').focus(); }
+  function nameYard(go, ownSafe) {
+    asking(go ? 'Name this yard before you go' : doc.name ? 'Rename this yard' : 'Name this yard', '<form id="nameForm">' + (go ? '<p>It\'s saved in this browser. Type a name so it\'s easy to find later, or leave this blank to call it ' + esc(nameOf(doc)) + '.</p>' : '') + '<label for="yardName">Name</label><input id="yardName" type="text" maxlength="40" autocomplete="off" placeholder="' + esc(nameOf(doc)) + '" value="' + esc(doc.name || '') + '"><div class="row"><button type="submit" class="btn primary">' + (go ? 'Save name and continue' : 'Save name') + '</button><button type="button" class="btn" id="nameBack">' + (go ? 'Stay here' : 'Cancel') + '</button></div></form>');
+    if (!FINGER) $('yardName').focus(); $('nameBack').onclick = function () { $('homeBox').close(); };
+    $('nameForm').onsubmit = function (e) { e.preventDefault(); doc.name = $('yardName').value.trim().slice(0, 40) || nameOf(doc); store(); if (!go || ownSafe) openHome(); else $('homeBox').close(); if (go) leave(go, ownSafe); }; // Home stays open behind a switch, so it can say if there's no room
+  }
   // Swap in another yard. The one being put away is written first, so a full or closed browser can't lose either.
   function swapTo(id) {
     clearTimeout(saveT); if (visiting) home(); store(); clearTimeout(saveT);
-    var L = shelf(), it = id ? L.find(function (y) { return y.id === id; }) : null, was = nextId; nextId = 1; var next = it ? clean(it.doc) : blank(); if (!next) { nextId = was; return; } // a yard's things are numbered from 1
+    var L = shelf(), it = id ? L.find(function (y) { return y.id === id; }) : null, was = nextId, left = worth(doc) ? nameOf(doc) : ''; nextId = 1; var next = it ? clean(it.doc) : blank(); if (!next) { nextId = was; return; } // a yard's things are numbered from 1
     try {
       if (worth(doc)) { var a = lite(doc); copy(doc); L.push({ id: 'y' + Date.now(), when: Date.now(), photo: a.photo, homes: a.homes, doc: a.doc }); localStorage.setItem(SHELF, JSON.stringify(L)); }
       localStorage.setItem(KEY, JSON.stringify(next));
@@ -1978,7 +2000,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     if (it) try { localStorage.setItem(SHELF, JSON.stringify(shelf().filter(function (y) { return y.id !== id; }))); } catch (e) { /* it stays listed twice, which is harmless */ }
     endLesson(); if (viewing) setMode(false); $('homeBox').close(); $('mineAsk').hidden = true; doc = next; onHold = false; synced(); past = []; future = []; sel = null; started = false; potsOpen = readyOpen = false; $('pots').hidden = $('ready').hidden = $('where').hidden = true; $('ask').hidden = false; $('hello').setAttribute('aria-labelledby', 'h-hello');
     $('helloLoc').value = ''; ['airMsg', 'scanMsg', 'saveMsg', 'helloMsg'].forEach(function (i) { msg(i, ''); }); setTool('select'); showLoc(); changed(); fit(); if (stacked()) scrollTo(0, 0);
-    if (it && it.photo && doc.origin) loadAir({ lat: doc.origin.lat, lon: doc.origin.lon, near: true, again: true, homes: String(it.homes || '').slice(0, 40) }); if (!it && !$('hello').hidden) $('h-hello').focus(); return true;
+    if (it && it.photo && doc.origin) loadAir({ lat: doc.origin.lat, lon: doc.origin.lon, near: true, again: true, homes: String(it.homes || '').slice(0, 40) }); if (!it && !$('hello').hidden) { if (left) $('helloNote').textContent = left + ' is saved in this browser. You can open it from Home.'; $('h-hello').focus(); } else if (left) $('tip').textContent = left + ' is saved in this browser. You can open it from Home.'; return true;
   }
   // The same yard, notes and soil included, whatever empty defaults or key order each copy has picked up
   function same(a, b) {
@@ -2000,15 +2022,14 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   }
   function openHome() {
     if (onHold) { rescue(); return; } if (!visiting) store(); hideCoach(); msg('homeMsg', ''); var own = visiting ? mine() : doc, has = worth(own), L = shelf().sort(function (a, b) { return b.when - a.when; }), h = '';
-    if (has) h += '<button type="button" class="big main" data-to="back"><strong>' + (visiting ? 'Go back to my yard' : 'Keep working on this yard') + '</strong><span>' + esc(nameOf(own)) + '. ' + tally(own) + '.</span></button>';
-    if (L.length) h += '<h3>My other yards</h3><ul>' + L.map(function (y) { return '<li><button type="button" class="big" data-open="' + esc(y.id) + '"><strong>' + esc(y.doc.name || 'Yard') + '</strong><span>' + tally(y.doc) + '. Saved ' + new Date(y.when).toLocaleDateString([], { month: 'long', day: 'numeric' }) + '.</span></button><button type="button" class="link" data-drop="' + esc(y.id) + '" aria-label="Delete ' + esc(y.doc.name || 'Yard') + '">Delete</button></li>'; }).join('') + '</ul>';
-    h += '<h3>' + (has ? 'Or do something else' : 'Pick a place to start') + '</h3><button type="button" class="big" data-to="june"><strong>Practice in June\'s yard</strong><span>A step-by-step lesson. Your own yard won\'t change.</span></button><button type="button" class="big" data-to="new"><strong>Start a new yard</strong><span>' + (has ? 'This one moves to My other yards.' : 'We\'ll take you through it.') + '</span></button><button type="button" class="big" data-to="sample"><strong>Look around a sample yard</strong><span>See what a finished one looks like.</span></button><p class="small"><a href="learn.html">Learn about native plants</a></p>';
+    $('homeBox').classList.remove('asking'); $('h-home').textContent = has || L.length ? 'Your saved yards' : 'Where to?';
+    if (has || L.length) h += '<ul>' + (has ? '<li><button type="button" class="big main" data-to="back"><strong>' + esc(nameOf(own)) + '</strong><span>' + (visiting ? 'Go back to this yard' : 'Keep working on this yard') + '. ' + tally(own) + '.</span>' + savedMark() + '</button>' + (visiting ? '' : '<button type="button" class="link" data-to="name" aria-label="' + (own.name ? 'Rename ' : 'Name ') + esc(nameOf(own)) + '">' + (own.name ? 'Rename' : 'Name it') + '</button>') + '</li>' : '') + L.map(function (y) { return '<li><button type="button" class="big" data-open="' + esc(y.id) + '"><strong>' + esc(y.doc.name || 'Yard') + '</strong><span>' + tally(y.doc) + '. Saved ' + new Date(y.when).toLocaleDateString([], { month: 'long', day: 'numeric' }) + '.</span></button><button type="button" class="link" data-drop="' + esc(y.id) + '" aria-label="Delete ' + esc(y.doc.name || 'Yard') + '">Delete</button></li>'; }).join('') + '</ul>';
+    if (has || L.length) h += '<p class="small">' + (IOS ? 'On an iPhone or iPad, Safari can erase your saved yards if you go about a week without opening this page.' : ACCT ? '' : 'Your yards are only in this browser, on this device. Clearing the browser\'s data erases them.') + (has && !visiting ? ' <button type="button" class="link" data-to="file">Save a file to keep a copy</button>' : '') + '</p>';
+    h += '<h3>' + (has ? 'Or do something else' : 'Pick a place to start') + '</h3><button type="button" class="big" data-to="june"><strong>Practice in June\'s yard</strong><span>A step-by-step lesson. Your own yard won\'t change.</span></button><button type="button" class="big" data-to="new"><strong>Start a new yard</strong><span>' + (has ? !visiting && !window.YardSaved() ? 'Save a file of ' + esc(nameOf(own)) + ' first, so you don\'t lose your changes.' : esc(nameOf(own)) + ' stays saved here.' : 'We\'ll take you through it.') + '</span></button><button type="button" class="big" data-to="sample"><strong>Look around a sample yard</strong><span>See what a finished one looks like.</span></button><p class="small"><a href="learn.html">Learn about native plants</a></p>';
     if (L.length + (has ? 1 : 0) > 1) h += '<p><button type="button" class="btn" data-to="all">Save all my yards to a file</button></p>';
-    if (has && IOS) h += '<p class="small">On an iPhone or iPad, Safari can clear your map if you go about a week without opening it.' + (visiting ? '' : ' <button type="button" class="link" data-to="file">Save a file to keep it</button>') + '</p>';
-    if (has && !visiting) h += '<label for="yardName">Name of this yard</label><input id="yardName" type="text" maxlength="40" autocomplete="off" value="' + esc(nameOf(own)) + '">';
     h += '<p id="copiesAt" hidden><button type="button" class="btn" data-to="copies">Go back to an earlier copy</button></p>';
     if (ACCT) h += '<p><button type="button" class="btn" data-to="account">' + 'Your account' + '</button></p>';
-    $('homeList').innerHTML = h; goodCopies().then(function (C) { if ($('copiesAt')) $('copiesAt').hidden = !C.length; }); if (!$('homeBox').open) $('homeBox').showModal(); $('h-home').focus(); $('homeBox').scrollTop = 0; if ($('yardName')) $('yardName').onchange = function () { doc.name = this.value.trim().slice(0, 40) || undefined; store(); this.value = nameOf(doc); $('homeList').querySelector('.main span').textContent = nameOf(doc) + '. ' + tally(doc) + '.'; };
+    $('homeList').innerHTML = h; goodCopies().then(function (C) { if ($('copiesAt')) $('copiesAt').hidden = !C.length; }); if (!$('homeBox').open) $('homeBox').showModal(); $('h-home').focus(); $('homeBox').scrollTop = 0;
   }
   function stamp(t) { var d = new Date(t), today = new Date().toDateString() === d.toDateString(); return (today ? 'Today' : d.toLocaleDateString([], { month: 'long', day: 'numeric' })) + ', ' + d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
   async function goodCopies() { // the ones worth offering: they open, and they differ from what's on the map now
@@ -2016,7 +2037,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   }
   async function showCopies(say) {
     var C = await goodCopies(), G = C.filter(function (c) { return !c.broken; }), B = C.filter(function (c) { return c.broken; }); if (onHold) B.unshift({ id: -1, when: Date.now(), broken: true });
-    $('homeList').innerHTML = '<h3 id="h-copies" tabindex="-1">Earlier copies</h3>' + (G.length ? (worth(doc) ? '<p>Each one opens as its own yard, so the yard you have now stays.</p>' : '') + '<ul>' + G.map(function (c) { return '<li><button type="button" class="big" data-copy="' + c.id + '"><strong>' + esc(c.name) + '</strong><span>' + stamp(c.when) + '. ' + tally(c.doc) + '.</span></button></li>'; }).join('') + '</ul>' : say ? '' : '<p>There are no earlier copies to go back to.</p>') +
+    $('homeBox').classList.remove('asking'); $('h-home').textContent = 'Your saved yards'; $('homeList').innerHTML = '<h3 id="h-copies" tabindex="-1">Earlier copies</h3>' + (G.length ? (worth(doc) ? '<p>Each one opens as its own yard, so the yard you have now stays.</p>' : '') + '<ul>' + G.map(function (c) { return '<li><button type="button" class="big" data-copy="' + c.id + '"><strong>' + esc(c.name) + '</strong><span>' + stamp(c.when) + '. ' + tally(c.doc) + '.</span></button></li>'; }).join('') + '</ul>' : say ? '' : '<p>There are no earlier copies to go back to.</p>') +
       (B.length ? '<h3>Damaged</h3><p>' + (B.length > 1 ? 'These won\'t open, but someone who knows computers may be able to save parts of them.' : 'This one won\'t open, but someone who knows computers may be able to save parts of it.') + '</p><ul>' + B.map(function (c) { return '<li><button type="button" class="big" data-copy="' + c.id + '"><strong>Save the damaged file</strong><span>' + stamp(c.when) + '.</span></button></li>'; }).join('') + '</ul>' : '') +
       '<div class="row">' + (onHold ? '<button type="button" class="btn" id="copiesFresh">Start with an empty map</button>' : '<button type="button" class="btn" id="copiesBack">Back</button>') + (C.length && !onHold ? '<button type="button" class="link" id="copiesGone">' + (!G.length ? 'Delete the damaged ' + (B.length > 1 ? 'files' : 'file') : B.length ? 'Delete all copies, damaged ones too' : 'Delete all earlier copies') + '</button>' : '') + '</div>';
     if (!$('homeBox').open) $('homeBox').showModal(); msg('homeMsg', say || '', say ? 'error' : ''); $('h-copies').focus(); $('homeBox').scrollTop = 0;
@@ -2344,15 +2365,16 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   $('toHome').onclick = openHome; $('homeClose').onclick = function () { $('homeBox').close(); $('toHome').focus(); }; $('homeBox').onclick = function (e) { if (e.target === this) this.close(); };
   $('homeList').onclick = function (e) {
     var b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.open) { swapTo(b.dataset.open); return; }
+    if (b.dataset.open) { leave(function () { swapTo(b.dataset.open); }, true); return; }
     if (b.dataset.drop) { if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Really delete?'; b.setAttribute('aria-label', 'Really delete ' + b.parentNode.querySelector('strong').textContent + '?'); return; } var gone = shelf().find(function (y) { return y.id === b.dataset.drop; }), saved = Promise.resolve(false); try { if (gone) saved = copy(clean(gone.doc) || blank()); localStorage.setItem(SHELF, JSON.stringify(shelf().filter(function (y) { return y.id !== b.dataset.drop; }))); } catch (x) { return; } saved.then(function (ok) { openHome(); msg('homeMsg', ok ? 'Deleted. Changed your mind? Choose Go back to an earlier copy.' : 'Deleted.', 'ok'); }); return; }
     if (b.dataset.copy) { openCopy(+b.dataset.copy); return; } if (b.id === 'copiesBack') { openHome(); return; } if (b.id === 'copiesFresh') { onHold = false; store(); msg('saveMsg', ''); $('homeBox').close(); guide(); return; }
     if (b.id === 'copiesGone') { if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'Delete them all for good?'; return; } COPIES.wipe().then(function (ok) { openHome(); msg('homeMsg', ok ? 'Deleted.' : 'They couldn\'t be deleted. Reload the page and try again.', ok ? 'ok' : 'error'); }); return; }
-    var to = b.dataset.to; if (to === 'copies') { showCopies(); return; } if (to === 'account') { $('homeBox').close(); ACCT.open(); return; } if (to === 'all') { saveAll(); msg('homeMsg', 'Saved to your downloads as my-yards.json. To use it later, choose Open a file, under Save.', 'ok'); $('homeBox').scrollTop = 0; return; } if (to === 'file') { $('save').click(); msg('homeMsg', 'File saved. To use it later, choose Open a file, under Save.', 'ok'); $('homeBox').scrollTop = 0; return; } if (to === 'new') { if (worth(visiting ? mine() : doc)) swapTo(''); else { $('homeBox').close(); if (visiting) mineNow(); } return; }
-    $('homeBox').close(); if (to === 'back') { if (visiting) mineNow(); return; } if (LSN) mineNow(); if (to === 'june') startLesson('june'); else if (to === 'sample') $('helloDemo').click();
+    var to = b.dataset.to; if (to === 'copies') { showCopies(); return; } if (to === 'name') { nameYard(); return; } if (to === 'account') { $('homeBox').close(); ACCT.open(); return; } if (to === 'all') { saveAll(); msg('homeMsg', 'Saved to your downloads as my-yards.json. To use it later, choose Open a file, under Save.', 'ok'); $('homeBox').scrollTop = 0; return; } if (to === 'file') { $('save').click(); msg('homeMsg', 'File saved. To use it later, choose Open a file, under Save.', 'ok'); $('homeBox').scrollTop = 0; return; } if (to === 'new') { if (worth(visiting ? mine() : doc)) leave(function () { swapTo(''); }, true); else { $('homeBox').close(); if (visiting) mineNow(); } return; }
+    $('homeBox').close(); if (to === 'back') { if (visiting) mineNow(); return; } if (LSN) mineNow(); if (to === 'june') $('practice').click(); else if (to === 'sample') $('helloDemo').click();
   };
   $('mineYes').onclick = function () { $('mineAsk').hidden = true; $('tip').textContent = 'Good. If the outline on your house doesn\'t line up with the photo, drag it until it does.'; svg.focus({ preventScroll: true }); }; $('mineNo').onclick = $('notMine').onclick = function () { findMine(''); };
-  $('helloLesson').onclick = $('practice').onclick = function () { startLesson('june'); };
+  $('helloLesson').onclick = $('practice').onclick = function () { leave(function () { startLesson('june'); }); };
+  $('kept').onclick = function (e) { if (e.target.id === 'nameIt') nameYard(); };
   $('helloPic').onclick = function () { $('ownPic').click(); };
   $('goals').onclick = function (e) { var b = e.target.closest('[data-goal]'); if (!b) return; aim(b.dataset.goal); if (b.dataset.goal === 'pots') { askPots(); return; } if (b.dataset.goal === 'ready') { askReady(); return; } $('ask').hidden = true; $('where').hidden = false; $('hello').setAttribute('aria-labelledby', 'h-where'); $('whereWhy').textContent = 'You\'ll see it from above, and we\'ll look up your soil and frost dates.'; if (matchMedia('(pointer: coarse)').matches) $('h-where').focus(); else $('helloLoc').focus(); };
   $('potsSun').innerHTML = options([['', 'Choose one']].concat(LIGHTS.slice(1)), ''); $('potsSize').innerHTML = options(Object.keys(POT.SIZES).map(function (k) { return [k, POT.SIZES[k][0]]; }), 'medium'); $('potsGo').onclick = setPots; $('potsWhere').onchange = function () { $('potsHeavy').hidden = this.value !== 'deck'; };
@@ -2366,7 +2388,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     msg('helloMsg', ''); $('loc').value = $('helloLoc').value.trim(); doc.origin = { lat: o.lat, lon: o.lon }; changed(); loadAir(o);
   });
   $('helloBlank').onclick = function () { doc.blank = true; doc.noGuide = false; doc.objs = []; $('hello').hidden = true; started = true; guide(); $('tip').textContent = 'Start by drawing your house: choose House, then drag from one corner to the opposite corner. Or go straight to Bed.'; document.querySelector('[data-tool=house]').focus(); };
-  $('helloDemo').onclick = $('demo').onclick = function () { if (visiting !== 'sample') visit(clean(JSON.parse(JSON.stringify(window.SampleYard))), 'sample'); };
+  $('helloDemo').onclick = $('demo').onclick = function () { if (visiting !== 'sample') leave(function () { visit(clean(JSON.parse(JSON.stringify(window.SampleYard))), 'sample'); }); };
   $('paperCal').onclick = careFile;
   $('planGo').onclick = function () { openPaper('plan'); }; $('tripGo').onclick = function () { openPaper('trips'); }; $('careGo').onclick = function () { openPaper('care'); }; $('hoaGo').onclick = function () { openPaper('hoa'); };
   document.querySelectorAll('.paperBar [data-page]').forEach(function (b) { b.onclick = function () { if ($('paper').dataset.page !== b.dataset.page) showPage(b.dataset.page); }; });
@@ -2375,7 +2397,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   $('paper').addEventListener('keydown', function (e) { if (e.key === 'Escape') closePaper(); e.stopPropagation(); });
   $('share').onclick = shareLink; window.addEventListener('hashchange', openShared); openShared(); if (ACCT) ACCT.start(acctHooks());
   $('loc').addEventListener('change', function () { if (doc.sunOn) changed(); });
-  setTool('select'); fit(); freshen(); guide();
+  setTool('select'); fit(); freshen(); keptLine(); guide();
   if (moved) { var mv = takeIn(moved); if (!mv.full) try { localStorage.removeItem('yardIncoming'); } catch (e) { /* asked again next time */ } openHome(); msg('homeMsg', mv.full ? 'This browser is out of room, so your yards from the old site couldn\'t be added. They\'re still safe there.' : mv.added ? 'Your ' + (mv.added === 1 ? 'yard is' : mv.added + ' yards are') + ' here from the old site.' : 'Your yards from the old site were already here.', mv.full ? 'error' : 'ok'); }
   if (!$('hello').hidden && !matchMedia('(pointer: coarse)').matches) $('helloLesson').focus({ preventScroll: true });
   new ResizeObserver(render).observe(svg);

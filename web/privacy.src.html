@@ -12,6 +12,7 @@ section { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 
 <h1>Your privacy</h1>
 <p class="first">Your saved yards stay on your device unless you share them. There are no accounts, no ads and no cookies, and we don't track who uses these pages.</p>
 <section><h2>What stays with you</h2><div><ul><li>Your yards, your photos and your sun scans are saved in this browser, on this device. We never get a copy.</li><li>The map also keeps a few earlier copies of each yard here, so you can go back if something goes wrong.</li><li>If you seem stuck, the map may offer a tip. It works that out here in your browser, and nothing about it is sent.</li><li>That also means we can't get them back for you. Clearing your browser's data erases your yards and the copies. On an iPhone or iPad, Safari can also clear them if you go about a week without opening the map. To keep your own file, use <strong>Save a file</strong> on the map.</li></ul></div></section>
+<!--COUNTS-->
 <section><h2>Where your address goes</h2><div><p>When you look up your yard, your browser asks these public services directly.</p>
 <!--TELL-->
 <p>Like any website, each one can see your internet address. They have their own privacy rules.</p></div></section>
@@ -36,5 +37,6 @@ section { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 
     $('yes').onclick = async function () { this.disabled = true; var ok = await COPIES.wipe(); KEYS.forEach(function (k) { try { localStorage.removeItem(k); } catch (e) { /* nothing there */ } }); await look(); start(); $('has').textContent = ok ? 'Erased. If the map is open in another tab, close that tab too.' : 'Your yards and scans are erased. We couldn\'t check that the earlier copies are gone, so reload this page to see.'; $('has').tabIndex = -1; $('has').focus(); };
   }
   start(); look();
+  if ($('counted')) (function () { var T = window.YardTell, c = $('counted'); function say() { c.checked = !T.off(); $('countSay').textContent = T.asked() ? 'Your browser asks sites not to track you, so we don\'t count you.' : ''; c.disabled = T.asked(); } c.onchange = function () { if (!T.choose(c.checked)) $('countSay').textContent = 'Your browser wouldn\'t save that choice.'; else say(); }; say(); })();
 })();
 </script></body></html>
