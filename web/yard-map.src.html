@@ -267,6 +267,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       <p class="hint">Anyone with the link can see your design, the names you gave things, and your general area, within about half a mile. It leaves out your photo, your scans and your exact location.</p>
       <div id="saveMsg" class="msg" role="status" aria-live="polite"></div>
     </section>
+    <p class="small"><!--PROJECT--></p>
   </main>
 
   <div class="stage">
@@ -742,7 +743,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   function rainOff() { rain.on = false; rainHalt(); if (rain.stop) rain.stop(); rain.stop = null; rain.frames = []; rain.cv = null; rain.res = null; rain.key = ''; $('rainTime').hidden = true; $('rainSay').innerHTML = ''; $('rainGo').textContent = 'Make it rain'; if (V) V.water(null); }
   function rainHalt() { clearTimeout(rain.timer); rain.playing = false; $('rainGo').textContent = rain.frames.length ? 'Play it again' : 'Make it rain'; if (V && viewing) rainWater(); }
   async function rainLook() {
-    var b = $('rainLook'), P = rainSpots(), R = RN.reach(P); b.disabled = true; b.textContent = 'Looking it up...'; $('rainNeed').textContent = 'This can take a few seconds.';
+    var b = $('rainLook'), P = rainSpots(), R = RN.reach(P); b.disabled = true; b.textContent = 'Looking it up...'; $('rainNeed').textContent = 'This can take up to a minute.';
     try {
       if (visiting) { var z = new Float64Array(R.n * R.n); for (var i = 0; i < z.length; i++) { var x = (i % R.n) / R.n - 0.5, y = (i / R.n | 0) / R.n - 0.5; z[i] = -1.1 * y - 0.25 * x - 0.16 * Math.exp(-(Math.pow(x + 0.13, 2) + Math.pow(y + 0.2, 2)) * 160); } rain.ground = { z: z, w: R.n, h: R.n }; }
       else { var s = RN.spot(place(), R), got = await RN.grid(s.lat, s.lon, R.n, R.side * 0.3048); if (got.flat) throw new Error('flat'); rain.ground = got; }

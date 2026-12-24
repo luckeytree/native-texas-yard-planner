@@ -25,7 +25,7 @@
     return { w: w, h: h, z: z };
   }
   async function grid(lat, lon, n, side) {
-    var r = await fetch(url(lat, lon, n, side), { signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error('status ' + r.status);
+    var u = url(lat, lon, n, side), ask = function () { return fetch(u, { signal: AbortSignal.timeout(20000) }); }, r = await ask().catch(ask); // the service can be slow to wake, so ask twice if (!r.ok) throw new Error('status ' + r.status);
     var d = read(await r.arrayBuffer()), min = Infinity, max = -Infinity; d.z.forEach(function (q) { min = Math.min(min, q); max = Math.max(max, q); });
     if (!(min > -500 && max < 7000)) throw new Error('no elevation here');
     d.cell = side / n; d.flat = max - min < 0.005; return d; // flat: probably water, or nothing measured
