@@ -84,7 +84,7 @@
   },
   "deer": {
    "level": "sometimes",
-   "text": "Deer may graze it.{3,2}"
+   "text": "Deer may graze it,{3} though NC State calls it deer resistant.{2}"
   },
   "scent": null,
   "fruit": "A stiff, upright, bristly seed head about 3 to 6 inches long that turns tan.{3,5}",

@@ -1056,10 +1056,10 @@
   "scent": null,
   "fruit": "Small clustered fruit ripens to black in spring and early summer.{2,3}",
   "grow": [
-   "Plants form on their own where stem tips touch the soil. Dig one up once it has rooted.{2}",
+   "Dig up a clump and split it, or grow new roots on pieces of stem.{2}",
    "Seed needs a spell of cold before it will sprout. Sow it in early fall.{1}"
   ],
-  "look": "Without touching, look along a stem for red bristles with tiny beads on their tips, mixed with curved prickles.{2}",
+  "look": "Without touching, look along a trailing stem for sharp bristles and prickles.{2}",
   "src": [
    [
     "Native Plant Society of Texas",
@@ -1740,7 +1740,7 @@
   "grow": [
    "Collect acorns in fall and sow them fresh, or chill them damp for a few months and sow in spring.{1}"
   ],
-  "look": "Find a leaf with two big square side lobes and see the cross shape. Feel its rough top side.{2,3}",
+  "look": "Find a leaf with two big square side lobes and see the cross shape.{2,3}",
   "src": [
    [
     "Native Plant Society of Texas",
