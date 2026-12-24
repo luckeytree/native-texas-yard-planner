@@ -1,5 +1,5 @@
-"""At every lesson step, on six screen sizes: is the thing June or Pearl points at on screen, uncovered, and is their card on screen too?
-Usage: python scripts/test_lesson_fit.py [d l t p w z] [--shots DIR]"""
+"""At every lesson step, on six screen sizes and with the biggest text: is the thing June or Pearl points at on screen, uncovered, and is their card on screen too?
+Usage: python scripts/test_lesson_fit.py [d l t p w z b] [--shots DIR]"""
 import functools, http.server, json, pathlib, sys, threading
 from playwright.sync_api import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; A = sys.argv[1:]; shots = pathlib.Path(A[A.index("--shots") + 1]) if "--shots" in A else None
@@ -7,7 +7,7 @@ if shots: shots.mkdir(parents=True, exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Q, directory=str(root / __import__("os").environ.get("YARD_SITE", "site")))); threading.Thread(target=srv.serve_forever, daemon=True).start(); url = f"http://127.0.0.1:{srv.server_port}/yard-map.html"
-VP = {"d": ((1440, 900), False), "l": ((1024, 768), False), "t": ((820, 1180), True), "p": ((390, 844), True), "w": ((844, 390), True), "z": ((640, 400), False)}; ok = True
+VP = {"d": ((1440, 900), False), "l": ((1024, 768), False), "t": ((820, 1180), True), "p": ((390, 844), True), "w": ((844, 390), True), "z": ((640, 400), False), "b": ((412, 800), True)}; ok = True
 SEE = """() => { const free = e => { const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, h = document.elementFromPoint(x, y); return h && (h === e || e.contains(h) || (e.labels && [...e.labels].some(l => l.contains(h)))) ? 'ok' : 'hidden by ' + (h ? h.id || h.className || h.tagName : 'the edge'); };
  const L = document.getElementById('lesson'), b = L.getBoundingClientRect(), g = L.querySelector('.go, .show'); return { lit: [...document.querySelectorAll('.lit')].map(e => [e.id || e.dataset.tool || e.dataset.pick, free(e)]), card: b.top >= 0 && b.bottom <= innerHeight + 1, clip: L.scrollHeight - L.clientHeight, btn: g ? free(g) : '-', wide: document.documentElement.scrollWidth - innerWidth, h: Math.round(b.height) }; }"""
 def run(p, tag):
@@ -25,6 +25,7 @@ def run(p, tag):
         global ok
         q = at(x, y); f = g.evaluate("([x, y]) => { const e = document.elementFromPoint(x, y); return !!e && !!e.closest('#map') || (e ? e.id || e.className || e.tagName : 'edge'); }", q); ok = ok and f is True; print("PASS" if f is True else "FAIL", tag, n, "spot is free", f, [round(v) for v in q], flush=True); return q
     try:
+        if tag == "b": g.goto(url.replace("yard-map", "learn")); g.evaluate("localStorage.setItem('yard-see-v1', JSON.stringify({ big: 2, strong: true }))")
         g.goto(url); g.wait_for_selector("#helloLesson"); g.wait_for_timeout(300)
         if shots: g.screenshot(path=str(shots / f"{tag}-first.png"))
         r = g.evaluate("(() => { const h = document.getElementById('hello'); return h.scrollHeight - h.clientHeight; })()"); ok = ok and r <= 1; print("PASS" if r <= 1 else "FAIL", tag, "first screen fits", r)
