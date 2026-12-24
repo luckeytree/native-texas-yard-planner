@@ -42,7 +42,7 @@ jobs:
       - name: Build the site
         run: |
           python scripts/build_site.py
-          cp -rn out/photos/plants out/photos/weeds out/photos/lesson-yard.jpg site/
+          cp -r --update=none out/photos/plants out/photos/weeds out/photos/lesson-yard.jpg site/
       - name: Run the tests
         run: python scripts/run_tests.py --part ${{ matrix.part }}/4
       - if: failure()
