@@ -18,6 +18,9 @@ with sync_playwright() as p:
     said = lambda: g.inner_text("#lesson"); lit = lambda: g.evaluate("[...document.querySelectorAll('.lit')].map(e => e.id || e.dataset.tool || e.dataset.pick || e.tagName).join()")
     def step(n, words, target):
         g.wait_for_timeout(250); check(f"step {n} asks", words in said() and f"Step {n} of" in said(), said()); check(f"step {n} points the way", lit() == target if target else lit() != "", lit()); snap(f"june{n}")
+    def until(word):  # she answers once the view has redrawn, which takes longer on a slow computer
+        try: g.wait_for_function("w => document.getElementById('lesson').innerText.includes(w)", arg=word, timeout=15000)
+        except Exception: pass  # the check after this says what she said instead
     def nxt(words): g.wait_for_selector("#lesson .go", timeout=20000); g.wait_for_timeout(150); check("she answers", words in said(), said()); g.click("#lesson .go")
     snap("first"); g.click("#helloLesson"); g.wait_for_timeout(500); check("June says hello", "June" in said() and g.is_hidden("#hello") and g.evaluate("document.activeElement.classList.contains('go')"), said()); snap("june0"); g.click("#lesson .go")
     step(1, "Sun layer", "sunBtn"); g.click("#sunBtn"); nxt("pecan")
@@ -26,7 +29,7 @@ with sync_playwright() as p:
     step(3, "Suggest a planting", "f-mix"); g.click("#f-mix"); nxt("light")
     step(4, "toxic", None); check("Biscuit shows up", "Biscuit" in said()); g.click("#mixMore summary") if not g.is_visible("#f-safe") else None; g.wait_for_timeout(150); g.check("#f-safe"); g.wait_for_timeout(400); snap("june4b")
     if not g.is_visible("#lesson .go"): check("then swap the toxic ones", "Try another mix" in said() and lit() == "f-mix", said()); g.click("#f-mix"); g.wait_for_timeout(600)
-    nxt("no list catches"); step(5, "Press View", "toView"); g.click("#toView"); g.wait_for_selector("#view:not([hidden])", timeout=60000); g.wait_for_timeout(1500); check("then the season", "Time of year" in said() and lit() == "vWhen", said()); snap("june5b"); g.select_option("#vWhen", "1"); g.wait_for_timeout(400); check("winter gets a winter answer", "winter" in said() and "better than" not in said(), said()); g.select_option("#vWhen", "10"); g.wait_for_timeout(400); check("fall too", "fall" in said(), said()); g.select_option("#vWhen", "4"); nxt("better")
+    nxt("no list catches"); step(5, "Press View", "toView"); g.click("#toView"); g.wait_for_selector("#view:not([hidden])", timeout=60000); g.wait_for_timeout(1500); check("then the season", "Time of year" in said() and lit() == "vWhen", said()); snap("june5b"); g.select_option("#vWhen", "1"); until("winter"); check("winter gets a winter answer", "winter" in said() and "better than" not in said(), said()); g.select_option("#vWhen", "10"); until("fall"); check("fall too", "fall" in said(), said()); g.select_option("#vWhen", "4"); nxt("better")
     step(6, "shopping list", "f-list"); g.click("#f-list"); g.wait_for_timeout(300); check("the list opens over it", g.is_visible("#sheet")); g.click("#paperClose"); g.wait_for_timeout(400); check("a warm finish", "Thank you" in said() and g.locator("#lesson [data-end]").count() == 4, said()); snap("june-end")
     check("nothing was saved over your map", g.evaluate("(JSON.parse(localStorage.getItem('yardMap') || '{\"objs\":[]}').objs || []).length") == 0)
     g.click("[data-end=pearl]"); g.wait_for_timeout(900); check("Pearl brings a picture", "Pearl" in said(), said()); snap("pearl0"); g.click("#lesson .go"); g.wait_for_timeout(300)

@@ -37,6 +37,13 @@ jobs:
           node-version: 24
       - run: pip install playwright==1.63.0 pillow==13.0.0
       - run: playwright install --with-deps chromium
+      # The usual font here is much wider than the ones on phones and laptops, so use Android's.
+      - name: Add the Android font
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq fonts-roboto
+          mkdir -p ~/.config/fontconfig
+          printf '%s' '<fontconfig><match target="pattern"><test name="family"><string>system-ui</string></test><edit name="family" mode="prepend" binding="strong"><string>Roboto</string></edit></match><match target="pattern"><test name="family"><string>sans-serif</string></test><edit name="family" mode="prepend" binding="strong"><string>Roboto</string></edit></match></fontconfig>' > ~/.config/fontconfig/fonts.conf
+          fc-cache -f && fc-match system-ui && fc-match sans-serif
       - run: npm ci --ignore-scripts
         working-directory: viewer
       - name: Build the site
