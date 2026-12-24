@@ -1,8 +1,8 @@
-// A design as a short piece of text for a link. The photo, scans and exact location stay behind.
+// A design as a short piece of text for a link. The photo, scans, notes and exact location stay behind.
 (function (g) {
   'use strict';
   function slim(d) {
-    var o = { objs: d.objs.filter(function (q) { return q.type !== 'scan'; }).map(function (q) { var n = Object.assign({}, q); delete n.id; delete n.locked; ['pts', 'own'].forEach(function (k) { if (Array.isArray(n[k])) n[k] = n[k].map(function (p) { return Array.isArray(p) ? p.map(near) : Object.assign({}, p, { x: near(p.x), y: near(p.y) }); }); }); ['x', 'y'].forEach(function (k) { if (typeof n[k] === 'number') n[k] = near(n[k]); }); return n; }) };
+    var o = { objs: d.objs.filter(function (q) { return q.type !== 'scan'; }).map(function (q) { var n = Object.assign({}, q); delete n.id; delete n.locked; delete n.grow; ['pts', 'own'].forEach(function (k) { if (Array.isArray(n[k])) n[k] = n[k].map(function (p) { return Array.isArray(p) ? p.map(near) : Object.assign({}, p, { x: near(p.x), y: near(p.y) }); }); }); ['x', 'y'].forEach(function (k) { if (typeof n[k] === 'number') n[k] = near(n[k]); }); return n; }) };
     ['turn', 'lawn', 'sunOn', 'sunWhen'].forEach(function (k) { if (d[k] != null) o[k] = d[k]; });
     if (d.origin) o.origin = { lat: rough(d.origin.lat), lon: rough(d.origin.lon) }; // about half a mile: close enough for the sun, not for finding the house
     if (d.place) { o.place = JSON.parse(JSON.stringify(d.place)); o.place.at = d.place.at.map(rough); }

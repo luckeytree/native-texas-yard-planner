@@ -1,0 +1,32 @@
+"""Standing in the yard and watching a year. python scripts/test_walk.py [yard.json] [--shots DIR]"""
+import functools, http.server, json, os, pathlib, sys, tempfile, threading
+from playwright.sync_api import sync_playwright
+root = pathlib.Path(__file__).resolve().parent.parent; shots = pathlib.Path(sys.argv[sys.argv.index("--shots") + 1]) if "--shots" in sys.argv else None; ok = True; mine = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith(".json") else None
+if shots: shots.mkdir(parents=True, exist_ok=True)
+def check(n, g, d=""):
+    global ok; ok = ok and bool(g); print(("PASS " if g else "FAIL ") + n + " : " + str(d)[:260])
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=str(root / os.environ.get("YARD_SITE", "site")))); threading.Thread(target=srv.serve_forever, daemon=True).start(); url = f"http://127.0.0.1:{srv.server_port}/yard-map.html"
+bed = {"id": 2, "type": "bed", "name": "Back bed", "mulch": 3, "soil": 0, "light": "full", "pts": [[10, 45], [30, 45], [30, 53], [10, 53]], "plants": ["coneflower", "sage", "bluestem", "blackfoot"]}
+yard = {"app": "yard-map", "v": 1, "origin": {"lat": 32.78, "lon": -96.8}, "noGuide": True, "objs": [{"id": 1, "type": "house", "name": "House", "tall": 18, "pts": [[0, 0], [50, 0], [50, 30], [0, 30]]}, bed, {"id": 3, "type": "tree", "name": "Live oak", "x": 42, "y": 62, "r": 11, "tall": 24, "kind": "liveoak", "evergreen": True}, {"id": 4, "type": "fence", "name": "Fence", "tall": 6, "pts": [[-5, 80], [60, 80]]}]}
+with sync_playwright() as p:
+    b = p.chromium.launch(channel="chromium", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"]); errs = []; snap = lambda g, n: shots and g.screenshot(path=str(shots / (n + ".png")))
+    def start(d, w, h, **k):
+        c = b.new_context(viewport={"width": w, "height": h}, **k); c.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort()); g = c.new_page(); g.on("pageerror", lambda e: errs.append(str(e))); g.goto(url); f = pathlib.Path(tempfile.mkdtemp()) / "y.json"; f.write_text(d if isinstance(d, str) else json.dumps(d), encoding="utf-8"); g.set_input_files("#open", str(f)); g.wait_for_timeout(700); g.click("#toView"); g.wait_for_function("window.__yardView && !document.getElementById('view').hidden", timeout=60000); g.wait_for_timeout(1800); return g
+    me = lambda g: g.evaluate("__yardView.me()")
+    for w, h, k in ((1366, 768, {}), (375, 667, {"has_touch": True, "is_mobile": True}), (320, 524, {"has_touch": True, "is_mobile": True})):
+        t = f"{w}: "; g = start(yard, w, h, **k); check(t + "from above, no walking buttons", g.is_hidden("#vFwd") and g.is_visible("#vLeft")); snap(g, f"{w}-above"); g.click("#vWalk"); g.wait_for_timeout(500); m = me(g); snap(g, f"{w}-house")
+        check(t + "starts by the house", m["on"] and g.input_value("#vStand") == "h2" and 30 < m["at"][1] < 36, m); g.select_option("#vStand", "b2"); g.wait_for_timeout(400); m = me(g); c = [20, 49]; near = ((m["at"][0] - c[0]) ** 2 + (m["at"][1] - c[1]) ** 2) ** 0.5; check(t + "in front of the bed", 10 < near < 24, [m, near]); snap(g, f"{w}-bed")
+        on = g.evaluate("(() => { const v = __yardView.screen(20, 49), b = document.getElementById('view').getBoundingClientRect(); return v[0] > b.left && v[0] < b.right && v[1] > b.top && v[1] < b.bottom; })()"); check(t + "and looking at it", on); a = me(g)["at"]; g.click("#vBack"); g.wait_for_timeout(300); z = me(g)["at"]; check(t + "step back moves you", ((a[0] - z[0]) ** 2 + (a[1] - z[1]) ** 2) ** 0.5 > 1, [a, z])
+        for _ in range(30): g.click("#vBack") if w == 1366 else g.evaluate("__yardView.walk(-4)")
+        q = me(g)["at"]; check(t + "can't back into the house or off the lot", not (0 < q[0] < 50 and 0 < q[1] < 30) and -30 < q[0] < 90 and -30 < q[1] < 110, q); check(t + "nothing runs off the side", g.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"))
+        g.select_option("#vStand", "b2"); g.click("#vYear"); g.wait_for_timeout(300); s = g.inner_text("#tip"); check(t + "a year starts in the season picked", s.startswith("July") and "In bloom" in s, s); g.wait_for_timeout(1700); check(t + "then moves on a month", g.inner_text("#tip").startswith("August"), g.inner_text("#tip")); g.click("#vYear"); check(t + "and can be stopped", g.inner_text("#vYear") == "Watch a year" and not g.inner_text("#tip").startswith("Aug"))
+        g.click("#vWalk"); check(t + "back above", not me(g)["on"] and g.is_visible("#vLeft") and g.inner_text("#vWalk") == "Stand in the yard")
+    g = start(yard, 1366, 768); g.click("#vWalk"); g.select_option("#vStand", "b2"); g.wait_for_timeout(400); g.focus("#view"); a = me(g); g.keyboard.press("ArrowRight"); g.keyboard.press("ArrowUp"); g.wait_for_timeout(300); z = me(g); check("arrow keys turn and walk", z["way"] > a["way"] and z["at"] != a["at"], [a, z]); bx = g.locator("#view").bounding_box(); g.mouse.move(bx["x"] + 300, bx["y"] + 200); g.mouse.down(); g.mouse.move(bx["x"] + 400, bx["y"] + 210, steps=5); g.mouse.up(); check("dragging looks around", me(g)["way"] < z["way"])
+    g.select_option("#vStand", "b2"); g.wait_for_timeout(300); a = me(g)["at"]; bx = g.locator("#view").bounding_box(); g.mouse.click(bx["x"] + bx["width"] / 2, bx["y"] + bx["height"] - 12); g.wait_for_timeout(1200); check("clicking the ground walks there", me(g)["at"] != a, [a, me(g)["at"]]); g.select_option("#vStand", "b3"); g.wait_for_timeout(400); snap(g, "tree"); g.select_option("#vWhen", "10"); g.fill("#vHour", "18"); g.select_option("#vStand", "b2"); g.wait_for_timeout(500); snap(g, "dusk"); g.click("#toPlan"); g.click("#toView"); g.wait_for_timeout(900); check("leaving View ends it", not me(g)["on"] and g.is_visible("#vLeft"))
+    solo = {"app": "yard-map", "v": 1, "blank": True, "noGuide": True, "objs": [dict(bed, pts=[[-6, -3], [6, -3], [6, 3], [-6, 3]])]}; g = start(solo, 1366, 768); g.click("#vWalk"); g.wait_for_timeout(500); snap(g, "solo"); m = me(g); check("one bed and nothing else still works", m["on"] and abs(m["at"][1]) > 6, m)
+    if mine:
+        g = start(open(mine, encoding="utf-8").read(), 1366, 768); g.click("#vWalk"); g.wait_for_timeout(700); snap(g, "real-1"); n = g.locator("#vStand option").count(); g.select_option("#vStand", index=min(2, n - 1)); g.wait_for_timeout(600); snap(g, "real-2"); check("works in a full yard", me(g)["on"], n)
+    check("no page errors", not errs, errs[:3]); b.close()
+sys.exit(0 if ok else 1)

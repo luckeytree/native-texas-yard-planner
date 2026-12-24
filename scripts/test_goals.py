@@ -19,7 +19,7 @@ with sync_playwright() as p:
     c = b.new_context(viewport={"width": 1366, "height": 900}); g = c.new_page(); g.on("pageerror", lambda e: errs.append(str(e)))
     def snap(n): shots and g.screenshot(path=str(shots / (n + ".png")))
     doc = lambda: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap'))"))[1]; now = lambda: g.inner_text("#guide .now")
-    g.goto(url + "yard-map.html"); g.wait_for_selector("#hello:not([hidden])"); snap("ask"); check("the first screen asks what you want", g.locator("[data-goal]").count() == 6 and g.is_hidden("#helloLoc"))
+    g.goto(url + "yard-map.html"); g.wait_for_selector("#hello:not([hidden])"); snap("ask"); check("the first screen asks what you want", g.locator("[data-goal]").count() == 7 and g.is_hidden("#helloLoc"))
     g.click("[data-goal=bed]"); snap("where"); check("then where", g.is_visible("#helloLoc") and g.evaluate("document.activeElement.id") == "helloLoc"); g.click("#helloBack"); check("back returns to the question", g.is_visible("[data-goal=bed]") and g.evaluate("document.activeElement.dataset.goal") == "bed")
     g.click("[data-goal=bed]"); g.click("#helloBlank"); check("a blank map keeps the goal", "Plant a new bed" in g.inner_text("#guide"), g.inner_text("#guide")[:80])
     check("a blank map skips the address", "Draw your house" in now() and "Find your yard" not in g.inner_text("#guide"), now())

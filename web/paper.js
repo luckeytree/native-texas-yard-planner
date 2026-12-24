@@ -84,7 +84,7 @@
     });
     var text = 'SHOPPING LIST\n\n' + keys.map(function (k) { return total[k] + ' x ' + PL.get(k).name + ' (' + PL.get(k).sci + ')'; }).join('\n') + (things.length ? '\n\n' + things.map(function (t) { return t[0] + ': ' + t[1]; }).join('\n') : '');
     var kinds = keys.map(PL.get);
-    return { html: h, text: text, plants: keys.length, care: careSheet(kinds, a), hoa: function (P) { return hoaSheet(a, { beds: beds, runs: runs, lawns: lawns, num: num, keys: keys, total: total, tags: tags, tag: tag, yard: yardPic(a.objs, beds, a.turn, runs, num), covers: mat, edging: edging }, P); } };
+    return { html: h, text: text, plants: keys.length, kinds: kinds, care: careSheet(kinds, a), hoa: function (P) { return hoaSheet(a, { beds: beds, runs: runs, lawns: lawns, num: num, keys: keys, total: total, tags: tags, tag: tag, yard: yardPic(a.objs, beds, a.turn, runs, num), covers: mat, edging: edging }, P); } };
   }
   function where(a) { // Texas, North Texas or somewhere else
     var r = a.place && a.place.region; return { known: !!r, texas: !!r && r.state === 'TX', north: !!r && r.state === 'TX' && /^(27|29|32)$/.test(r.l3) };

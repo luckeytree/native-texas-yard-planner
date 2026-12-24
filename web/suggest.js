@@ -39,8 +39,8 @@
   }
   // have and gone: replace one plant. have are the kinds staying, gone is the one leaving, and only its replacement comes back.
   function pick(o, wide, have, gone) {
-    var area = Y.area(o.pts), want = area < 6 ? 1 : area < 20 ? 2 : area < 45 ? 3 : area < 90 ? 4 : area < 180 ? 5 : area < 350 ? 6 : 7, R = dice((o.roll || 0) * 101 + 17), got = [], months = {}, spots = o.spots && o.spots.length ? o.spots : null, open = spots ? spots.map(function () { return true; }) : null;
-    var pool = o.list.filter(function (p) { return !p.vine && !p.adapted && !p.byHand && (!o.pot || g.YardPots.suits(p)) && !fits(p, o).length && p.gap <= Math.max(1.5, wide * 1.15); }).map(function (p) { return { p: p, luck: R() * (o.roll ? 3 : 0.4) }; });
+    var area = Y.area(o.pts), want = area < 6 ? 1 : area < 20 ? 2 : area < 45 ? 3 : area < 90 || o.theme === 'tidy' ? 4 : area < 180 ? 5 : area < 350 ? 6 : 7, R = dice((o.roll || 0) * 101 + 17), got = [], months = {}, spots = o.spots && o.spots.length ? o.spots : null, open = spots ? spots.map(function () { return true; }) : null;
+    var pool = o.list.filter(function (p) { return !p.vine && !p.adapted && !p.byHand && (!o.theme || g.YardGardens.allows(o.theme, p)) && (!o.pot || g.YardPots.suits(p)) && !fits(p, o).length && p.gap <= Math.max(1.5, wide * 1.15); }).map(function (p) { return { p: p, luck: R() * (o.roll ? 4 : 1.6) }; });
     function take(p) { got.push(p); if (spots) spots.forEach(function (h, i) { if (!off(p, h)) open[i] = false; }); if (form(p) !== 'grass') for (var m = p.bloom[0]; m <= p.bloom[1]; m++) months[m] = 1; }
     if (have) { have.forEach(take); if (spots) open = spots.map(function () { return true; }); want = have.length + 1; pool = pool.filter(function (c) { return c.p !== gone && have.indexOf(c.p) < 0; }); }
     while (got.length < want && pool.length) {
@@ -49,10 +49,11 @@
         if (f !== 'grass') for (var m = p.bloom[0]; m <= p.bloom[1]; m++) if (!months[m]) fresh++;
         c.score = c.luck + (n === 'yes' ? 3 : n === 'state' ? 1.5 : n === 'near' ? -1.5 : 0) + Math.min(4, fresh) * 0.6 - same * (f === 'flower' ? 0.7 : 2.2) + (f === 'grass' && !same && want > 2 ? 2 : 0) + (f === 'shrub' && !same && area > 60 ? 1.6 : f === 'shrub' && area < 40 ? -2 : 0);
         if (g.YardGround && o.inGround) c.score += g.YardGround.score(p, o.ground);
-        if (p.runs) c.score -= 2.5; // takes over a tended bed
+        if (o.theme) c.score += 6 * g.YardGardens.likes(o.theme, p); // what they asked for comes first, after what will live here
+        if (p.runs) c.score -= area < 120 ? 2.5 : 1.2; // takes over a small tended bed
         if (area < 30 && p.tall > 5) c.score -= 3; // towers over a small bed
-        if (p.annual) c.score -= 1.5; // leaves a gap once it's gone
-        if (area > 150 && f !== 'shrub' && p.gap <= 1) c.score -= 1 + 1.5 * got.filter(function (q) { return q.gap <= 1; }).length; // one plant per square foot adds up fast in a big bed
+        if (p.annual) c.score -= area < 60 ? 1.5 : 0.2; // leaves a gap once it's gone, which a bigger bed can hide
+        if (area > 150 && f !== 'shrub' && p.gap <= 1) c.score -= (area > 300 ? 2.5 : 1) + (area > 300 ? 4 : 1.5) * got.filter(function (q) { return q.gap <= 1; }).length; // one plant per square foot adds up fast in a big bed
         if (n === 'unknown' && o.texas) c.score += (p.ntx === 'yes' ? 3 : 0) - (o.inGround && p.ground && p.ground.indexOf('clay') < 0 ? 2.5 : 0); // nothing looked up yet: lean toward North Texas natives that take clay
         if (spots) c.score += 4 * spots.filter(function (h, i) { return open[i] && !off(p, h); }).length / spots.length + 2 * share(p, spots); // cover the parts of the bed nothing suits yet
         else if (o.sun != null) c.score -= Math.max(0, p.sun[0] - o.sun + 0.5) * 2; // right at the edge of what it takes

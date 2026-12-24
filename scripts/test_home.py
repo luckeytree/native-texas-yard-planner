@@ -25,7 +25,7 @@ with sync_playwright() as pw:
     br = pw.chromium.launch(); errs = []
     def page(w=1366, h=768, **k): c = br.new_context(viewport={"width": w, "height": h}, **k); g = c.new_page(); g.set_default_timeout(8000); g.on("pageerror", lambda e: errs.append(str(e))); g.route(lambda u: "127.0.0.1" not in u, serve); g.goto(U); return g
     snap = lambda g, n: shots and g.screenshot(path=str(shots / f"{n}.png")); saved = lambda g: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap'))"))[1]; shelf = lambda g: g.evaluate("JSON.parse(localStorage.getItem('yardShelf') || '[]')")
-    def find(g): g.click("[data-goal=bed], [data-goal]"); g.fill("#helloLoc", "100 Oak Ln, Dallas, TX"); g.click("#helloGo"); g.wait_for_timeout(1500)
+    def find(g): g.click("[data-goal=bed]"); g.fill("#helloLoc", "100 Oak Ln, Dallas, TX"); g.click("#helloGo"); g.wait_for_timeout(1500)
     for w, h, n in ((1366, 768, "laptop"), (390, 844, "phone")):
         mode["point"] = True; g = page(w, h, has_touch=w < 500); find(g); s = saved(g)
         check(n + ": lands on the exact house", near(s["origin"]["lat"], LAT + 0.001) and near(s["origin"]["lon"], LON + 0.002), s["origin"]); check(n + ": asks if it's the right one", g.is_visible("#mineAsk")); snap(g, n + "-1-ask")
@@ -46,8 +46,8 @@ with sync_playwright() as pw:
         if how == "list": g.locator("#list [data-pick]").first.click()
         else: m = g.locator("#map").bounding_box(); g.mouse.click(m["x"] + m["width"] / 2, m["y"] + m["height"] / 2)
         g.wait_for_timeout(200); check(f"picking the house on the {how} clears the question", was and g.is_visible("#h-detail") and not g.is_visible("#mineAsk"), (was, g.is_visible("#h-detail"))); snap(g, "picked-" + how)
-        for w in (1000, 1100, 820): g.set_viewport_size({"width": w, "height": 700}); g.wait_for_timeout(150); q, i = g.locator("#quick").bounding_box(), g.locator(".inspect").bounding_box(); check(f"{w} wide: It matches is clear of the panel", q and q["x"] + q["width"] <= i["x"] + 1 and q["x"] >= 0, (q, i))
-        snap(g, "picked820-" + how); 
+        for w in (1000, 1100, 920): g.set_viewport_size({"width": w, "height": 700}); g.wait_for_timeout(150); q, i = g.locator("#quick").bounding_box(), g.locator(".inspect").bounding_box(); check(f"{w} wide: It matches is clear of the panel", q and q["x"] + q["width"] <= i["x"] + 1 and q["x"] >= 0, (q, i))
+        snap(g, "picked920-" + how); 
         for w, h in ((390, 844), (844, 390)): g.set_viewport_size({"width": w, "height": h}); g.wait_for_timeout(150); q, m = g.locator("#f-fits").bounding_box(), g.locator("#map").bounding_box(); check("on a phone it's centered and on one line, " + str(w), q["height"] < 48 and abs(q["x"] + q["width"] / 2 - m["x"] - m["width"] / 2) < 3, q)
         g.close()
     mode["point"] = False; g = page(390, 844, has_touch=True); find(g); s = saved(g); check("only the street found: shows the block and asks you to tap", "find your exact house. Tap it" in g.inner_text("#tip") and s["bg"]["w"] == 1200 and not s["objs"], g.inner_text("#tip")); snap(g, "street"); g.close()
@@ -57,7 +57,7 @@ with sync_playwright() as pw:
         check(f"{w}x{h}: long names stay in the window and Delete is easy to tap", o[0] <= 0 and max(o[1:4]) < 0 and o[4] >= 44, o); snap(g, f"long-{w}"); g.close()
     # what a friend ran into on a small, zoomed iPhone
     for w, h in ((320, 524), (375, 667)):
-        mode["point"] = True; n = f"{w}x{h}: "; g = page(w, h, has_touch=True, is_mobile=True); g.click("[data-goal]"); g.fill("#helloLoc", "100 Oak Ln"); g.click("#helloGo"); g.wait_for_timeout(200); check(n + "a street with no town asks for one", "city or ZIP" in g.inner_text("#helloMsg"), g.inner_text("#helloMsg"))
+        mode["point"] = True; n = f"{w}x{h}: "; g = page(w, h, has_touch=True, is_mobile=True); g.click("[data-goal=bed]"); g.fill("#helloLoc", "100 Oak Ln"); g.click("#helloGo"); g.wait_for_timeout(200); check(n + "a street with no town asks for one", "city or ZIP" in g.inner_text("#helloMsg"), g.inner_text("#helloMsg"))
         g.fill("#helloLoc", "100 Oak Ln, Dallas, TX"); g.click("#helloGo"); g.wait_for_timeout(1500); o = g.evaluate("(()=>{const r=q=>document.querySelector(q).getBoundingClientRect(),a=r('#mineAsk'),h=[...document.querySelectorAll('#map [data-id]')].map(e=>e.getBoundingClientRect()).find(b=>Math.abs(b.x+b.width/2-innerWidth/2)<12),m=r('#map'),t=r('#tip');return {card:a.top,house:h&&[h.top,h.bottom],map:[m.top,m.bottom],tip:t.bottom,win:innerHeight}})()")
         check(n + "the question doesn't cover the house", o["house"] and o["house"][1] <= o["card"] and o["house"][0] >= o["tip"] - 2, o); check(n + "some of the page shows under the map", o["win"] - o["map"][1] >= 60, o); snap(g, f"small{w}-1-ask")
         g.tap("#mineYes"); g.locator("#sunBtn").scroll_into_view_if_needed(); g.tap("#sunBtn"); g.wait_for_timeout(900); check(n + "the colors are explained on the map", g.is_visible("#mapKey") and "6+" in g.inner_text("#mapKey")); check(n + "and why it's all sunny", "no trees or fences" in g.inner_text("#tip"), g.inner_text("#tip")); snap(g, f"small{w}-2-sun"); g.close()
