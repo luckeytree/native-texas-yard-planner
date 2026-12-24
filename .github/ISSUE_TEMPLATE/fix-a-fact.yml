@@ -4,15 +4,15 @@ labels: [fact]
 body:
   - type: input
     id: page
-    attributes: { label: Which plant or page?, placeholder: Butterfly milkweed }
+    attributes: { label: "Which plant or page?", placeholder: Butterfly milkweed }
     validations: { required: true }
   - type: textarea
     id: wrong
-    attributes: { label: What does it say now, and what should it say? }
+    attributes: { label: "What does it say now, and what should it say?" }
     validations: { required: true }
   - type: textarea
     id: source
-    attributes: { label: How do you know?, description: "A link to a source is best. Your own growing experience helps too. Tell us where and how long you've grown it." }
+    attributes: { label: "How do you know?", description: "A link to a source is best. Your own growing experience helps too. Tell us where and how long you've grown it." }
     validations: { required: true }
   - type: checkboxes
     id: safety
