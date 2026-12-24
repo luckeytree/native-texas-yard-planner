@@ -79,7 +79,7 @@ h2 small { font-weight: 400; font-size: 14px; color: var(--muted); }
 .lit { box-shadow: 0 0 0 3px var(--accent), 0 0 0 7px var(--accent-soft) !important; }
 #mineAsk { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); font-weight: 600; position: absolute; z-index: 2; left: 50%; bottom: 44px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); justify-content: center; } #mineAsk[hidden] { display: none; } #mineAsk span { display: flex; gap: 8px; }
 @media (min-width: 1151px) and (max-width: 1500px) { .app > .bar { column-gap: 6px; } .app > .bar .btn { padding-left: 9px; padding-right: 9px; } .app > .bar span { column-gap: 4px; } }
-#homeBox { border: 1px solid var(--border); border-radius: 16px; padding: 20px; color: var(--text); background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22); width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; } #homeBox h2 { margin: 0 0 10px; } #homeBox h3 { font-size: 15px; margin: 16px 0 6px; } #homeBox ul { list-style: none; margin: 0; padding: 0; } #homeBox li { display: flex; align-items: center; gap: 12px; } #homeBox .big { display: block; width: 100%; text-align: left; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin: 0 0 8px; cursor: pointer; } #homeBox .big.main { background: var(--accent-soft); border-color: var(--accent); } #homeBox .big:hover { border-color: var(--accent); background: var(--accent-soft); } #homeBox .big strong { display: block; font-size: 17px; } #homeBox .big span { font-size: 15px; color: var(--muted); } #homeBox li .link { flex: none; }
+#homeBox { border: 1px solid var(--border); border-radius: 16px; padding: 20px; color: var(--text); background: var(--surface); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.22); width: min(480px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; } #homeBox h2 { margin: 0 0 10px; } #homeBox h3 { font-size: 15px; margin: 16px 0 6px; } #homeBox ul { list-style: none; margin: 0; padding: 0; } #homeBox li { display: flex; align-items: center; gap: 12px; } #homeBox .big { display: block; width: 100%; text-align: left; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin: 0 0 8px; cursor: pointer; } #homeBox .big.main { background: var(--accent-soft); border-color: var(--accent); } #homeBox .big:hover { border-color: var(--accent); background: var(--accent-soft); } #homeBox .big strong { display: block; font-size: 17px; } #homeBox .big span { font-size: 15px; color: var(--muted); } #homeBox li .big { flex: 1; min-width: 0; } #homeBox .big { overflow-wrap: anywhere; } #homeBox li .link { flex: none; min-height: 44px; padding: 0 6px; } #homeBox .small a { display: inline-block; padding: 12px 0; } #homeBox .btn, #homeBox input { min-height: 44px; } #homeMsg:not(:empty) { margin: 0 0 12px; }
 .goals .new { display: grid !important; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--accent-soft) !important; border-color: var(--accent) !important; } .goals .new img { background: none; } .goals + .or { margin: 4px 0; font-weight: 600; }
 @media (max-width: 800px), (max-height: 560px) { #lesson { position: sticky; bottom: 0; order: 9; z-index: 5; gap: 8px; max-height: 46vh; overflow-y: auto; padding: 10px 12px; font-size: 15px; box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.18); } #lesson .who, #lesson .do, #lesson .row { flex: 1 1 100%; } #lesson .who { grid-template-columns: 48px 1fr; gap: 10px; } #lesson img { width: 48px; height: 48px; } }
 @media (max-width: 480px) { .goals .new, .goals .new img { grid-template-columns: 44px 1fr; } .goals .new img { width: 44px; height: 44px; } .goals button:not(.new) span { display: none; } }
@@ -392,7 +392,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
 </script>
 <dialog id="about" aria-label="About this plant"><div class="bar"><a id="aboutLink" class="btn" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Open as its own page</a><button id="aboutClose" class="btn primary" type="button">Close</button></div><iframe id="aboutFrame" title="Plant"></iframe></dialog>
 <div id="paper" role="dialog" aria-modal="true" aria-label="Pages to print" hidden><div class="paperBar"><div class="tabs" role="group" aria-label="Page"><button type="button" class="btn" data-page="plan" aria-pressed="true">Plan</button><button type="button" class="btn" data-page="care" aria-pressed="false">Care</button><button type="button" class="btn" data-page="hoa" aria-pressed="false">HOA request</button></div><button id="paperPrint" class="btn primary" type="button">Print or save as PDF</button><button id="paperCopy" class="btn" type="button">Copy the shopping list</button><span id="paperMsg" role="status" aria-live="polite"></span><button id="paperClose" class="btn" type="button">Close</button></div><article id="sheet" tabindex="-1"></article></div>
-<dialog id="homeBox" aria-labelledby="h-home"><h2 id="h-home" tabindex="-1">Where to?</h2><div id="homeList"></div><div id="homeMsg" class="msg" role="status" aria-live="polite"></div>
+<dialog id="homeBox" aria-labelledby="h-home"><h2 id="h-home" tabindex="-1">Where to?</h2><div id="homeMsg" class="msg" role="status" aria-live="polite"></div><div id="homeList"></div>
   <div class="row"><button id="homeClose" class="btn" type="button">Close</button></div></dialog>
 <dialog id="tell" aria-labelledby="h-tell"><h2 id="h-tell">Where your address goes</h2>
   <p>There's no account and no server of ours. Your browser asks public services directly, and your map stays on this device.</p>
@@ -411,7 +411,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
   var STACK = matchMedia('(max-width: 800px), (max-height: 560px)'); function stacked() { return STACK.matches; } // the map on top and everything else below it
   var TAP = matchMedia('(pointer: coarse)').matches ? 'tap' : 'click', CORNERS = 'Drag from one corner to the opposite corner. Or ' + TAP + ' each corner, then choose Finish.';
   var TIPS = {
-    home: 'Tap your house. Drag the map to look around. Not there? Check the address and search again.',
+    home: 'Tap your house. Drag the map to look around.',
     select: 'Click something to change it. Drag it to move it, or drag the map to look around.', shape: 'Drag a corner to move it, or a small dot to add one. To remove a corner, click it and choose Remove this corner.', locked: 'This is locked in place. Dragging it moves the map. Unlock it to change it.', size: 'Drag the round handle on the edge to size the tree. Drag anywhere else on it to move it.',
     bed: CORNERS,
     lawn: 'Mark the part of the lawn you want to replace. ' + CORNERS,
@@ -1483,7 +1483,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     $('air').disabled = true;
     var o = given || await findSpot($('loc').value, 'airMsg');
     if (!o) { $('air').disabled = false; $('loc').focus(); return; }
-    if (o.near === false) { $('air').disabled = false; doc.origin = { lat: o.lat, lon: o.lon }; learn(o); findMine('We couldn\'t find your exact house.'); return; }
+    if (o.near === false) { $('air').disabled = false; doc.origin = { lat: o.lat, lon: o.lon }; learn(o); findMine('We couldn\'t find your exact house. Tap it on the photo, or check the address and search again.'); return; }
     if (doc.place && (Math.abs(doc.place.at[0] - o.lat) > 0.01 || Math.abs(doc.place.at[1] - o.lon) > 0.01)) delete doc.place;
     learn(o); var again = o.again ? o : null; o = { lat: o.lat, lon: o.lon, near: o.near, sure: o.sure };
     msg('airMsg', 'Getting the photo...');
@@ -1509,7 +1509,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     try {
       var o = doc.origin, got = await airPhoto(o, WIDE_FT); if (got.b.size < 15000) throw new Error('blank');
       doc.plain = false; doc.bg = { src: await toData(got.b), x: -WIDE_FT / 2, y: -WIDE_FT / 2, w: WIDE_FT, h: WIDE_FT, own: false, from: got.from, homes: doc.bg && doc.bg.homes || '' };
-      setTool('home'); look(0, 0, 420, 420); changed(); msg('airMsg', ''); $('tip').textContent = (why ? why + ' ' : '') + TIPS.home; document.querySelector('.stage').scrollIntoView({ block: 'nearest' }); svg.focus({ preventScroll: true });
+      setTool('home'); look(0, 0, 420, 420); changed(); msg('airMsg', ''); $('tip').textContent = why || TIPS.home; document.querySelector('.stage').scrollIntoView({ block: 'nearest' }); svg.focus({ preventScroll: true });
     } catch (e) { msg('airMsg', 'The wider photo didn\'t load. Check your connection and try again.', 'error'); $('tip').textContent = 'The wider photo didn\'t load. Check your connection and try again.'; }
     $('air').disabled = false;
   }
@@ -1611,7 +1611,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     ['Say what\'s there now', 'You\'ll get steps with dates for clearing it and sowing seed.', function () { return since('lawn').some(function (o) { return o.prep; }); }, function () { toLawn('f-grass'); }]);
   var STEP = { patch: 14, turf: 15, now: 16, pots: 13, find: 0, house: 1, shade: 2, sun: 3, bed: 4, plants: 5, view: 6, list: 7, prep: 8, old: 9, swap: 10, tree: 11, kind: 12 };
   function guide() {
-    $('nextUp').hidden = true; $('notMine').hidden = !!visiting || !doc.origin || !doc.bg || !!doc.bg.own; if (visiting || !doc.bg) $('mineAsk').hidden = true;
+    $('nextUp').hidden = true; $('notMine').hidden = !!visiting || !doc.origin || !doc.bg || !!doc.bg.own; if (visiting || !doc.bg || sel) $('mineAsk').hidden = true; // picking something on the map answers the question
     var G = $('guide'), path = GOALS[goal()][2].filter(function (k) { return k !== 'find' || !doc.blank || doc.origin; }).map(function (k) { return STEP[k]; }), n = path.map(function (i) { return STEPS[i][2](); }), now = n.indexOf(false);
     $('hello').hidden = !potsOpen && !!(started || visiting || viewing || doc.bg || doc.origin || doc.objs.length || doc.noGuide || doc.blank);
     G.hidden = !$('hello').hidden || !!visiting; if (G.hidden) { G.innerHTML = ''; return; }
@@ -1669,7 +1669,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       if (worth(doc)) { var away = JSON.parse(JSON.stringify(doc)), photo = !!(away.bg && !away.bg.own); away.name = nameOf(doc); var homes = photo ? away.bg.homes : ''; if (photo) away.bg = null; // an aerial photo can be loaded again, a picture of your own can't
         L.push({ id: 'y' + Date.now(), when: Date.now(), photo: photo, homes: homes, doc: away }); localStorage.setItem(SHELF, JSON.stringify(L)); }
       localStorage.setItem(KEY, JSON.stringify(next));
-    } catch (e) { msg('homeMsg', 'This browser is out of room for another yard. Delete one you don\'t need. To keep a copy, open it and save it as a file first.', 'error'); return; }
+    } catch (e) { msg('homeMsg', 'This browser is out of room for another yard. Delete one you don\'t need. To keep a copy, open it and save it as a file first.', 'error'); $('homeBox').scrollTop = 0; return; }
     if (it) try { localStorage.setItem(SHELF, JSON.stringify(shelf().filter(function (y) { return y.id !== id; }))); } catch (e) { /* it stays listed twice, which is harmless */ }
     endLesson(); if (viewing) setMode(false); $('homeBox').close(); $('mineAsk').hidden = true; doc = next; past = []; future = []; sel = null; started = false; potsOpen = false; $('pots').hidden = $('where').hidden = true; $('ask').hidden = false; $('hello').setAttribute('aria-labelledby', 'h-hello');
     $('helloLoc').value = ''; ['airMsg', 'scanMsg', 'saveMsg', 'helloMsg'].forEach(function (i) { msg(i, ''); }); setTool('select'); showLoc(); changed(); fit(); if (stacked()) scrollTo(0, 0);
