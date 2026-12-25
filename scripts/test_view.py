@@ -18,7 +18,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet,
 with sync_playwright() as p:
     b = p.chromium.launch(channel="chromium", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"]); errs = []
     g = b.new_page(viewport={"width": 1366, "height": 768}); g.on("pageerror", lambda e: errs.append(str(e))); g.goto(url)
-    g.click("#toView"); check("an empty map explains itself", "first" in g.inner_text("#tip"), g.inner_text("#tip"))
+    g.click("[data-goal=draw]"); g.click("#helloBlank"); g.click("#toView"); check("an empty map explains itself", "first" in g.inner_text("#tip"), g.inner_text("#tip"))
     g.set_input_files("#open", str(tmp)); g.wait_for_timeout(600)
     def still(): g.wait_for_timeout(350); g.wait_for_function("window.__yardView && __yardView.still()", timeout=60000); g.wait_for_timeout(120)
     def snap(n): shots and g.screenshot(path=str(shots / (n + ".png")))

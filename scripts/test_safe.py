@@ -37,7 +37,7 @@ with sync_playwright() as pw:
     check("the policy stops a script that isn't ours", p.evaluate("window.__y") is None); p.context.close()
     p = fresh()
     for n, d in (("a 300 ft bed", {"objs": [bed(pts=[[0, 0], [300, 0], [300, 300], [0, 300]])]}), ("a 3,000 ft bed", {"objs": [bed(pts=[[0, 0], [3000, 0], [3000, 3000], [0, 3000]])]}), ("60,000 trees", {"objs": [{"type": "tree", "x": i % 300, "y": i // 300, "r": 5} for i in range(60000)]})):
-        p.goto(U + "sw.js"); t = time.time(); p.goto(link(d)); p.wait_for_function("document.querySelector('#tip').innerText.length>5"); p.evaluate("1"); check(f"{n} doesn't freeze the page", time.time() - t < 10, time.time() - t)
+        p.goto(U + "sw.js"); t = time.time(); p.goto(link(d)); p.wait_for_function("document.querySelector('#hello:not([hidden]) #helloNote,#hello[hidden]~.app #tip').innerText.length>5"); p.evaluate("1"); check(f"{n} doesn't freeze the page", time.time() - t < 10, time.time() - t)
     p.context.close()
     # the privacy page
     p = fresh({"objs": [dict(bed(), id=1)]}); p.evaluate("()=>{localStorage.setItem('yardShelf',JSON.stringify([{id:'a',doc:{objs:[]}}]));localStorage.setItem('skySpots','[{},{},{}]')}"); p.goto(U + "privacy.html"); check("it counts what's saved", "2 yards and 3 sun scans" in p.inner_text("#has"), p.inner_text("#has"))

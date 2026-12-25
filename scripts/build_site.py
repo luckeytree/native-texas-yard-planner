@@ -78,9 +78,10 @@ m = named(m); guard(m.replace(W("sample-yard.js"), ""), "yard-map.html")
 (out / "laz").mkdir(exist_ok=True); [(out / "laz" / f.name).write_bytes(f.read_bytes()) for f in (root / "web" / "laz").iterdir()]  # reads laser surveys, for Find my trees
 (out / "trees-worker.js").write_text(W("trees.js") + W("trees-worker.js"), encoding="utf-8", newline="\n")
 (out / "looks").mkdir(exist_ok=True); [(out / "looks" / f.name).write_bytes(f.read_bytes()) for f in (root / "web" / "looks").glob("*.jpg")]  # scripts/make_looks.py draws these
+(out / "welcome.jpg").write_bytes((root / "web" / "welcome.jpg").read_bytes())  # scripts/make_welcome.py draws it
 for n in (180, 192, 512): (out / f"icon-{n}.png").write_bytes(png(n))
 (out / "app.webmanifest").write_text(json.dumps({"name": brand["map"], "short_name": brand["map"], "start_url": "yard-map.html", "scope": "./", "display": "standalone", "background_color": "#eef3e6", "theme_color": "#2f6d3a", "icons": [{"src": f"icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}, indent=1), encoding="utf-8", newline="\n")
 # the offline copy: its name changes when any page does, so browsers fetch the new ones
-P = ["index.html", "learn.html", "privacy.html", "growing.html", "plant.html", "quiz.html", "spot.html", "yard-map.html", "plant-photos.js", "yard-view.js", "app.webmanifest", "icon-180.png", "icon-192.png"]; stamp = hashlib.sha256(b"".join((out / f).read_bytes() for f in P)).hexdigest()[:10]
+P = ["index.html", "learn.html", "privacy.html", "growing.html", "plant.html", "quiz.html", "spot.html", "yard-map.html", "plant-photos.js", "yard-view.js", "app.webmanifest", "icon-180.png", "icon-192.png", "welcome.jpg"]; stamp = hashlib.sha256(b"".join((out / f).read_bytes() for f in P)).hexdigest()[:10]
 P = ["./"] + [f + "?v=" + hashlib.sha256(j.encode()).hexdigest()[:10] if f == "yard-view.js" else f for f in P]
 (out / "sw.js").write_text(W("sw.js").replace("/*BUILD*/", stamp).replace("/*PAGES*/[]", json.dumps(P)), encoding="utf-8", newline="\n"); print(out / "sw.js", stamp)

@@ -15,7 +15,7 @@ with sync_playwright() as pw:
     for name, w, h in (("wide", 1280, 860), ("phone", 390, 844)):
         c = b.new_context(viewport={"width": w, "height": h}, has_touch=name == "phone", is_mobile=name == "phone"); c.grant_permissions(["clipboard-read", "clipboard-write"]); p = c.new_page(); errs = []
         p.on("pageerror", lambda e: errs.append(str(e))); p.on("console", lambda m: m.type == "error" and "favicon" not in m.text and "404" not in m.text and errs.append(m.text))
-        p.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort()); p.goto(U); p.click("#helloDemo" if name == "phone" else "#demo"); p.wait_for_timeout(1200)
+        p.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort()); p.goto(U); p.click("#helloDemo"); p.wait_for_timeout(1200)
         def shot(n):
             if not shots: return
             p.evaluate("()=>{const q=document.getElementById('paper');q.style.position='absolute';q.style.overflow='visible';q.style.bottom='auto'}"); p.screenshot(path=str(shots / f"{name}-{n}.png"), full_page=True); p.evaluate("()=>document.getElementById('paper').removeAttribute('style')")

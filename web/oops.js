@@ -13,7 +13,7 @@
   var UNSAFE = { say: 'Your last changes may not be saved. Save your yards to a file before you reload.', file: true };
   function safe() { // what's true about the yard right now, in one line. { say, stuck, file }
     var map = !!document.getElementById('homeBox') || /yard-map\.html$/.test(location.pathname), raw = null, ok = false; if (!map) return { say: 'Reloading the page usually fixes it.' };
-    if (window.YardSaved) { try { var is = window.YardSaved(); return is === 'visiting' ? { say: 'Your own yard is safe. Changes to a practice, sample or shared yard aren\'t saved. Reloading the page usually fixes this.' } : is ? { say: 'Your yard is saved. Reloading the page usually fixes this.' } : UNSAFE; } catch (e) { return UNSAFE; } }
+    if (window.YardSaved) { try { var is = window.YardSaved(); return is === 'visiting' ? { say: 'Your own yard is safe. Changes to a tutorial, sample or shared yard aren\'t saved. Reloading the page usually fixes this.' } : is ? { say: 'Your yard is saved. Reloading the page usually fixes this.' } : UNSAFE; } catch (e) { return UNSAFE; } }
     try { raw = localStorage.getItem('yardMap'); ok = !!raw && Array.isArray(JSON.parse(raw).objs); } catch (e) { ok = false; }
     var aside = ok && !!window.YardCopies; return { say: ok ? 'Your saved yard is still in this browser.' + (aside ? ' If reloading doesn\'t help, choose Set this yard aside. You\'ll start with an empty map, and we\'ll keep the old yard as a file you can save. It may not open here again.' : '') : 'Reloading the page usually fixes it.', stuck: aside };
   }

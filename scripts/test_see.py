@@ -23,7 +23,7 @@ with sync_playwright() as pw:
         for page in ("learn.html", "plant.html", "plant.html?p=milkweed", "plant.html?p=centuryplant", "quiz.html", "spot.html", "index.html", "yard-map.html"):
             p.goto(U + page); p.wait_for_timeout(700); check(f"{name}: {page} remembers", p.evaluate("document.documentElement.classList.contains('strong') && document.documentElement.dataset.big === '2'")); s = p.evaluate(WIDE); check(f"{name}: {page} fits with the biggest text", s[0] <= 0 and not s[1], s)
             if shots: p.screenshot(path=str(shots / f"{name}-{page.replace('.html', '').replace('?p=', '-')}.png"))
-        p.click("#helloDemo" if name != "wide" else "#demo"); p.wait_for_timeout(1500); s = p.evaluate(WIDE); check(f"{name}: a yard fits with the biggest text", s[0] <= 0 and not s[1], s)
+        p.click("#helloDemo"); p.wait_for_timeout(1500); s = p.evaluate(WIDE); check(f"{name}: a yard fits with the biggest text", s[0] <= 0 and not s[1], s)
         if shots: p.screenshot(path=str(shots / f"{name}-yard.png"))
         p.evaluate("()=>document.getElementById('planGo').click()"); p.wait_for_timeout(300); p.click("[data-page=hoa]"); p.wait_for_timeout(700); t = p.inner_text("#sheet"); check(f"{name}: the request starts with an HOA", "architectural committee" in t)
         p.select_option("#askWho", "group"); p.wait_for_timeout(500); t = p.inner_text("#sheet"); check(f"{name}: and can be for a school or church", all(q in t for q in ("look after the grounds", "[Names] will water", "36 inches", "Access Board")) and not any(q in t for q in ("architectural", "Property Code", "approval")), t[:500]); check(f"{name}: the menu keeps focus", p.evaluate("document.activeElement.id") == "askWho")

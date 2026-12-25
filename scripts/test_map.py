@@ -167,7 +167,7 @@ with sync_playwright() as p:
                 mp.emulate_media(color_scheme=sch); mp.set_viewport_size({"width": w, "height": h}); mp.wait_for_timeout(200); mp.click("#fit"); mp.screenshot(path=str(shots / f"{nm}.png"), full_page=nm == "map-phone")
                 check(f"{nm}: no sideways scroll", mp.evaluate("document.documentElement.scrollWidth <= innerWidth"))
             mp.emulate_media(color_scheme="light"); mp.set_viewport_size({"width": 1366, "height": 768})
-        mp.click("#fresh"); mp.click("#fresh"); check("start over empties it", "Nothing yet" in mp.inner_text("#list"))
+        mp.click("#fresh"); mp.click("#fresh"); check("start over empties it", "Nothing yet" in mp.text_content("#list")); mp.click("[data-goal=draw]"); mp.click("#helloBlank")
         check("outlines came from the first source only", not any("overpass" in u for u in asked) and any("arcgis.com" in u for u in asked))
         mp.unroute("**/services.arcgis.com/**"); mp.route("**/services.arcgis.com/**", lambda r: r.abort()); mp.fill("#loc", "40.0, -90.0"); mp.click("#air")
         mp.wait_for_function("/outlined|draw your house/.test(document.getElementById('airMsg').textContent)", timeout=30000)

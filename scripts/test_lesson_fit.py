@@ -28,7 +28,7 @@ def run(p, tag):
         if tag == "b": g.goto(url.replace("yard-map", "learn")); g.evaluate("localStorage.setItem('yard-see-v1', JSON.stringify({ big: 2, strong: true }))")
         g.goto(url); g.wait_for_selector("#helloLesson"); g.wait_for_timeout(300)
         if shots: g.screenshot(path=str(shots / f"{tag}-first.png"))
-        r = g.evaluate("(() => { const h = document.getElementById('hello'); return h.scrollHeight - h.clientHeight; })()"); ok = ok and r <= 1; print("PASS" if r <= 1 else "FAIL", tag, "first screen fits", r)
+        r = g.evaluate("(() => { const r = document.getElementById('helloLesson').getBoundingClientRect(); return Math.round(r.top + 44 - innerHeight); })()"); ok = ok and r <= 0; print("PASS" if r <= 0 else "FAIL", tag, "the tutorial is in sight on the first screen", r)
         hit("#helloLesson"); look("june0"); nxt(); look("june1"); hit("#sunBtn"); g.wait_for_selector("#lesson .go"); look("june1-yes"); nxt(); look("june2"); hit("[data-tool=bed]"); look("june2-tool"); drag(clear("bed corner", -13, -52), clear("bed corner", 3, -40)); look("june2-yes"); nxt(); look("june3"); hit("#f-mix"); g.wait_for_selector("#lesson .go", timeout=30000); look("june3-yes"); nxt(); look("june4")
         if not g.is_visible("#f-safe"): hit("#mixMore summary"); look("june4-open")
         g.check("#f-safe"); g.wait_for_timeout(500); look("june4-safe")

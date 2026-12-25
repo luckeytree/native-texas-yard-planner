@@ -22,3 +22,10 @@ def scroll_into_view_if_needed(self, *, timeout=None):
             if "not attached" not in str(e) or not left: raise
             self.page.wait_for_timeout(100)
 Locator.scroll_into_view_if_needed = scroll_into_view_if_needed
+def through(act):  # test_start.py covers the start screens. Everywhere else, a test that picks a goal or goes Home gets there from whichever screen is up.
+    def do(self, selector, **k):
+        if selector.startswith("[data-goal=") and self.is_visible("#helloMine"): act(self, "#helloMine")
+        if selector == "#toHome" and self.is_visible("#helloHome"): selector = "#helloHome"
+        return act(self, selector, **k)
+    return do
+Page.click, Page.tap = through(Page.click), through(Page.tap)
