@@ -125,7 +125,9 @@ body:has(#hello:is([data-step=s-house], [data-step=s-shade], [data-step=s-name])
 #coach { position: fixed; z-index: 30; width: min(300px, calc(100vw - 24px)); padding: 12px 14px; background: var(--text); color: var(--surface); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.3); font-size: 15px; } #coach[hidden] { display: none; } @media (pointer: coarse) { #coach .row button { min-height: 44px; } } #coach p { margin: 0 0 8px; } #coach .row { margin: 0; align-items: center; } #coach button { font: inherit; min-height: 36px; padding: 4px 12px; border-radius: 8px; border: 1px solid currentColor; background: none; color: inherit; cursor: pointer; } #coach #coachOff { border-color: transparent; text-decoration: underline; padding: 4px; } #coach button:focus-visible { outline: 3px solid var(--surface); outline-offset: 2px; }
 .lit:is(select, input) { box-shadow: none !important; outline: 3px solid var(--accent); outline-offset: -2px; }
 .lit#mapWrap { box-shadow: none !important; outline: 4px solid var(--accent); outline-offset: -4px; }
-.glow { box-shadow: 0 0 0 3px var(--accent) !important; }
+.flash { position: fixed; z-index: 40; pointer-events: none; border: 4px solid var(--accent); border-radius: 12px; outline: 2px solid var(--surface); background: color-mix(in srgb, var(--accent) 28%, transparent); animation: flash 0.75s ease-out 3 both; }
+@keyframes flash { 0% { opacity: 0; transform: scale(var(--from)); } 35%, 70% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .flash { animation: none; } }
 @media (min-width: 700px) { .goals { grid-template-columns: 1fr 1fr; margin: 8px 0; } .goals button:not(.new) { padding: 8px 14px; } }
 @media (max-width: 480px) { #pots .hint { font-size: 14px; } #pots label { margin-top: 8px !important; } #pots .row { gap: 8px; margin: 0; } #pots .two { display: grid; grid-template-columns: 112px minmax(0, 1fr); } #pots .two select { width: 100%; } #pots .row:last-child { margin-top: 12px; } }
 #ready .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } #ready .two select { width: 100%; } #ready .hint { margin: 4px 0 0; } #ready fieldset { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; } #ready legend { font-weight: 600; padding: 0; margin: 0 0 6px; }
@@ -804,7 +806,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       f.appendChild(el('path', { d: 'M' + (W - 26) + ' 34l9 24l-9 -6l-9 6z', fill: C('ink'), stroke: C('halo'), 'stroke-width': 2, transform: 'rotate(' + (doc.turn || 0) + ' ' + (W - 26) + ' 46)' }));
       f.appendChild(el('text', { x: W - 26, y: 78, 'class': 'lab' }, 'N'));
     }
-    if (LSN && LSN.i >= 0 && !LSN.ok && (LES.LESSONS[LSN.k].steps[LSN.i] || {}).mark) { var mk = LES.LESSONS[LSN.k].steps[LSN.i].mark; f.appendChild(el('polygon', { points: [[mk[0], mk[1]], [mk[2], mk[1]], [mk[2], mk[3]], [mk[0], mk[3]]].map(function (p) { return sx(p).join(','); }).join(' '), fill: 'none', stroke: C('halo'), 'stroke-width': 7 })); f.appendChild(el('polygon', { points: [[mk[0], mk[1]], [mk[2], mk[1]], [mk[2], mk[3]], [mk[0], mk[3]]].map(function (p) { return sx(p).join(','); }).join(' '), fill: 'none', stroke: C('sel'), 'stroke-width': 3, 'stroke-dasharray': '10 7' })); }
+    if (LSN && LSN.i >= 0 && !LSN.ok && (LES.LESSONS[LSN.k].steps[LSN.i] || {}).mark) { var mk = LES.LESSONS[LSN.k].steps[LSN.i].mark; f.appendChild(el('polygon', { points: [[mk[0], mk[1]], [mk[2], mk[1]], [mk[2], mk[3]], [mk[0], mk[3]]].map(function (p) { return sx(p).join(','); }).join(' '), fill: 'none', stroke: C('halo'), 'stroke-width': 7 })); f.appendChild(el('polygon', { id: 'markBox', points: [[mk[0], mk[1]], [mk[2], mk[1]], [mk[2], mk[3]], [mk[0], mk[3]]].map(function (p) { return sx(p).join(','); }).join(' '), fill: 'none', stroke: C('sel'), 'stroke-width': 3, 'stroke-dasharray': '10 7' })); }
     svg.replaceChildren(f); $('turn').value = doc.turn || 0;
     $('credit').textContent = !doc.bg ? '' : [doc.bg.own || doc.plain ? '' : 'Photo: ' + (doc.bg.from || 'USGS'), doc.bg.homes ? 'Buildings: ' + doc.bg.homes : ''].filter(Boolean).join('. ');
     $('credit').hidden = !$('credit').textContent; $('picTools').hidden = !(doc.bg && doc.bg.own); $('picHide').hidden = !doc.bg; $('picHide').textContent = doc.plain ? 'Show picture' : 'Hide picture'; $('scanHide').hidden = !scans().length; $('scanHide').textContent = doc.hideScans ? 'Show scans' : 'Hide scans';
@@ -2412,11 +2414,11 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       try { var b = await (await fetch('lesson-yard.jpg')).blob(); d.bg = { src: await toData(b), x: -38, y: -38 * LES.PEARL.high / LES.PEARL.wide, w: 76, h: 76 * LES.PEARL.high / LES.PEARL.wide, own: true }; } catch (e) { d = null; }
       $('practice').disabled = false; if (!d) { $('tip').textContent = 'Pearl\'s picture couldn\'t load. Check your connection and try again.'; return; }
     }
-    visit(clean(d), 'lesson'); $('visit').hidden = true; doc.sunOn = false; if (stacked()) scrollTo(0, 0); LSN = { k: k, i: -1, ok: false }; if (k === 'pearl') { setTool('scale'); fit(); } else { changed(); } drawLesson(); if (k === 'pearl') fit(); $('lesson').querySelector('.go').focus({ preventScroll: true });
+    visit(clean(d), 'lesson'); $('visit').hidden = true; doc.sunOn = false; if (stacked()) scrollTo(0, 0); LSN = { k: k, i: -1, ok: false, had: doc.objs.map(function (o) { return o.id; }) }; if (k === 'pearl') { setTool('scale'); fit(); } else { changed(); } drawLesson(); if (k === 'pearl') fit(); $('lesson').querySelector('.go').focus({ preventScroll: true });
   }
   function lessonView() {
     var side = stacked() ? 'below the map' : 'on the right', b = doc.bg;
-    return { doc: doc, sel: sel, viewing: viewing, season: !!LSN.season, year: !!LSN.year, month: +$('vWhen').value, listRead: !!LSN.read, sunReady: !!sun && sunKey === shapeKey(), side: side, tool: tool, shown: function (q) { var e = document.querySelector(q); return !!e && !!e.offsetParent && (!e.checkVisibility || e.checkVisibility()); }, toxic: function (K) { return K.some(function (k) { return PL.get(k).tox || PL.get(k).maybeTox; }); },
+    return { doc: doc, sel: sel, had: LSN.had, mixName: $('f-mix') ? $('f-mix').textContent : 'Suggest a planting', viewing: viewing, season: !!LSN.season, year: !!LSN.year, month: +$('vWhen').value, listRead: !!LSN.read, sunReady: !!sun && sunKey === shapeKey(), side: side, tool: tool, shown: function (q) { var e = document.querySelector(q); return !!e && !!e.offsetParent && (!e.checkVisibility || e.checkVisibility()); }, toxic: function (K) { return K.some(function (k) { return PL.get(k).tox || PL.get(k).maybeTox; }); },
       fit: function (r) { var P = LES.PEARL; return r.map(function (n, i) { return i % 2 ? b.y + (n / P.high + 0.5) * b.h : b.x + (n / P.wide + 0.5) * b.w; }); } };
   }
   // June's words type out, like a game. Every word is on the page from the start, so a screen reader gets the whole line, nothing moves as it fills in, and the buttons never wait.
@@ -2452,6 +2454,12 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     if (!LSN) return; if (!visiting) { endLesson(); return; } var S = LES.LESSONS[LSN.k], s = S.steps[LSN.i];
     if (s && !LSN.ok) { var c = lessonView(); if (s.off) LSN.tries = true; if (s.done(c)) { if (s.yes) LSN.ok = true; else { LSN.i++; LSN.ok = false; finishLesson(); } if ($('lesson').querySelector('.go') !== null) LSN.html = ''; } } drawLesson(); if (s) render();
   }
+  function showStep(s) {
+    hush(); if (viewing && !s.view) setMode(false); // its button isn't on screen in View
+    var t = document.querySelector(s.at(lessonView())), map = !t || t.id === 'mapWrap' || t.dataset.tool && t.dataset.tool === tool; // once the tool is picked, the place to go is the map
+    if (!map) { t.scrollIntoView({ block: 'center' }); t.focus({ preventScroll: true }); glow(t); return; }
+    if (s.mark) { frameStep(s); render(); } $('map').scrollIntoView({ block: stacked() ? 'nearest' : 'center' }); svg.focus({ preventScroll: true }); glow(s.mark && $('markBox') || $('mapWrap'));
+  }
   function frameStep(q) { // show the part of the map this step is about, clear of the options panel
     var m = q.mark; if (m) look((m[0] + m[2]) / 2 + (!stacked() && innerWidth <= 1150 ? 15 : 3), (m[1] + m[3]) / 2 + 3, 52, 44); else if (LSN && LSN.k === 'pearl') fit();
   }
@@ -2468,7 +2476,7 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
       if (hasMine()) { $('tip').textContent = 'Here\'s your own map. Pick what you\'d like to do under Walk me through.'; if ($('goalPick')) $('goalPick').focus(); return; } $('hello').hidden = false; document.querySelector('[data-goal=' + S.end[1] + ']').click(); return;
     }
     if (b.classList.contains('leave')) { mineNow(); if ($('hello').hidden) $('practice').focus(); else $(SCREENS[$('hello').dataset.step]).focus(); return; }
-    if (b.classList.contains('show')) { var s = S.steps[LSN.i], t = document.querySelector(s.at(lessonView())); if (t) { t.scrollIntoView({ block: 'center' }); t.focus({ preventScroll: true }); } else { $('map').scrollIntoView({ block: 'center' }); svg.focus(); } return; }
+    if (b.classList.contains('show')) { showStep(S.steps[LSN.i]); return; }
     if (b.classList.contains('prev')) { LSN.i--; LSN.ok = LSN.back = LSN.i >= 0; LSN.html = ''; var z = S.steps[LSN.i]; if (viewing && !(z && z.view)) setMode(false); drawLesson(); if (z && z.mark && !viewing) frameStep(z); render(); var on = $('lesson').querySelector('.go'); if (on) on.focus({ preventScroll: true }); return; }
     if (b.classList.contains('go')) { LSN.i++; LSN.back = false; LSN.ok = false; LSN.tries = false; LSN.html = ''; var q = S.steps[LSN.i]; lessonTick(); if (q && !viewing) frameStep(q); }
   });
@@ -2509,15 +2517,19 @@ details > summary::before { content: ''; flex: none; width: 8px; height: 8px; bo
     if (why === 'undo') { if (!shape) return; say = 'It doesn\'t have to be exact the first time. You can ' + Tap.toLowerCase() + ' a shape and drag its corners to adjust it.'; show = function () { if (!get(shape.id)) return; if (stacked()) document.querySelector('.stage').scrollIntoView(); setTool('select'); sel = shape.id; selV = selQ = null; tip(); if (stacked()) showAll(get(shape.id)); render(); panel(); svg.focus({ preventScroll: true }); }; }
     else if (why === 'tap') { at = document.querySelector('[data-tool=bed]'); label = 'Start a bed'; at.scrollIntoView({ block: 'nearest', inline: 'center' }); say = 'Want to add something? First pick what it is from the buttons at the top, like <strong>Bed</strong>. Then add it on the map.'; show = function () { setTool('bed'); at.scrollIntoView({ block: 'nearest', inline: 'center' }); glow(at); svg.focus({ preventScroll: true }); }; }
     else if (n != null) { at = $('nextUp').offsetParent ? $('nextUp') : $('guide'); say = 'Not sure what to do next? Next on your list: <strong>' + $('guideSay').textContent.replace(/^[^:]*: /, '') + '</strong>.'; show = function () { $('nextUp').dataset.step = n; $('nextUp').onclick(); }; }
-    else if ($('goalPick')) { at = $('goalPick'); say = 'Not sure what to do next? Pick something from the <strong>Choose something to do</strong> list, and we\'ll go one step at a time.'; show = function () { $('goalPick').scrollIntoView({ block: 'center' }); $('goalPick').focus(); }; }
+    else if ($('goalPick')) { at = $('goalPick'); say = 'Not sure what to do next? Pick something from the <strong>Choose something to do</strong> list, and we\'ll go one step at a time.'; show = function () { $('goalPick').scrollIntoView({ block: 'center' }); $('goalPick').focus(); glow($('goalPick')); }; }
     else return;
     offered = helping = true; coachLow = why === 'undo' && stacked(); coachAt = at.offsetParent ? at : svg; coachStill = true; $('coach').innerHTML = '<p>' + say + '</p><div class="row"><button type="button" id="coachOk">' + label + '</button><button type="button" id="coachOff">Don\'t offer again</button></div>'; $('coach').hidden = false; placeCoach();
     $('coachOk').onclick = function () { hideCoach(); show(); }; $('coachOff').onclick = function () { var s = tipsSeen(); s.help = 1; try { localStorage.setItem('yardTips', JSON.stringify(s)); } catch (e) { /* only a preference */ } hideCoach(); };
   }
   document.addEventListener('pointerdown', function (e) { if ($('coach').contains(e.target)) return; if (helping) hideCoach(); stuck(STUCK.act()); }, true);
   document.addEventListener('keydown', function (e) { if (!/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName) && !e.repeat) stuck(STUCK.act()); }, true);
-  function glow(el) { if (!el) return; el.classList.add('glow'); setTimeout(function () { el.classList.remove('glow'); }, 2500); }
-  function go(i) { if (viewing && i !== 6 && i !== 7) setMode(false); STEPS[i][3](); guide(); if (!viewing && tool !== 'select') glow(document.querySelector('[data-tool="' + tool + '"]')); }
+  var flashing = null;
+  function glow(el) { // every Show me ends here: a ring closes in on the thing three times, so pressing it always does something you can see
+    if (flashing) { flashing.remove(); flashing = null; } if (!el || !el.getClientRects().length) return; var r = document.createElement('div'), t0 = performance.now(), big = el.id === 'mapWrap'; r.className = 'flash'; r.setAttribute('aria-hidden', 'true'); flashing = r;
+    (function follow() { if (flashing !== r) return; if (!el.isConnected && el.id && $(el.id)) el = $(el.id); var b = el.getBoundingClientRect(), g = big ? -6 : 5; if (performance.now() - t0 > 2250 || !b.width) { r.remove(); flashing = null; return; } r.style.left = b.left - g + 'px'; r.style.top = b.top - g + 'px'; r.style.width = b.width + 2 * g + 'px'; r.style.height = b.height + 2 * g + 'px'; r.style.setProperty('--from', big ? 1 : 1 + Math.min(0.7, 40 / b.width)); if (!r.isConnected) document.body.appendChild(r); requestAnimationFrame(follow); })();
+  }
+  function go(i) { if (viewing && i !== 6 && i !== 7) setMode(false); STEPS[i][3](); guide(); var on = document.activeElement; glow(i === 3 ? $('sunBtn') : !viewing && tool !== 'select' ? document.querySelector('[data-tool="' + tool + '"]') : on && on !== document.body && on !== svg && !$('nextUp').contains(on) ? on : null); }
   $('nextUp').onclick = function () { var i = +this.dataset.step; if (/^(1|2|4|9|11)$/.test(i)) document.querySelector('.stage').scrollIntoView(); go(i); };
   $('guide').addEventListener('change', function (e) { if (e.target.id !== 'goalPick') return; if (e.target.value) aim(e.target.value); changed(); if (e.target.value === 'pots') { askPots(); return; } if (e.target.value === 'ready') { askReady(); return; } $('goalPick') && $('goalPick').focus(); });
   $('goals').innerHTML = Object.keys(GOALS).map(function (k) { return '<button type="button" data-goal="' + k + '"><strong>' + GOALS[k][0] + '</strong><span>' + GOALS[k][1] + '</span></button>'; }).join('');
