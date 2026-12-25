@@ -24,6 +24,8 @@ def run(p, tag):
     def clear(n, x, y): # is this spot of the map free to press?
         global ok
         q = at(x, y); f = g.evaluate("([x, y]) => { const e = document.elementFromPoint(x, y); return !!e && !!e.closest('#map') || (e ? e.id || e.className || e.tagName : 'edge'); }", q); ok = ok and f is True; print("PASS" if f is True else "FAIL", tag, n, "spot is free", f, [round(v) for v in q], flush=True); return q
+    def grow(): # her elm has to be about as wide as the one in the picture
+        g.wait_for_timeout(400); look("pearl3-size"); a = g.evaluate("(() => { const r = document.querySelector('#map [data-r]').getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()"); t = g.evaluate("(() => { const b = document.querySelector('#map image').getBoundingClientRect(); return b.width / 120 * 17; })()"); c = im("middle again", -34, 14); drag(a, [c[0] + t, a[1]])
     try:
         if tag == "b": g.goto(url.replace("yard-map", "learn")); g.evaluate("localStorage.setItem('yard-see-v1', JSON.stringify({ big: 2, strong: true }))")
         g.goto(url); g.wait_for_selector("#helloLesson"); g.wait_for_timeout(300)
@@ -37,7 +39,7 @@ def run(p, tag):
         if g.query_selector("#f-list") and g.is_visible("#f-list"): hit("#f-list"); g.wait_for_timeout(400); hit("#paperClose")
         g.wait_for_selector("[data-end=pearl]"); look("june-end"); hit("[data-end=pearl]"); g.wait_for_timeout(700); look("pearl0"); hit("#lesson .go"); look("pearl1")
         im = lambda n, x, y: clear(n, *g.evaluate("([x, y]) => { const b = JSON.parse(JSON.stringify(__yardBg())); return [b.x + (x / 120 + 0.5) * b.w, b.y + (y / 84 + 0.5) * b.h]; }", [x, y]))
-        g.mouse.click(*im("driveway top", 32, -1)); g.mouse.click(*im("driveway end", 32, 39)); look("pearl1-scale"); g.fill("#scaleFt", "40"); hit("#scaleGo"); nxt(); look("pearl2"); hit("[data-tool=house]"); drag(im("house corner", -21, -13), im("house corner", 21, 15)); nxt(); look("pearl3"); hit("[data-tool=tree]"); g.wait_for_timeout(300); g.mouse.click(*im("middle of the elm", -34, 14)); nxt(); look("pearl4"); hit("#sunBtn"); nxt(); g.wait_for_selector("[data-end=own]"); look("pearl-end")
+        g.mouse.click(*im("driveway top", 32, -1)); g.mouse.click(*im("driveway end", 32, 39)); look("pearl1-scale"); g.fill("#scaleFt", "40"); hit("#scaleGo"); nxt(); look("pearl2"); hit("[data-tool=house]"); drag(im("house corner", -21, -13), im("house corner", 21, 15)); nxt(); look("pearl3"); hit("[data-tool=tree]"); g.wait_for_timeout(300); g.mouse.click(*im("middle of the elm", -34, 14)); grow(); nxt(); look("pearl4"); hit("#sunBtn"); nxt(); g.wait_for_selector("[data-end=own]"); look("pearl-end")
     except Exception as e: ok = False; print("FAIL", tag, str(e)[:400]); shots and g.screenshot(path=str(shots / f"{tag}-stuck.png"))
     if errs: ok = False; print("FAIL", tag, "page errors", errs[:3])
     b.close()

@@ -20,7 +20,7 @@ with sync_playwright() as pw:
         go.click(); check(f"{name}: the box opens and takes focus", p.locator("#seeBox").is_visible() and p.evaluate("document.activeElement.id") == "h-see"); p.check("[name=seeBig][value='2']"); p.check("#seeStrong"); p.wait_for_timeout(100)
         if shots: p.screenshot(path=str(shots / f"{name}-box.png"))
         p.click("#seeDone"); check(f"{name}: focus goes back", p.evaluate("document.activeElement.hasAttribute('data-see')")); check(f"{name}: text grows by 40 percent", abs(size(".first") / was - 1.4) < 0.01, (was, size(".first")))
-        for page in ("learn.html", "plant.html", "plant.html?p=milkweed", "plant.html?p=centuryplant", "quiz.html", "spot.html", "index.html", "yard-map.html"):
+        for page in ("learn.html", "plant.html", "plant.html?p=milkweed", "plant.html?p=centuryplant", "quiz.html", "spot.html", "sun-scan.html", "yard-map.html"):
             p.goto(U + page); p.wait_for_timeout(700); check(f"{name}: {page} remembers", p.evaluate("document.documentElement.classList.contains('strong') && document.documentElement.dataset.big === '2'")); s = p.evaluate(WIDE); check(f"{name}: {page} fits with the biggest text", s[0] <= 0 and not s[1], s)
             if shots: p.screenshot(path=str(shots / f"{name}-{page.replace('.html', '').replace('?p=', '-')}.png"))
         p.click("#helloDemo"); p.wait_for_timeout(1500); s = p.evaluate(WIDE); check(f"{name}: a yard fits with the biggest text", s[0] <= 0 and not s[1], s)

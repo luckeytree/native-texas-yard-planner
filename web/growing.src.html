@@ -19,7 +19,7 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px 28px 48px; } h1 { font-s
 (function () {
   'use strict';
   var L = window.YardWeeds, K = window.YardKeep, D = window.PlantData, M = document.getElementById('main'), key = new URLSearchParams(location.search).get('p'), p = L.find(function (x) { return x.key === key; });
-  var NAV = '<p class="nav"><a href="yard-map.html">Yard map</a>' + (p ? '<a href="growing.html">All of these plants</a>' : '<a href="plant.html">Plant list</a>') + '<a href="learn.html">Learn</a><button type="button" class="seeGo" data-see>Text size and contrast</button></p>';
+  var NAV = '<!--NAV-->' + (p ? '<p><a href="growing.html">All of these plants</a></p>' : '');
   var ASK = 'https://agrilifeextension.tamu.edu/county-offices/', SAFE = [
     ['Not sure what it is?', 'Don\'t pull it yet. Ask your <a href="' + ASK + '">county Extension office</a>, or post a photo on <a href="https://www.inaturalist.org/">iNaturalist</a>, where people help name it.'],
     ['Digging?', 'Call 811 first, at least two business days ahead. It\'s free, and they mark the buried lines. <a href="https://rrc.texas.gov/news/081120-811-day">Railroad Commission of Texas</a>'],

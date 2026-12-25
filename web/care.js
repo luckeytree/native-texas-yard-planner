@@ -97,9 +97,10 @@
     'Ask where it was grown, and choose plants native to your part of the state when you can.'
   ];
   // Plant now, or wait? The Native Plant Society of Texas says to plan in summer and plant in fall, and that even late spring is too hot. Our prep steps also allow early spring.
-  function when(m) {
+  function when(m, woody) { // woody: there are shrubs or vines on the list
     var who = 'the <a href="https://www.npsot.org/resources/start-a-native-garden/" target="_blank" rel="noopener">Native Plant Society of Texas</a>';
     if (m >= 9 && m <= 11) return 'Now is a good time. Fall is best, says ' + who + '.';
+    if (m === 12 && woody) return 'Trees, shrubs and vines can still go in this month. For flowers and grasses, fall is best, says ' + who + '. If you don\'t want to wait that long, plant them in March, before it gets hot.';
     if (m === 12 || m <= 2) return 'Fall is best, says ' + who + '. If you don\'t want to wait that long, plant in March, before it gets hot. Winter is a good time to clear the ground.';
     if (m <= 4) return 'You can plant now, but finish before it gets hot. Fall is best, says ' + who + ', because roots can grow before summer.';
     return 'Wait for fall if you can. It\'s too hot now for new plants, says ' + who + '. Use the time to clear the ground.';

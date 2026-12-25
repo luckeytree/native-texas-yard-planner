@@ -20,7 +20,7 @@ with sync_playwright() as p:
         g.goto(URL + page); g.wait_for_timeout(400); return g
     snap = lambda g, n: shots and g.screenshot(path=str(shots / (n + ".png"))); pre = lambda g: g.locator("#oops pre").text_content()
     c = ctx()
-    for page in ("index.html", "yard-map.html", "plant.html", "plant.html?p=cardinal", "learn.html", "quiz.html", "spot.html", "growing.html", "privacy.html"):
+    for page in ("sun-scan.html", "yard-map.html", "plant.html", "plant.html?p=cardinal", "learn.html", "quiz.html", "spot.html", "growing.html", "privacy.html"):
         g = tab(c, page); quiet = not g.locator("#oops").count(); g.evaluate(boom, "zed"); g.wait_for_timeout(150); check(page + ": quiet until something breaks, then says so", quiet and g.is_visible("#oops") and "stopped working" in g.inner_text("#oops") and "TypeError: zed" in pre(g), (quiet, g.locator("#oops").count())); g.click("#oopsShut"); check(page + ": and closes", not g.locator("#oops").count()); g.close()
     # the map, with a yard
     g = tab(c, "yard-map.html", {"yardMap": json.dumps(yard)}); g.evaluate(boom, "one"); g.wait_for_timeout(150); check("it says the yard is saved, when it is", "Your yard is saved" in g.inner_text("#oops"), g.inner_text("#oops")); snap(g, "map")

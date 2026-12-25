@@ -17,7 +17,7 @@ with sync_playwright() as p:
     cx = b.new_context(viewport={"width": 1366, "height": 768}, accept_downloads=True)
     pg = cx.new_page(); pg.on("pageerror", lambda e: errors.append(str(e)))
     # --- scanner: save a spot and send it
-    pg.goto((site / "index.html").as_uri())
+    pg.goto((site / "sun-scan.html").as_uri())
     pg.evaluate("document.getElementById('onePhoto').open = true"); pg.set_input_files("#file", str(root / "web" / "test-sky.png"))
     pg.wait_for_function("!document.getElementById('viewer').hidden")
     check("no save button before a location", not pg.is_visible("#spotSave"))

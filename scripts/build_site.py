@@ -36,15 +36,19 @@ def icon(t):  # the last step for every page: its icon, offline copy, and the te
 def about():  # the line every page ends with
     s = brand["source"].strip().rstrip("/"); n = html.escape(brand["project"].strip())
     return f'<strong>{n}</strong> is free, and anyone can help improve it. <a href="{s}/issues/new/choose">Suggest a plant or report a mistake</a> (you\'ll need a free GitHub account), or <a href="{s}">see the source code</a>. <a href="privacy.html">Your privacy</a>.' if s else f"<strong>{n}</strong> is free to use. <a href=\"privacy.html\">Your privacy</a>."
+def nav(here):  # the same row, in the same order, at the top of every page
+    at = lambda k: ' aria-current="page"' if here == k else ''
+    return f'<nav class="nav" aria-label="Site"><a href="yard-map.html">Yard map</a><a href="plant.html"{at("plants")}>Plant list</a><a href="learn.html"{at("learn")}>Learn</a><button type="button" class="seeGo" data-see>Text size and contrast</button></nav>'
 def named(t):  # the names and addresses from brand.json
     e = lambda k: html.escape(brand[k].strip()); t = t.replace("{{map}}", e("map")).replace("{{scanner}}", e("scanner"))
+    t = re.sub(r"<!--NAV:?(\w*)-->", lambda m: nav(m[1]), t)
     return t.replace("<!--PROJECT-->", about()).replace("{{source}}", e("source").rstrip("/"))
 h = (root / "web" / "sky-reader.html").read_text(encoding="utf-8")
 b = h.index("})(typeof window !== 'undefined' ? window : globalThis);"); a = h.find("  // ---------- Self-test: window.__selfTest() ----------"); a = b if a < 0 else a
-h = named(h[:a] + h[b:]); guard(h, "index.html")
-if "selfTest" in h: sys.exit("the self-test is still in index.html")
+h = named(h[:a] + h[b:]); guard(h, "sun-scan.html")
+if "selfTest" in h: sys.exit("the self-test is still in sun-scan.html")
 out = root / os.environ.get("YARD_SITE", "site"); out.mkdir(exist_ok=True)  # YARD_SITE=out/try builds a copy to test without touching the live one
-(out / "index.html").write_text(icon(h), encoding="utf-8", newline="\n"); print(out / "index.html", len(h))
+(out / "sun-scan.html").write_text(icon(h), encoding="utf-8", newline="\n"); print(out / "sun-scan.html", len(h))
 # the map page shares the scanner's colors
 css = h[h.index(":root {"):h.index("* { box-sizing")]
 m = (root / "web" / "yard-map.src.html").read_text(encoding="utf-8").replace("/*TOKENS*/", css)
@@ -55,6 +59,13 @@ def W(f):
     t = (root / "web" / f).read_text(encoding="utf-8")
     return t + "".join((root / "web" / a.name).read_text(encoding="utf-8") for a in sorted((root / "web").glob("art-*.js"))) if f == "plants.js" else t  # the drawings, one file per family of plants
 m = m.replace("<!--PLANTS-->", "<script>\n" + W("plant-data.js") + W("standins.js") + W("plant-ranges.js") + W("plant-ground.js") + W("pot-data.js") + W("plants.js") + W("place.js") + W("ground.js") + W("rain.js") + W("soil.js") + W("plant-wild.js") + W("gardens.js") + W("styles.js") + W("trips.js") + W("keep.js") + W("stuck.js") + (W("account.js") if os.environ.get("YARD_ACCOUNTS") else "") + W("suggest.js") + W("pots.js") + W("prep.js") + W("turf.js") + W("share.js") + W("sample-yard.js") + W("lesson.js") + W("care.js") + W("grow.js") + W("paper.js") + "</script>")
+# the site's bare address opens the planner, and a wrong address gets a page of our own
+def plain(title, body, script=""): return '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>' + title + '</title>\n<style>\n' + css + W("plain.css") + '</style>' + script + '</head><body><main>' + body + '</main></body></html>\n'
+home = plain("{{map}}", '<h1>{{map}}</h1><p><a href="yard-map.html">Open the yard map</a></p>', "<script>location.replace('yard-map.html' + location.search + location.hash);</script>").replace("<title>", '<noscript><meta http-equiv="refresh" content="0; url=yard-map.html"></noscript>\n<title>', 1)
+(out / "index.html").write_text(icon(named(home)), encoding="utf-8", newline="\n")
+base = re.sub(r"^https?://[^/]+", "", brand["site"].strip()) or "/"
+lost = icon(named(plain("Page not found", '<!--NAV--><h1>That page isn\'t here</h1><p>The address may have a typo, or the page may have moved. A wrong address doesn\'t erase your yard. Open the yard map to find it.</p><p><a class="btn" href="yard-map.html">Open the yard map</a></p>')))
+(out / "404.html").write_text(re.sub(r'(href=")(?!https?:|data:|#|/)', lambda m: m[1] + base, lost), encoding="utf-8", newline="\n"); print(out / "404.html")
 # one page shows any plant (plant.html?p=milkweed), or the whole list
 q = W("plant.src.html").replace("/*TOKENS*/", css).replace("<!--DATA-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("plant-more.js") + W("plant-photos.js") + W("plants.js") + W("place.js") + "</script>")
 (out / "plant.html").write_text(icon(named(q)), encoding="utf-8", newline="\n"); print(out / "plant.html", len(q))
@@ -84,6 +95,6 @@ m = named(m); guard(m.replace(W("sample-yard.js"), ""), "yard-map.html")
 for n in (180, 192, 512): (out / f"icon-{n}.png").write_bytes(png(n))
 (out / "app.webmanifest").write_text(json.dumps({"name": brand["map"], "short_name": brand["map"], "start_url": "yard-map.html", "scope": "./", "display": "standalone", "background_color": "#eef3e6", "theme_color": "#2f6d3a", "icons": [{"src": f"icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}, indent=1), encoding="utf-8", newline="\n")
 # the offline copy: its name changes when any page does, so browsers fetch the new ones
-P = ["index.html", "learn.html", "privacy.html", "growing.html", "plant.html", "quiz.html", "spot.html", "yard-map.html", "plant-photos.js", "yard-view.js", "app.webmanifest", "icon-180.png", "icon-192.png", "welcome.jpg"]; stamp = hashlib.sha256(b"".join((out / f).read_bytes() for f in P)).hexdigest()[:10]
+P = ["index.html", "sun-scan.html", "learn.html", "privacy.html", "growing.html", "plant.html", "quiz.html", "spot.html", "yard-map.html", "plant-photos.js", "yard-view.js", "app.webmanifest", "icon-180.png", "icon-192.png", "welcome.jpg"]; stamp = hashlib.sha256(b"".join((out / f).read_bytes() for f in P)).hexdigest()[:10]
 P = ["./"] + [f + "?v=" + hashlib.sha256(j.encode()).hexdigest()[:10] if f == "yard-view.js" else f for f in P]
 (out / "sw.js").write_text(W("sw.js").replace("/*BUILD*/", stamp).replace("/*PAGES*/[]", json.dumps(P)), encoding="utf-8", newline="\n"); print(out / "sw.js", stamp)

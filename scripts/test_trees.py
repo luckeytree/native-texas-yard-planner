@@ -14,7 +14,7 @@ with sync_playwright() as pw:
     def run(reply, yard=YARD, w=1366):
         c = b.new_context(viewport={"width": w, "height": 860}, service_workers="block"); p = c.new_page(); p.set_default_timeout(8000); p.errs = []; p.on("pageerror", lambda e: p.errs.append(str(e))); p.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort())
         p.route("**/trees-worker.js", lambda r: r.fulfill(content_type="text/javascript", body="onmessage=e=>{postMessage({part:4,of:8});setTimeout(()=>postMessage(" + json.dumps(reply) + "),250)}")); p.goto(U + "sw.js"); p.evaluate("d=>{localStorage.setItem('yardMap',JSON.stringify(d));localStorage.setItem('yardTips','{\"off\":1}')}", yard); p.goto(U + "yard-map.html"); return p
-    def objs(p): p.wait_for_timeout(500); return p.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs")
+    def objs(p): p.wait_for_timeout(1500); return p.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs")
     p = run(FOUND); p.click("#treeGo"); p.wait_for_function("/survey\\./.test(document.querySelector('#treeMsg').innerText)"); L = objs(p); T = [o for o in L if o["type"] == "tree"]; t = p.inner_text("#treeMsg")
     check("adds only the new tree nearby", len(T) == 2 and T[1]["x"] == -50 and T[1]["r"] == 14.5 and T[1]["tall"] == 41, T); check("fills in the house's height and leaves yours alone", L[0].get("tall") == 22 and L[2 if L[2]["type"] == "house" else 1]["tall"] == 9, L); check("says what it did", "1 tree" in t and "2018" in t and "measured your house" in t, t)
     p.click("#undo"); L = objs(p); check("Undo takes back all of it", len([o for o in L if o["type"] == "tree"]) == 1 and "tall" not in L[0], L); check("no errors", not p.errs, p.errs); p.context.close()

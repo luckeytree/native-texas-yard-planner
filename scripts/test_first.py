@@ -37,7 +37,7 @@ with sync_playwright() as pw:
         p.fill("#helloLoc", "nowhere at all"); p.click("#helloGo"); p.wait_for_function("/couldn.t find/.test(document.getElementById('helloMsg').textContent)"); p.screenshot(path=str(shots / "2-notfound.png")); check("unknown address is explained", True)
     p.fill("#helloLoc", "8525 Garland Rd, Dallas, TX"); p.press("#helloLoc", "Enter"); p.wait_for_selector("#houseYes", timeout=100000); p.click("#setupSkip"); p.wait_for_function("/outlined|draw your house|didn.t load/.test(document.getElementById('airMsg').textContent)", timeout=100000); p.wait_for_selector("#mySoil", timeout=60000)
     check("address finds the yard", "outlined" in p.inner_text("#airMsg") and p.is_hidden("#hello"), p.inner_text("#airMsg"))
-    t = p.inner_text("#placeBox"); check("place facts", all(w in t for w in ("Blackland", "8b", "Last freeze", "in a year", "heavy clay")), t); print("   ", t.replace("\n", " | ")[:600]); p.screenshot(path=str(shots / "3-found.png"))
+    t = p.inner_text("#placeBox"); check("place facts", all(w in t for w in ("Blackland", "8b", "Last freeze", "inches a year", "heavy clay")), t); print("   ", t.replace("\n", " | ")[:600]); p.screenshot(path=str(shots / "3-found.png"))
     check("the guide moves on", "Check your house" in p.inner_text("#guide .now"), p.inner_text("#guide"))
     p.locator("#placeBox").scroll_into_view_if_needed(); p.screenshot(path=str(shots / "4-place.png"))
     kept = json.loads(p.evaluate("(window.dispatchEvent(new Event('pagehide')), localStorage.yardMap)")); check("the address itself isn't saved", "Garland" not in json.dumps({k: v for k, v in kept.items() if k != "bg"}))
