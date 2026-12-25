@@ -51,7 +51,9 @@ m = (root / "web" / "yard-map.src.html").read_text(encoding="utf-8").replace("/*
 F = re.findall(r"^  (?:async )?function (\w+)\(", m, re.M); twice = [n for n in set(F) if F.count(n) > 1]; assert not twice, f"two functions share a name, so the second one wins: {twice}"
 V = {n for l in re.findall(r"^  var ([^\n]+)", m, re.M) for n in re.findall(r"(?:^|, )(\w+)(?= = |,|;|$)", l)}; twice = sorted(V & set(F)); assert not twice, f"a variable took a function's name: {twice}"
 i = h.index('<script id="sky-math">'); m = m.replace("<!--SUNMODEL-->", h[i:h.index("</script>", i)] + "</script>\n<script>\n" + (root / "web" / "sun-model.js").read_text(encoding="utf-8") + "</script>")
-W = lambda f: (root / "web" / f).read_text(encoding="utf-8")
+def W(f):
+    t = (root / "web" / f).read_text(encoding="utf-8")
+    return t + "".join((root / "web" / a.name).read_text(encoding="utf-8") for a in sorted((root / "web").glob("art-*.js"))) if f == "plants.js" else t  # the drawings, one file per family of plants
 m = m.replace("<!--PLANTS-->", "<script>\n" + W("plant-data.js") + W("standins.js") + W("plant-ranges.js") + W("plant-ground.js") + W("pot-data.js") + W("plants.js") + W("place.js") + W("ground.js") + W("rain.js") + W("soil.js") + W("plant-wild.js") + W("gardens.js") + W("styles.js") + W("trips.js") + W("keep.js") + W("stuck.js") + (W("account.js") if os.environ.get("YARD_ACCOUNTS") else "") + W("suggest.js") + W("pots.js") + W("prep.js") + W("turf.js") + W("share.js") + W("sample-yard.js") + W("lesson.js") + W("care.js") + W("grow.js") + W("paper.js") + "</script>")
 # one page shows any plant (plant.html?p=milkweed), or the whole list
 q = W("plant.src.html").replace("/*TOKENS*/", css).replace("<!--DATA-->", "<script>\n" + W("plant-data.js") + W("plant-ranges.js") + W("plant-ground.js") + W("plant-more.js") + W("plant-photos.js") + W("plants.js") + W("place.js") + "</script>")

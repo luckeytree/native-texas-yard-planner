@@ -96,6 +96,14 @@
     'Ask if it was treated with neonicotinoids or other insecticides that stay inside the plant. They can harm the bees and caterpillars you\'re planting for.',
     'Ask where it was grown, and choose plants native to your part of the state when you can.'
   ];
+  // Plant now, or wait? The Native Plant Society of Texas says to plan in summer and plant in fall, and that even late spring is too hot. Our prep steps also allow early spring.
+  function when(m) {
+    var who = 'the <a href="https://www.npsot.org/resources/start-a-native-garden/" target="_blank" rel="noopener">Native Plant Society of Texas</a>';
+    if (m >= 9 && m <= 11) return 'Now is a good time. Fall is best, says ' + who + '.';
+    if (m === 12 || m <= 2) return 'Fall is best, says ' + who + '. If you don\'t want to wait that long, plant in March, before it gets hot. Winter is a good time to clear the ground.';
+    if (m <= 4) return 'You can plant now, but finish before it gets hot. Fall is best, says ' + who + ', because roots can grow before summer.';
+    return 'Wait for fall if you can. It\'s too hot now for new plants, says ' + who + '. Use the time to clear the ground.';
+  }
   function buy(place) { // place: { texas, north }
     return BUY.filter(function (b) { return !b[3] || (b[3] === 'tx' ? place.texas : place.north); }).filter(function (b) { return b[3] || !place.texas; });
   }
@@ -110,5 +118,5 @@
     steps: ['Ask who owns the land and who mows it. You may need a yes from both.', 'Get a name for each week of the first summer, when new plants need water and schools are out.', 'Ask where the sprinkler lines run, and call 811 at least two business days before you dig.', 'Keep plants off the paths. A wheelchair route needs a clear width of at least 36 inches.'],
     src: [['National Wildlife Federation, gardens at school', 'https://www.nwf.org/schoolyard'], ['U.S. Access Board, walking surfaces', 'https://www.access-board.gov/ada/chapter/ch04/']]
   };
-  g.YardCare = { SRC: SRC, MONTHS: MONTHS, JOBS: JOBS, kind: kind, calendar: calendar, shift: shift, firstYear: firstYear, sources: sources, buy: buy, ASK: ASK, HOA: HOA, GROUP: GROUP };
+  g.YardCare = { SRC: SRC, MONTHS: MONTHS, JOBS: JOBS, kind: kind, calendar: calendar, shift: shift, firstYear: firstYear, sources: sources, buy: buy, when: when, ASK: ASK, HOA: HOA, GROUP: GROUP };
 })(typeof window !== 'undefined' ? window : globalThis);

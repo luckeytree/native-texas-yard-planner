@@ -2,7 +2,7 @@
 // Facts come from plant-data.js.
 (function (g) {
   'use strict';
-  var Y = g.YardMath, N = 64;
+  var Y = g.YardMath, N = 64, FINE = 2; // drawings are laid out on a 64 by 64 grid and painted FINE times as sharp
   var ALL = g.PlantData.concat(g.PlantStandins || []), LIST = ALL.filter(function (p) { return !p.tree; }); // facts and sources live in plant-data.js. LIST can go in a bed; trees go on the map with the Tree tool.
 
   // Kinds of tree. A kind whose key is also in plant-data.js has its own page. leaf and fall are leaf colors, bloom is [first month, last month, color],
@@ -90,6 +90,15 @@
   }
 
   // ---------- drawings ----------
+  // Which empty pixels are open air: ones a 3 by 3 brush can reach from the edge of the picture without touching the plant.
+  function outside(A, M) {
+    var fits = new Uint8Array(M * M), out = new Uint8Array(M * M), S = [], x, y, i;
+    for (y = 0; y < M; y++) for (x = 0; x < M; x++) { var ok = 1; for (var b = -1; b < 2 && ok; b++) for (var a = -1; a < 2; a++) if (x + a >= 0 && y + b >= 0 && x + a < M && y + b < M && A[(y + b) * M + x + a]) { ok = 0; break; } fits[y * M + x] = ok; }
+    for (i = 0; i < M; i++) [i, (M - 1) * M + i, i * M, i * M + M - 1].forEach(function (q) { if (fits[q] === 1) { fits[q] = 2; S.push(q); } });
+    while (S.length) { i = S.pop(); x = i % M; y = (i - x) / M; if (x && fits[i - 1] === 1) { fits[i - 1] = 2; S.push(i - 1); } if (x < M - 1 && fits[i + 1] === 1) { fits[i + 1] = 2; S.push(i + 1); } if (y && fits[i - M] === 1) { fits[i - M] = 2; S.push(i - M); } if (y < M - 1 && fits[i + M] === 1) { fits[i + M] = 2; S.push(i + M); }
+      for (b = -1; b < 2; b++) for (a = -1; a < 2; a++) if (x + a >= 0 && y + b >= 0 && x + a < M && y + b < M) out[(y + b) * M + x + a] = 1; }
+    return out;
+  }
   // Shrubs share one drawing. leaf runs dark to light, rx and ry are half the width and height, w is leaf size; show is what each state carries.
   var SHRUB = {
     beautyberry: { leaf: ['#3a7030', '#4f8f3c', '#6cab4e', '#97cc6c'], rx: 28, ry: 27, n: 105, w: 8, arch: 2.1, show: { bloom: { n: 12, is: 'dots', c: ['#e3b6d2', '#f8e4ee'] }, fall: { n: 34, is: 'berries', c: ['#7a2a94', '#b04cc6', '#e8a6f2'] } } },
@@ -222,7 +231,7 @@
     texassotol: { G: ['#5a7f56', '#7a9f70', '#a9c694'], n: 78, len: 30, wide: 1.6, teeth: '#d8d6a0', stalk: 'plume', c: ['#c9c088', '#e8e2b4', '#fbf8dc'] }, twistleafyucca: { G: ['#4f7a4c', '#6f9a62', '#a0c088'], n: 26, len: 25, wide: 3, twist: 1, teeth: '#d9b46a', stalk: 'bells', c: ['#d6dcb8', '#f6f8e6', '#a3b07c'] },
     centuryplant: { G: ['#6d8f8c', '#8fb0a8', '#bfd5ca'], n: 17, len: 31, wide: 7, teeth: '#4a3a34' }, spicelily: { G: ['#5f8468', '#7fa384', '#a8c4a4'], n: 13, len: 27, wide: 5, low: 1, spots: '#5a3450', stalk: 'threads', c: ['#cfd8a4', '#eef0cc', '#8f5a5c'] }
   };
-  var CACTUS = { pricklypear: 1, claretcup: 1, lacecactus: 1, candelilla: 1, leatherstem: 1 };
+  var CACTUS = { pricklypear: 1, claretcup: 1, lacecactus: 1, candelilla: 1 };
   var VINE4 = {
     scarletleather: { G: ['#3a7446', '#569260', '#88b98a'], n: 130, leaf: 'oval', f: 'urn', c: ['#b0142c', '#dc2c3c', '#ff8c88'], nf: 17 }, snapdragonvine: { G: ['#4a7c3c', '#679a52', '#97c27a'], n: 170, leaf: 'arrow', f: 'snap', c: ['#5e2c94', '#8a4cc0', '#fff6d8'], nf: 20 },
     wisteria: { G: ['#457c38', '#62994e', '#93c276'], n: 150, leaf: 'oval', f: 'chain', c: ['#7d68c4', '#a493e2', '#d6ccf6'], nf: 11 }, mustanggrape: { G: ['#3f7034', '#5a8d48', '#d3dccb'], n: 95, leaf: 'grape', f: 'bunch', c: ['#1c1428', '#3a2850', '#8872a4'], nf: 11 }
@@ -273,16 +282,19 @@
   function mix(a, b, t) { var A = parseInt(a.slice(1), 16), B = parseInt(b.slice(1), 16), o = '#'; [16, 8, 0].forEach(function (s) { o += ('0' + Math.round((A >> s & 255) + ((B >> s & 255) - (A >> s & 255)) * t).toString(16)).slice(-2); }); return o; }
   function draw(k, state, v, wall) { k = LIKE[k] || k; // wall: a vine spread over a fence, with no trellis. state can carry the season too, like 'green-fall'
     var extra = (state.match(/-(bloom|fruit)$/) || [])[1]; state = state.replace(/-(bloom|fruit)$/, ''); var month = /-fall$/.test(state) ? 'fall' : ''; state = state.replace('-fall', '');
-    var c = document.createElement('canvas'); c.width = c.height = N; var x = c.getContext('2d'), R = dice(v * 97 + k.length * 31 + 5), i;
-    function P(a, b, col, w, h) { x.fillStyle = col; x.fillRect(Math.round(a), Math.round(b), w || 1, h || 1); }
+    var c = document.createElement('canvas'); c.width = c.height = N * FINE; var x = c.getContext('2d'), R = dice(v * 97 + k.length * 31 + 5), i;
+    function P(a, b, col, w, h) { x.fillStyle = col; x.fillRect(Math.round(a * FINE), Math.round(b * FINE), Math.max(1, Math.round((w || 1) * FINE)), Math.max(1, Math.round((h || 1) * FINE))); }
     function any(L) { return L[Math.floor(R() * L.length)]; } var any1 = any;
     function stem(x0, x1, top, L, bend, w) { // from the ground at x0 to (x1, top); bend above 1 arches over
-      var n = Math.max(2, N - 2 - top) * 1.3; for (var t = 0; t <= 1; t += 1 / n) P(x0 + (x1 - x0) * Math.pow(t, bend || 1.6), N - 2 - (N - 2 - top) * (bend > 2 ? Math.sin(t * 1.75) : t), L[Math.min(L.length - 1, Math.floor(t * L.length))], w || 1);
+      var n = Math.max(2, N - 2 - top) * 1.3 * FINE; for (var t = 0; t <= 1; t += 1 / n) P(x0 + (x1 - x0) * Math.pow(t, bend || 1.6), N - 2 - (N - 2 - top) * (bend > 2 ? Math.sin(t * 1.75) : t), L[Math.min(L.length - 1, Math.floor(t * L.length))], (w || 1) * (t < 0.45 ? 1 : 0.5), 0.5); // thick at the foot, thin at the tip
     }
     function leaf(a, b, dir, len, L) { for (var j = 0; j < len; j++) { var h = j < 2 || j > len - 3 ? 1 : 2; P(a + dir * j, b - j * 0.55, L[j % 2 ? 0 : 1], 1, h + (j > 2 && j < len - 4 ? 1 : 0)); } }
     function blade(L) { return R() < 0.4 ? [L[0], L[0], L[1]] : R() < 0.6 ? L : [L[0], L[1], L[1]]; }
     var spread, tx, ty, brown = ['#6b4c2f', '#8a6642', '#a5805a'], G;
-    if (TREE[k]) {
+    if (state === 'gone') return c;
+    var own = g.YardArt && g.YardArt[k]; // web/art-*.js can draw any plant its own way
+    if (own && own({ k: k, state: state, fall: month === 'fall', extra: extra || '', v: v, wall: !!wall, best: best(k), P: P, R: R, any: any, stem: stem, leaf: leaf, blade: blade, mix: mix, brown: brown, N: N, plant: ALL.find(function (p) { return p.key === k; }), tree: TREE[k], kind: TREES.find(function (q) { return q.key === k; }) }) !== false) ; // false means: use the drawing below after all
+    else if (TREE[k]) {
       var t = TREE[k], K = TREES.find(function (q) { return q.key === k; }), base = state === 'fall' ? K.fall : K.leaf, bark = t.bark ? t.bark : k === 'cypress' ? ['#7a5642', '#97705a', '#b48c74'] : ['#5a4a3c', '#776554', '#978470'], twigs = []; G = [mix(base, '#16241a', 0.42), mix(base, '#16241a', 0.2), base, mix(base, '#fff3b0', 0.3)];
       var bareT = state === 'winter', low = Math.min(N - 8, t.cy + t.ry * 0.7);
       function limb(x0, y0, x1, y1, w) { var n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) * 1.4 + 1; for (var j = 0; j <= n; j++) { var f = j / n, z = Math.max(1, Math.round(w * (1 - f * 0.75))); P(x0 + (x1 - x0) * f - z / 2, y0 + (y1 - y0) * Math.pow(f, 0.85), bark[Math.min(2, Math.floor(f * 2 + R()))], z, 1); } }
@@ -651,14 +663,17 @@
         if (state === 'bloom') for (i = 0; i < 13; i++) { a = i * 2.4; r = Math.sqrt((i + 0.5) / 13); lx = Math.round(32 + Math.cos(a) * r * 23); ly = Math.round(30 + Math.sin(a) * r * 19); P(lx, ly, '#d81f2a', 3, 5); P(lx + 1, ly, '#ff5a52', 1, 4); P(lx + 1, ly - 3, '#ffb3a0', 1, 3); P(lx, ly + 5, '#2c5a2a', 3, 1); }
       }
     }
-    // a dark edge keeps each plant readable against its neighbors
-    var im = x.getImageData(0, 0, N, N), D = im.data, A = new Uint8Array(N * N); for (i = 0; i < N * N; i++) A[i] = D[i * 4 + 3] > 40 ? 1 : 0;
-    for (var yy = 0; yy < N; yy++) for (var xx = 0; xx < N; xx++) {
-      i = yy * N + xx; if (A[i]) { D[i * 4 + 3] = 255; continue; }
-      var m = xx && A[i - 1] ? i - 1 : xx < N - 1 && A[i + 1] ? i + 1 : yy && A[i - N] ? i - N : yy < N - 1 && A[i + N] ? i + N : -1;
-      if (m >= 0) { for (var q = 0; q < 3; q++) D[i * 4 + q] = D[m * 4 + q] * 0.36; D[i * 4 + 3] = 255; }
+    // A dark edge keeps each plant readable against its neighbors. It follows the outside only, so small gaps between blades stay open.
+    var M = N * FINE, im = x.getImageData(0, 0, M, M), D = im.data, A = new Uint8Array(M * M); for (i = 0; i < M * M; i++) A[i] = D[i * 4 + 3] > 40 ? 1 : 0;
+    var out = outside(A, M);
+    for (var yy = 0; yy < M; yy++) for (var xx = 0; xx < M; xx++) {
+      i = yy * M + xx; if (A[i]) { D[i * 4 + 3] = 255; continue; } if (!out[i] && yy < M * 0.6) continue; // gaps near the ground fill with shade
+      var m = xx && A[i - 1] ? i - 1 : xx < M - 1 && A[i + 1] ? i + 1 : yy && A[i - M] ? i - M : yy < M - 1 && A[i + M] ? i + M : -1;
+      if (m >= 0) { for (var q = 0; q < 3; q++) D[i * 4 + q] = D[m * 4 + q] * 0.4; D[i * 4 + 3] = 255; }
     }
     x.putImageData(im, 0, 0); return c;
   }
-  g.YardPlants = { mat: function (k) { return !!MATS[k]; }, WALLS: WALLS, TREES: TREES, treeKind: treeKind, LIST: LIST, ALL: ALL, plain: plain, get: get, any: any, cling: cling, lineUp: lineUp, layout: layout, look: look, season: season, best: best, draw: draw, shape: function (k) { return TREE[k]; }, early: function (k) { return TREES.some(function (t) { return t.key === k && t.early; }); } };
+  // How much of its picture each tree fills, measured from the drawings in art-trees.js
+  var BOX = { loblolly: { rx: 26, ry: 19, cy: 20 }, desertwillow: { rx: 28, ry: 22, cy: 25 }, liveoak: { rx: 32, ry: 23, cy: 34 }, escarpmentoak: { rx: 31, ry: 24, cy: 27 }, buroak: { rx: 32, ry: 21, cy: 23 }, postoak: { rx: 32, ry: 23, cy: 24 }, cedarelm: { rx: 24, ry: 25, cy: 27 }, pecan: { rx: 31, ry: 22, cy: 23 }, evesnecklace: { rx: 24, ry: 21, cy: 23 }, chinquapin: { rx: 32, ry: 21, cy: 22 }, soapberry: { rx: 27, ry: 22, cy: 24 }, waferash: { rx: 28, ry: 21, cy: 25 }, leadtree: { rx: 28, ry: 22, cy: 26 }, bigtoothmaple: { rx: 27, ry: 25, cy: 26 }, dogwood: { rx: 31, ry: 22, cy: 25 }, sweetgum: { rx: 25, ry: 25, cy: 26 }, magnolia: { rx: 31, ry: 28, cy: 30 }, mexicanolive: { rx: 27, ry: 23, cy: 26 }, plum: { rx: 31, ry: 20, cy: 22 }, peach: { rx: 31, ry: 19, cy: 25 }, apple: { rx: 31, ry: 20, cy: 23 }, mexplum: { rx: 32, ry: 20, cy: 23 }, fig: { rx: 31, ry: 23, cy: 31 }, shumard: { rx: 31, ry: 21, cy: 22 }, texasredoak: { rx: 30, ry: 23, cy: 25 }, osageorange: { rx: 32, ry: 23, cy: 25 }, mesquite: { rx: 31, ry: 18, cy: 23 }, redbud: { rx: 32, ry: 19, cy: 23 }, pistache: { rx: 32, ry: 22, cy: 23 } };
+  g.YardPlants = { mat: function (k) { return !!MATS[k]; }, WALLS: WALLS, TREES: TREES, treeKind: treeKind, LIST: LIST, ALL: ALL, plain: plain, get: get, any: any, cling: cling, lineUp: lineUp, layout: layout, look: look, season: season, best: best, draw: draw, shape: function (k) { return BOX[k] || TREE[k]; }, early: function (k) { return TREES.some(function (t) { return t.key === k && t.early; }); } };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -20,7 +20,7 @@ with sync_playwright() as p:
     def snap(n): shots and g.screenshot(path=str(shots / (n + ".png")))
     tmp.write_text(json.dumps(yard), encoding="utf-8"); g.goto(url + "yard-map.html"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(1200)
     B = lambda: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs.find(o => o.name === 'Corner')"))[1]
-    def mix(): n = g.inner_text("#tip"); g.click("#f-mix"); g.wait_for_function("n => document.getElementById('tip').textContent !== n", arg=n, timeout=90000); return B()
+    def mix(): own = "JSON.stringify(JSON.parse(localStorage.getItem('yardMap')).objs.map(o => o.own || 0))"; n = g.evaluate(own); g.click("#f-mix"); g.wait_for_function("n => " + own + " !== n", arg=n, timeout=30000); return B()
     y3 = json.loads(json.dumps(yard)); y3["place"] = {"at": [32.78, -96.8], "zone": "8b", "region": {"l3": "32", "name": "Texas Blackland Prairies", "part": "", "state": "TX"}, "soil": {"kind": "clay", "word": "heavy clay", "name": "X", "ph": 7.9, "drain": "", "city": False, "sand": 22, "clay": 52}, "land": {"slope": 1}}
     tmp.write_text(json.dumps(y3), encoding="utf-8"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(1000); T = lambda: g.inner_text("#soilMix"); P = lambda: g.evaluate("JSON.parse(localStorage.getItem('yardMap')).place")
     P_now = lambda: (g.wait_for_timeout(500), P()["mySoil"])[1]

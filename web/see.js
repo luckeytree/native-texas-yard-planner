@@ -8,7 +8,7 @@
   function keep() { try { localStorage.setItem(KEY, JSON.stringify(now)); } catch (e) { /* it lasts until the page closes */ } put(); }
   function make() {
     box = document.createElement('dialog'); box.id = 'seeBox'; box.setAttribute('aria-labelledby', 'h-see');
-    box.innerHTML = '<h2 id="h-see" tabindex="-1">Text and contrast</h2><fieldset><legend>Text size</legend>' + ['Regular', 'Bigger', 'Biggest'].map(function (t, i) { return '<label><input type="radio" name="seeBig" value="' + i + '"> <span style="font-size:' + 16 * SIZE[i] + 'px">' + t + '</span></label>'; }).join('') + '</fieldset><label><input type="checkbox" id="seeStrong"> Stronger contrast</label><p>We\'ll remember this in this browser. It works on every page here.</p><button type="button" class="btn primary" id="seeDone">Done</button>';
+    box.innerHTML = '<h2 id="h-see" tabindex="-1">Text size and contrast</h2><fieldset><legend>Text size</legend>' + ['Regular', 'Bigger', 'Biggest'].map(function (t, i) { return '<label><input type="radio" name="seeBig" value="' + i + '"> <span style="font-size:' + 16 * SIZE[i] + 'px">' + t + '</span></label>'; }).join('') + '</fieldset><label><input type="checkbox" id="seeStrong"> Stronger contrast</label><p>We\'ll remember this in this browser. It works on every page here.</p><button type="button" class="btn primary" id="seeDone">Done</button>';
     document.body.appendChild(box);
     box.addEventListener('change', function (e) { if (e.target.name === 'seeBig') now.big = +e.target.value; else now.strong = e.target.checked; keep(); });
     box.querySelector('#seeDone').onclick = function () { box.close(); }; box.addEventListener('close', function () { if (from && document.contains(from)) from.focus(); });

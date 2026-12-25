@@ -181,9 +181,10 @@
     return r.state && p.states && p.states.length ? { is: 'no', text: 'No wild records in ' + STATES[r.state] } : { is: 'unknown', text: '' };
   }
   // One sentence naming the plants known to be toxic if eaten. Silence about the rest isn't a promise that they're safe.
+  function toxTo(p) { return p.tox === 'both' ? 'people and pets' : p.toxWho || (p.tox === 'livestock' ? 'livestock, pets unknown' : p.tox || ''); }
   function toxic(L) {
     var T = L.filter(function (p) { return p.tox; }); if (!T.length) return '';
-    return 'Toxic if eaten: ' + T.map(function (p) { return p.name + ' (' + (p.tox === 'both' ? 'people and pets' : p.toxWho || (p.tox === 'livestock' ? 'livestock, pets unknown' : p.tox)) + ')'; }).join(', ') + '.' + (T.some(function (p) { return p.standin; }) ? ' For most stand-ins we only checked dogs and cats, so keep children from eating them too.' : '');
+    return 'Toxic if eaten: ' + T.map(function (p) { return p.name + ' (' + toxTo(p) + ')'; }).join(', ') + '.' + (T.some(function (p) { return p.standin; }) ? ' For most stand-ins we only checked dogs and cats, so keep children from eating them too.' : '');
   }
   function soilHere(place) { return place && (place.mySoil || place.soil && place.soil.kind) || ''; }
   // Reasons this plant could struggle here. inGround is false for pots and raised beds, which get their own soil.
@@ -195,5 +196,5 @@
     if (inGround && p.phMax && place && place.soil && place.soil.ph != null && place.soil.ph > p.phMax) L.push('your soil may be too alkaline');
     return L;
   }
-  g.YardPlace = { choose: choose, noTown: noTown, find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, native: native, doubts: doubts, inTexas: inTexas, stateOf: stateOf, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
+  g.YardPlace = { choose: choose, noTown: noTown, find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, toxTo: toxTo, native: native, doubts: doubts, inTexas: inTexas, stateOf: stateOf, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
 })(typeof window !== 'undefined' ? window : globalThis);

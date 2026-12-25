@@ -21,7 +21,7 @@
   "scent": null,
   "fruit": "Narrow, hairy gray-green pods 4 to 5 inches long split open and let go seeds with silky tails, around late summer and fall.{1,2}",
   "grow": [
-   "Wear gloves, because the sap can irritate your skin. Pick the pods when they're ripe but still closed, and keep them in a paper bag so the seeds don't blow away.{1}",
+   "Wear gloves, because the sap can irritate your skin.{2} Pick the pods when they're ripe but still closed, and keep them in a paper bag so the seeds don't blow away.{1}",
    "Sow outdoors in fall after frost. For spring sowing, give the seed a month in the fridge in damp mix first.{1}"
   ],
   "look": "Look closely at one tiny flower. It has five little hoods with a horn in each, set in a flat-topped orange cluster.{2}",
@@ -806,7 +806,7 @@
    "Harvest seed in June and sow it right away. Keep it moist and out of hot sun.{1}",
    "Wear gloves, dig up a clump and gently shake apart the small plants.{1}"
   ],
-  "look": "Compare the leaves. The low ones are rounded with toothed edges, and the ones up the stem are smaller and cut into lobes.{1}",
+  "look": "Compare the leaves. The low ones are rounded with toothed edges, and the ones up the stem are smaller and cut into lobes.{1,3}",
   "src": [
    [
     "Native Plant Society of Texas",
@@ -952,7 +952,7 @@
    "Purple poppy mallow",
    "Buffalo rose"
   ],
-  "habitat": "It grows wild in prairies, open woods, rocky hills, thickets and along roadsides.{1,4}",
+  "habitat": "It grows wild in prairies, open woods, rocky hills, thickets and along roadsides.{1,2,4}",
   "wildlife": {
    "bees": "1,3",
    "butterflies": "1",
@@ -960,7 +960,7 @@
   },
   "deer": {
    "level": "sometimes",
-   "text": "Some call it deer resistant, but Missouri says deer do eat the leaves.{2,3}"
+   "text": "Deer eat the leaves, and so do rabbits.{3}"
   },
   "scent": null,
   "fruit": "After the flower comes a ring of 15 to 25 kidney-shaped pieces, each holding one seed.{2}",

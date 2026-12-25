@@ -232,7 +232,7 @@
   "grow": [
    "Sow seed about a quarter inch deep, right where you want it, in late spring.{5}"
   ],
-  "look": "Touch a leaf. It is covered in long, silky silver hairs.{1}",
+  "look": "Touch a leaf. It's woolly, with a coat of hairs that makes it look silver.{1,2}",
   "src": [
    [
     "Wikipedia",
@@ -261,7 +261,7 @@
    "Redwhisker clammyweed",
    "Roughseed clammyweed"
   ],
-  "habitat": "It grows on sand and gravel bars, sandy washes and disturbed ground.{1,3}",
+  "habitat": "It grows on sandy or gravelly ground, in sandy washes and on disturbed ground.{1,2,3}",
   "wildlife": {
    "birds": "1",
    "butterflies": "1,2"
@@ -302,8 +302,7 @@
   "scent": null,
   "fruit": null,
   "grow": [
-   "Sow seed where you want it to grow.{2}",
-   "Plants grown from seed may not bloom until the second year.{2}"
+   "Sow seed where you want it to grow.{2}"
   ],
   "look": "Look for old faded flowers still holding on below the fresh yellow ones. If you touch one, wash your hands.{1,2}",
   "src": [
@@ -1049,7 +1048,7 @@
    "American century plant",
    "Maguey"
   ],
-  "habitat": "It's planted widely in dry, warm places and native to Mexico.{1}",
+  "habitat": "It's native to Mexico and now grows wild in many other places, parts of Texas included.{1}",
   "wildlife": {},
   "deer": {
    "level": "rarely",
@@ -1161,7 +1160,7 @@
   "grow": [
    "Divide a clump, or plant small plugs and let them knit together.{3,5}"
   ],
-  "look": "Crouch in spring and find the little bunched seed heads down among the leaves.{4}",
+  "look": "Crouch in spring and find the little bunched seed heads at the tips of the thin stems.{4}",
   "src": [
    [
     "US Geological Survey, Plants of Louisiana",
@@ -1191,7 +1190,7 @@
    "Golden leadball tree",
    "Lemonball"
   ],
-  "habitat": "Rocky limestone canyons and cliffs in west and southwest Texas, New Mexico and Mexico.{1,2}",
+  "habitat": "Rocky limestone canyons and cliffs in southwest Texas, New Mexico and Mexico.{1,2}",
   "wildlife": {
    "butterflies": "2"
   },
@@ -1247,7 +1246,7 @@
    "Texas live oak",
    "Hill Country live oak"
   ],
-  "habitat": "Hills, rock outcrops and savannas, often on limestone or granite.{2}",
+  "habitat": "Rock outcrops, especially limestone and granite, and many kinds of soil.{2}",
   "wildlife": {
    "birds": "1,2",
    "hummingbirds": "1"
@@ -1410,7 +1409,7 @@
   "also": [
    "Cedro blanco"
   ],
-  "habitat": "Dry, rocky mountain slopes and canyon walls in the Southwest and Mexico.{2}",
+  "habitat": "Dry, rocky mountain slopes and canyon walls in the Southwest and Mexico.{1,2}",
   "wildlife": {
    "birds": "1",
    "hummingbirds": "1"
@@ -1469,7 +1468,7 @@
    "Weesatch",
    "Mealy wattle"
   ],
-  "habitat": "Lowlands and old fields with sandy or clay soil, mostly Central and South Texas.{2}",
+  "habitat": "Lowlands and old fields with sandy or clay soil, mostly Central and South Texas.{1,2}",
   "wildlife": {
    "birds": "1",
    "hummingbirds": "1",
@@ -1537,7 +1536,7 @@
   "fruit": "It makes spores in place of fruit and seed, on the undersides of the fronds in summer.{2}",
   "grow": [
    "Divide the creeping stems of an established clump.{1,3}",
-   "You can also grow it from spores, which is slower going.{3}"
+   "You can also grow it from spores.{3}"
   ],
   "look": "Look for the thin, shiny black stems holding each small, fan-shaped leaflet.{2}",
   "src": [
@@ -1705,7 +1704,7 @@
    "moths": "3",
    "caterpillars": "1,3"
   },
-  "deer": null,
+  "deer": {"level": "rarely", "text": "It's listed as resistant to deer.{1}"},
   "scent": "The flowers are fragrant.{1,2}",
   "fruit": "Narrow, flat, smooth pods up to 5 inches long ripen in late summer and split in fall. The seeds are poisonous.{1}",
   "grow": [
@@ -1784,7 +1783,7 @@
   "also": [
    "Alkali dropseed"
   ],
-  "habitat": "It grows in salty flats, meadows, valleys, prairies and sandy or gravelly slopes.{1,2}",
+  "habitat": "It grows in salty flats, meadows, valleys, prairies and sandy or gravelly slopes.{1,2,3}",
   "wildlife": {},
   "deer": {
    "level": "rarely",

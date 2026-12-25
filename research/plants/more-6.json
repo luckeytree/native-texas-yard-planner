@@ -344,7 +344,7 @@
    "Five-leaved ivy",
    "Thicket creeper"
   ],
-  "habitat": "Woods, thickets, rocky bluffs, riverbanks and fence rows.{1,3}",
+  "habitat": "Woods, thickets, rocky bluffs, riverbanks and fence rows.{1,3,4}",
   "wildlife": {
    "birds": "1,2,3",
    "bees": "2,3",
@@ -358,7 +358,7 @@
   "scent": null,
   "fruit": "Small blue-black berries, often hidden until the leaves drop, on stalks that turn red.{2,3} They're poisonous.{2,4}",
   "grow": [
-   "Dig up a stem that has rooted where it touched the ground and pot it. Wear gloves and long sleeves.{1,5}",
+   "Dig up a stem that has rooted where it touched the ground and pot it.{1,4} Wear gloves and long sleeves.{5}",
    "Think twice before making more. It spreads fast on its own.{4}"
   ],
   "look": "Look for the branched tendrils that end in little flat pads stuck to bark or brick.{3} Leave them in place.",

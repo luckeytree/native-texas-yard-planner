@@ -20,7 +20,8 @@ with sync_playwright() as p:
     def snap(n): shots and g.screenshot(path=str(shots / (n + ".png")))
     tmp.write_text(json.dumps(yard), encoding="utf-8"); g.goto(url + "yard-map.html"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(1200)
     B = lambda: (g.wait_for_timeout(450), g.evaluate("JSON.parse(localStorage.getItem('yardMap')).objs.find(o => o.name === 'Corner')"))[1]
-    def mix(): n = g.inner_text("#tip"); g.click("#f-mix"); g.wait_for_function("n => document.getElementById('tip').textContent !== n", arg=n, timeout=90000); return B()
+    def mix(): # two mixes can end up with the same number of plants, and so the same message, so wait for the planting to change
+        now = "() => JSON.stringify(JSON.parse(localStorage.getItem('yardMap')).objs.map(o => o.own || 0))"; n = g.evaluate(now); g.click("#f-mix"); g.wait_for_function("n => JSON.stringify(JSON.parse(localStorage.getItem('yardMap')).objs.map(o => o.own || 0)) !== n", arg=n, timeout=30000); return B()
     g.click("#sunBtn"); g.wait_for_timeout(2500); g.click("#list button[data-pick]:has-text('Corner')"); g.wait_for_timeout(200); t = g.inner_text("#detail"); check("the bed asks if the light is right", g.is_visible("#f-light") and "grass won't grow" in t, t[t.find("sq ft") - 6:][:170])
     seen = set(); [seen.update(mix()["plants"]) for _ in range(6)]; d = B(); check("no red yucca in the shady corner", "redyucca" not in seen, sorted(seen)); check("it says nothing's been looked up", g.is_visible("#f-look"), g.inner_text(".why")); snap("estimate")
     g.select_option("#f-light", "shade"); g.wait_for_timeout(200); check("a light answer is kept", B().get("light") == "shade" and "You chose full shade" in g.inner_text("#detail")); snap("told")

@@ -1,7 +1,7 @@
 """Draw the picture for each garden look in View, from a real suggested bed. python scripts/make_looks.py [look ...] writes web/looks/*.jpg. Needs a built copy (YARD_SITE)."""
 import functools, http.server, io, json, os, pathlib, sys, threading
 from PIL import Image
-from playwright.sync_api import sync_playwright
+from pagewait import sync_playwright
 root = pathlib.Path(__file__).resolve().parent.parent; to = root / "web" / "looks"; to.mkdir(exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -17,7 +17,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(channel="chromium", args=["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"])
     for k in sys.argv[1:] or SET:
         s = {**SET[k], **({"roll": ROLL[k]} if k in ROLL else {})}; g = b.new_page(viewport={"width": 1500, "height": 900}); g.set_default_timeout(6000); g.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort()); g.goto(U + "yard-map.html"); g.wait_for_timeout(300)
-        print(k, g.evaluate(MAKE, [k, s])); g.evaluate("() => { const s = localStorage.getItem('yardMap'); addEventListener('pagehide', () => localStorage.setItem('yardMap', s)); }"); g.reload(); g.wait_for_timeout(500); g.click("#toView"); g.wait_for_function("window.__yardView && __yardView.count() > 0", timeout=60000)
+        print(k, g.evaluate(MAKE, [k, s])); saved = g.evaluate("localStorage.getItem('yardMap')"); g.close(); c0 = b.new_context(viewport={"width": 1500, "height": 900}); c0.add_init_script("localStorage.setItem('yardMap', " + json.dumps(saved) + ")"); g = c0.new_page(); g.set_default_timeout(9000); g.route(lambda u: "127.0.0.1" not in u, lambda r: r.abort()); g.goto(U + "yard-map.html"); g.wait_for_timeout(500); g.click("#toView"); g.wait_for_function("window.__yardView && __yardView.count() > 0", timeout=60000)
         g.select_option("#vWhen", s["month"]); g.evaluate("(() => { const s = __yardView.state; s.span = 26; s.yaw = s.want = 0; s.tilt = 30; s.x = 11; s.z = 3.4; __yardView.ask(); })()"); g.wait_for_timeout(1500)
         im = Image.open(io.BytesIO(g.locator("#view").screenshot())).convert("RGB"); w, h = im.size; im.save(root / f"out/tmp/look-{k}.png"); c = int(min(w, h * 1.6) * 0.75); d = int(c / 1.6); y = int(h * 0.42); im = im.crop(((w - c) // 2, y - d // 2, (w + c) // 2, y - d // 2 + d)).resize((480, 300), Image.LANCZOS); im.save(pathlib.Path(os.environ.get("LOOKS_TO", to)) / f"{k}.jpg", quality=82, optimize=True); g.close()
     b.close()

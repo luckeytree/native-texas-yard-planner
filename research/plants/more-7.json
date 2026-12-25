@@ -225,7 +225,7 @@
    "Goldenmane tickseed",
    "Dye flower"
   ],
-  "habitat": "It grows in prairies, meadows, pastures and roadsides, often on sandy or limestone soil.{1,2,3}",
+  "habitat": "It grows in prairies, meadows, pastures and roadsides, often on dry, sandy soil.{1,2,3}",
   "wildlife": {
    "birds": "1",
    "bees": "1",
@@ -853,7 +853,7 @@
   },
   "deer": null,
   "scent": null,
-  "fruit": "Tiny round or oval peppers turn from green to bright red from late spring into fall.{1,2}",
+  "fruit": "Tiny round or oval peppers follow the flowers and turn from green to bright red.{1,2}",
   "grow": [
    "Start seed indoors 6 to 8 weeks before the last frost.{1}",
    "Keep the soil warm and moist until it sprouts, then move the seedlings out.{1}"
@@ -1218,11 +1218,11 @@
    "text": "Deer usually leave it alone.{3}"
   },
   "scent": null,
-  "fruit": "One to four curved, one-sided spikes that turn tan.{2}",
+  "fruit": "One to four curved, one-sided spikes that turn tan.{2,4}",
   "grow": [
    "Sow seed in late fall, winter or early spring, no deeper than a quarter inch.{1}"
   ],
-  "look": "Look for the seed heads that hang flat off one side of the stalk and curl like an eyebrow as they age.{2}",
+  "look": "Look for the seed heads that hang flat off one side of the stalk and curl like an eyebrow as they age.{2,3}",
   "src": [
    [
     "Native Plant Society of Texas",
@@ -1292,7 +1292,7 @@
   },
   "deer": {
    "level": "sometimes",
-   "text": "Deer may eat the young growth.{1}"
+   "text": "Browsing animals may eat the young growth,{1} though NC State calls it deer resistant.{2}"
   },
   "scent": null,
   "fruit": "Open, drooping sprays of purple spikelets that fade to tan or gray.{3}",
@@ -1592,7 +1592,7 @@
   "fruit": "Small, hard-to-see bean pods follow the flowers.{1,2}",
   "grow": [
    "Soak seed in warm water for a day, then sow it 1/8 inch deep and keep it damp until it sprouts.{1}",
-   "Root soft new cuttings in spring or early summer.{1,2}"
+   "Root soft new cuttings in early spring or summer.{1,2}"
   ],
   "look": "Look closely at one leaf. It's really a row of tiny oval leaflets.{2}",
   "src": [
@@ -1666,7 +1666,7 @@
   "fruit": "Female trees drop wrinkled, yellow-green balls 3 to 6 inches across in fall. Their milky sap is sticky.{2,3}",
   "grow": [
    "Let a fruit rot in a damp spot for a few months, then wash out the seeds.{3}",
-   "Chill seed for 30 to 45 days before a spring sowing.{3}",
+   "Chill seed for 30 days before a spring sowing.{3}",
    "Root cuttings in June or January.{3}"
   ],
   "look": "Look at the bark on an older trunk for its orange-brown color and deep ridges.{2}",

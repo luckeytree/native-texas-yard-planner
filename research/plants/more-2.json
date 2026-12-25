@@ -253,7 +253,7 @@
   "scent": null,
   "fruit": "The soft plumes turn bronze to chestnut brown as the seed ripens, then fade to gray and stay into winter.{2}",
   "grow": [
-   "Collect seed in fall. Sow it about a quarter inch deep outdoors in late fall or early spring.{1}"
+   "Collect seed in fall. Sow it about a quarter inch deep outdoors in late fall or early spring.{1}", "Think before you make more. It can spread hard in some places, such as restored prairies.{3}"
   ],
   "look": "When it blooms, look for little bright yellow tassels hanging from the plumes.{2,3}",
   "src": [
@@ -649,7 +649,7 @@
    "moths": "1",
    "caterpillars": "1,2"
   },
-  "deer": null,
+  "deer": {"level": "sometimes", "text": "It's listed as deer resistant, but deer do eat the berries.{2}"},
   "scent": null,
   "fruit": "Orange-red berries on female plants ripen in September and can last until mid-March.{2}",
   "grow": [
