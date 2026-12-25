@@ -19,7 +19,7 @@ ok('slope, rock, flooding and swelling clay', () => {
 });
 ok('native answers', () => { assert.equal(P.native(p, TX).is, 'yes'); assert.equal(P.native({ tx: ['35'] }, TX).is, 'near'); assert.equal(P.native(p, OH).is, 'state'); assert.equal(P.native({ tx: ['32'], states: ['TX'] }, OH).is, 'no'); assert.equal(P.native(p, null).is, 'unknown'); });
 ok('doubts', () => { assert.deepEqual(P.doubts(p, TX, true), ['heavy clay may stay too wet']); assert.deepEqual(P.doubts(p, TX, false), []); assert.deepEqual(P.doubts(p, OH, true), ['winters may be too cold']); assert.deepEqual(P.doubts(p, null, true), []); });
-ok('hostile place is refused', () => { assert.equal(P.clean({ at: ['x', 1] }), null); const c = P.clean({ at: [32, -96], zone: '<b>', region: { state: 'ZZ', name: 'x'.repeat(999) }, mySoil: 'constructor', soil: { kind: 'toString' } }); assert(!c.zone && c.region.state === '' && c.region.name.length === 60 && !c.mySoil && !c.soil); });
+ok('hostile place is refused', () => { assert.equal(P.clean({ at: ['x', 1] }), null); const c = P.clean({ at: [32, -96], zone: '<b>', region: { state: 'ZZ', name: 'x'.repeat(999) }, mySoil: 'constructor', soil: { kind: 'toString' } }); assert(!c.zone && c.region.state === 'TX' && c.region.name.length === 60 && !c.mySoil && !c.soil); });
 const pt = (full, name, type, dir, town, y, x) => ({ attributes: { full_addr: full, st_name: name, st_postyp: type, st_predir: dir, post_comm: town, post_code: '75218' }, geometry: { y, x } }), spot = { lat: 32.8, lon: -96.7, zip: '75218' };
 ok('the exact house: right street, kind and side of town', () => {
   const L = [pt('100 OAK DR', 'OAK', 'DR', null, 'Dallas', 32.8001, -96.7001), pt('100 OAK LN', 'Oak', 'LN', null, 'Dallas', 32.803, -96.703), pt('100 ELM ST', 'ELM', 'ST', null, 'Dallas', 32.8, -96.7)];
@@ -32,3 +32,8 @@ ok('asks for a town only when there is none', () => {
   ['100 Oak Lane, Dallas', '100 oak ln dallas', '100 Oak Ln 75218', '500 Broadway', '1200 Highway 80', '32.8, -96.7', '-32.8 96.7', 'White Rock Lake', '5 Lake Dr Waco TX', '8 St Marys'].forEach(t => assert.equal(P.noTown(t), false, t));
 });
 ok('census answer', () => { assert.equal(P.readCensus({ result: { addressMatches: [] } }), null); assert.equal(P.readCensus({ result: { addressMatches: [{ coordinates: { x: -96.7, y: 32.8 }, addressComponents: { zip: '75218' }, matchedAddress: 'A' }] } }).zip, '75218'); });
+ok('the right state, where the region map names the wrong one', () => {
+  [['Houston', 29.7604, -95.3698, 'LA', 'TX201', 'TX'], ['Beaumont', 30.0802, -94.1266, 'LA', '', 'TX'], ['Marshall', 32.5449, -94.3674, 'LA', '', 'TX'], ['Fort Worth', 32.7555, -97.3308, 'OK', '', 'TX'], ['Wichita Falls', 33.9137, -98.4934, 'OK', '', 'TX'], ['Denison', 33.7557, -96.5367, 'OK', '', 'TX'], ['El Paso', 31.7619, -106.485, 'TX', '', 'TX'], ['Brownsville', 25.9017, -97.4975, 'TX', '', 'TX'], ['Texarkana, Arkansas', 33.4418, -94.0377, 'LA', 'AR670', 'AR'], ['Lake Charles', 30.2266, -93.2174, 'LA', '', 'LA'], ['Hobbs', 32.7026, -103.136, 'TX', 'NM025', 'NM'], ['Hobbs, no survey', 32.7026, -103.136, 'TX', '', '']].forEach(t => assert.equal(P.stateOf([t[1], t[2]], t[4].slice(0, 2), t[3]), t[5], t[0]));
+  const old = P.clean({ at: [29.7604, -95.3698], region: { l3: '34', state: 'LA' } }); assert.equal(old.region.state, 'TX'); assert.equal(P.native({ tx: ['34'] }, old).is, 'yes');
+  const sure = P.clean({ at: [33.4418, -94.0377], region: { l3: '35', state: 'AR', sure: true } }); assert(sure.region.state === 'AR' && sure.region.sure);
+});
