@@ -48,32 +48,45 @@
     if (a && a.near) { if (!a.zip && b) a.zip = b.zip; return a; }
     // Both can be a block off, so in Texas ask the state's list of address points for this exact house.
     var hit = b || a, dot = null;
-    if (hit ? hit.lat > 25.8 && hit.lat < 36.6 && hit.lon > -106.7 && hit.lon < -93.5 : /\b(tx|texas)\b/i.test(text)) dot = await exact(text, hit).catch(function () { return null; });
+    if (hit ? hit.lat > 25.8 && hit.lat < 36.6 && hit.lon > -106.7 && hit.lon < -93.5 : /\b(tx|texas)\b|\b7[5-9]\d{3}\s*$/i.test(text)) {
+      dot = await exact(text, hit).catch(function () { return null; });
+      if (!dot && hit && !b) dot = await exact(text, null).catch(function () { return null; }); // only a town or a road came back, and the house can be miles from its middle
+    }
     return dot || hit;
   }
   // ---------- the exact house, from Texas's statewide address points (TxGIO, CC0) ----------
   var KINDS = { STREET: 'ST', DRIVE: 'DR', LANE: 'LN', ROAD: 'RD', AVENUE: 'AVE', AV: 'AVE', COURT: 'CT', BOULEVARD: 'BLVD', CIRCLE: 'CIR', TRAIL: 'TRL', PLACE: 'PL', PARKWAY: 'PKWY', TERRACE: 'TER', COVE: 'CV', HIGHWAY: 'HWY', NORTH: 'N', SOUTH: 'S', EAST: 'E', WEST: 'W' };
   function words(t) { return (String(t || '').toUpperCase().match(/[A-Z0-9]+/g) || []).map(function (w) { return own(KINDS, w) ? KINDS[w] : w; }); }
+  // Country roads go by a number, and every county writes them its own way: County Rd 12, CR 12, C R 12, AB COUNTY ROAD 12.
+  var ROADS = [['CR', '(?:COUNTY|CNTY|CO) ?R(?:OA)?D|[A-Z]{0,2}CR|C R'], ['PR', '(?:PRIVATE|PVT) ?R(?:OA)?D|PR|P R'], ['FM', '(?:FARM|RANCH) TO MARKET(?: R(?:OA)?D)?|RANCH R(?:OA)?D|(?:FM|F M|RM|RR)(?: R(?:OA)?D)?'], ['HWY', '(?:HIGHWAY|HWY)|SH|US|U S'], ['I', 'INTERSTATE(?: (?:HIGHWAY|HWY))?|IH|I'], ['LOOP', 'LOOP'], ['SPUR', 'SPUR']].map(function (r) { return [r[0], new RegExp('\\b(?:' + r[1] + ') (\\d{1,4}[A-Z]?)\\b')]; });
+  function road(text) {
+    var t = ' ' + (String(text || '').toUpperCase().match(/[A-Z0-9]+/g) || []).join(' '), i, m;
+    for (i = 0; i < ROADS.length; i++) if ((m = t.match(ROADS[i][1]))) return { kind: ROADS[i][0], num: m[1].replace(/^0+(?=\d)/, ''), rest: t.slice(m.index + m[0].length).trim() };
+    return null;
+  }
   // True when the text is only a number and a street. Without a town, the search can land in another one.
   function noTown(text) {
     if (/,|\b\d{5}(-\d{4})?\s*$|^\s*-?\d+\.\d/.test(text) || !/^\s*\d+\s+\S/.test(text)) return false;
+    var r = road(text.replace(/^\s*\d+/, '')); if (r) return !r.rest.replace(/\b(N|S|E|W|NORTH|SOUTH|EAST|WEST)\b/g, '').trim();
     var W = words(text), last = -1; W.forEach(function (w, i) { if (i > 1 && /^(ST|DR|LN|RD|AVE|CT|BLVD|CIR|TRL|PL|PKWY|TER|CV|WAY|LOOP|RUN|PATH|PASS|XING|SQ)$/.test(w)) last = i; });
     return last > 0 && W.slice(last + 1).every(function (w) { return /^(N|S|E|W|NE|NW|SE|SW)$/.test(w); });
   }
   // The point whose street is the one typed. Close to the rough spot wins, but the wrong kind of street (Oak Dr for Oak Ln) or the wrong side of town (N for S) costs a mile.
   function choose(L, text, spot) {
-    var W = words(text).slice(1), best = null, low = Infinity;
+    var W = words(text).slice(1), best = null, low = Infinity, R = road(String(text).replace(/^\s*\d+/, '')), zip = (String(text).match(/\s(\d{5})(?:-\d{4})?\s*$/) || [])[1];
     L.forEach(function (f) {
-      var a = f.attributes || {}, g = f.geometry, N = words(a.st_name); if (!g || !isFinite(g.x) || !isFinite(g.y) || !N.length || N.some(function (w) { return W.indexOf(w) < 0; })) return;
-      var town = words(a.post_comm), far = spot ? Math.hypot((g.y - spot.lat) * 69, (g.x - spot.lon) * 58) : town.length && town.every(function (w) { return W.indexOf(w) >= 0; }) ? 0 : Infinity;
-      [a.st_postyp, a.st_predir].forEach(function (k) { if (k && W.indexOf(words(k)[0]) < 0) far += 1; }); if (far < low) { low = far; best = f; }
+      var a = f.attributes || {}, g = f.geometry, N = words(a.st_name); if (!g || !isFinite(g.x) || !isFinite(g.y) || !N.length) return;
+      var q = R && road((a.st_pretyp || '') + ' ' + a.st_name); if (R ? !q || q.num !== R.num || (q.kind !== R.kind && /CR|PR/.test(q.kind + R.kind)) : N.some(function (w) { return W.indexOf(w) < 0; })) return;
+      var town = words(a.post_comm), far = spot ? Math.hypot((g.y - spot.lat) * 69, (g.x - spot.lon) * 58) : (town.length && town.every(function (w) { return W.indexOf(w) >= 0; })) || (zip && String(a.post_code || '').slice(0, 5) === zip) ? 0 : Infinity; if (R && q.kind !== R.kind) far += 1;
+      [a.st_postyp, R ? '' : a.st_predir].forEach(function (k) { if (k && W.indexOf(words(k)[0]) < 0) far += 1; }); if (far < low) { low = far; best = f; }
     });
     return best && { lat: best.geometry.y, lon: best.geometry.x, zip: /^\d{5}/.test(best.attributes.post_code || '') ? best.attributes.post_code.slice(0, 5) : spot && spot.zip || '', label: String(best.attributes.full_addr || '').slice(0, 120), near: true };
   }
   function exact(text, spot) {
-    var n = text.trim().match(/^(\d{1,6})\s+(.+)/); if (!n) return Promise.resolve(null);
-    var q = { outFields: 'full_addr,st_name,st_postyp,st_predir,post_comm,post_code', outSR: '4326', resultRecordCount: '300', f: 'json', where: "add_number='" + n[1] + "'" };
+    var r, n = text.trim().match(/^(\d{1,6})\s+(.+)/); if (!n) return Promise.resolve(null);
+    var q = { outFields: 'full_addr,st_name,st_pretyp,st_postyp,st_predir,post_comm,post_code', outSR: '4326', resultRecordCount: '300', f: 'json', where: "add_number='" + n[1] + "'" };
     if (spot) Object.assign(q, { geometry: spot.lon + ',' + spot.lat, geometryType: 'esriGeometryPoint', inSR: '4326', spatialRel: 'esriSpatialRelIntersects', distance: '2500', units: 'esriSRUnit_Meter' });
+    else if ((r = road(n[2]))) q.where += " AND (st_name IN ('" + r.num + "','" + r.num.padStart(4, '0') + "') OR st_name LIKE '% " + r.num + "')"; // a house number and a road number together are rare enough to ask the whole state
     else { var w = words(n[2]).filter(function (t) { return !/^(N|S|E|W|NE|NW|SE|SW)$/.test(t); })[0]; if (!w) return Promise.resolve(null); q.where += " AND UPPER(st_name) LIKE '" + w + "%'"; } // words() leaves only letters and digits
     return timed('https://feature.geographic.texas.gov/arcgis/rest/services/Address_Points/stratmap_address_points_48_most_recent/MapServer/0/query?' + new URLSearchParams(q), spot ? 9000 : 20000).then(function (d) { return choose(d.features || [], text, spot); });
   }
@@ -196,5 +209,11 @@
     if (inGround && p.phMax && place && place.soil && place.soil.ph != null && place.soil.ph > p.phMax) L.push('your soil may be too alkaline');
     return L;
   }
-  g.YardPlace = { choose: choose, noTown: noTown, find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, toxTo: toxTo, native: native, doubts: doubts, inTexas: inTexas, stateOf: stateOf, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
+  // Plants whose own sources ask for soil that drains, with nothing saying clay is fine. On clay they're a second choice, not a no.
+  function wary(p) {
+    if (p.standin || p.adapted) return false; var s = p.soil || '', n = (p.notes || []).join(' ');
+    if (/not for heavy clay|heavy,?( wet)? clay, (a|planting)|deep clay|heavy wet clay is trouble/i.test(n + ' ' + s)) return true;
+    return /drain|soggy/i.test(s) && !/clay/i.test(s) && !(p.ground && p.ground.indexOf('clay') >= 0) || /not soggy clay/i.test(s);
+  }
+  g.YardPlace = { wary: wary, choose: choose, exact: exact, noTown: noTown, find: find, look: look, clean: clean, climate: climate, zoneFor: zoneFor, soil: soil, land: land, landText: landText, askSoil: askSoil, soilText: soilText, soilHere: soilHere, dayName: dayName, toxic: toxic, toxTo: toxTo, native: native, doubts: doubts, inTexas: inTexas, stateOf: stateOf, readCensus: readCensus, STATES: STATES, SOILS: SOILS };
 })(typeof window !== 'undefined' ? window : globalThis);

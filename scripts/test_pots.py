@@ -22,7 +22,7 @@ with sync_playwright() as p:
     g.select_option("#potsSun", "part"); g.click("#potsGo"); g.wait_for_selector("#view:not([hidden])", timeout=60000); g.wait_for_timeout(2500); snap("view")
     d = doc(); P = pots(d); check("three planted pots on a balcony", len(P) == 3 and all(o["own"] for o in P) and any(o["type"] == "patio" and o["surface"] == "deck" for o in d["objs"]), [o["plants"] for o in P])
     check("each pot is different", len({tuple(o["plants"]) for o in P}) == 3); check("the next step is the list", "shopping list" in g.inner_text("#guide .now"), g.inner_text("#guide .now")); check("the tip says what to do", "Click one" in g.inner_text("#tip"), g.inner_text("#tip"))
-    g.click("#toPlan"); g.wait_for_timeout(300); snap("plan"); g.click("#list button[data-pick]:has-text('Pot 2')"); g.wait_for_timeout(300); snap("panel"); t = g.inner_text("#detail"); check("the panel talks about a pot", "In this pot" in t and "How many plants?" not in t and "Does water sit" not in t, t[:200])
+    g.click("#toPlan"); g.wait_for_timeout(300); snap("plan"); g.click("#list button[data-pick]:has-text('Pot 2')"); g.wait_for_timeout(300); snap("panel"); t = g.inner_text("#detail"); check("the panel talks about a pot", "in this pot" in t.lower() and "How many plants?" not in t and "Does water sit" not in t, t[:200])
     was = pots(doc())[1]["plants"]; g.click("#f-mix"); g.wait_for_timeout(500); check("another mix changes it", pots(doc())[1]["plants"] != was, [was, pots(doc())[1]["plants"]])
     each = []
     for k in range(g.locator("#list button[data-pick]:has-text('Pot ')").count()):

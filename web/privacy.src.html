@@ -24,7 +24,7 @@ section { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 10px 
 <script>
 (function () {
   'use strict';
-  var COPIES = window.YardCopies, kept = 0, KEYS = ['yardMap', 'yardShelf', 'skySpots', 'yardIncoming', 'yardTips', 'skyReaderPrefs'], $ = function (i) { return document.getElementById(i); };
+  var COPIES = window.YardCopies, kept = 0, KEYS = ['yardMap', 'yardShelf', 'skySpots', 'yardIncoming', 'yardTips', 'yardGarden', 'skyReaderPrefs'], $ = function (i) { return document.getElementById(i); };
   function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function count() { var y = read('yardMap'), s = read('yardShelf'), c = read('skySpots'); return [(y && y.objs && y.objs.length ? 1 : 0) + (Array.isArray(s) ? s.length : 0), Array.isArray(c) ? c.length : 0]; }
   function some(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }

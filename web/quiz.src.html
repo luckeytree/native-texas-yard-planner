@@ -123,11 +123,11 @@ footer.proj { width: calc(100% - 56px); max-width: 1024px; margin: 0 auto; paddi
     if (!again) { first[q.k] = right; keep(q.k, !right); if (!right) line.push({ k: q.k, n: 1 }); } grown[q.k] = right ? 'full' : 'small'; at++;
     draw('<div class="play answered"><figure class="shot">' + photo(q.k, q.n, any(q.k).name) + '<figcaption>' + seen(q.k, q.n) + '</figcaption></figure><div><h2 id="h" tabindex="-1">' + (right ? 'Yes, it\'s ' : 'Not quite. It\'s ') + name + '.</h2>' +
       (right ? tip(q.k) : '<p>You picked ' + P.plain(any(k).name) + '. Here\'s how to tell them apart:</p>' + both(q.k, 0) + both(k, 0)) + '<p>' + page(q.k) + '</p>' + (right || again ? '' : '<p class="muted">You\'ll see it again at the end.</p>') +
-      '<div class="go"><button type="button" class="btn primary" data-next>' + (at < line.length ? 'Next plant' : 'See how you did') + '</button></div></div></div>' + bed(), true); fresh = '';
+      '<div class="go"><button type="button" class="btn primary" data-next>' + (at < line.length ? 'Next plant' : 'See your garden') + '</button></div></div></div>' + bed(), true); fresh = '';
   }
   function end() {
-    var knew = deck.filter(function (k) { return first[k]; }).length, miss = deck.filter(function (k) { return !first[k]; }), all = deck.every(function (k) { return grown[k] === 'full'; }), other = of === 'mine' ? 'natives' : MINE.length ? 'mine' : ''; fresh = '';
-    draw('<h1 id="h" tabindex="-1">You knew ' + (knew === deck.length ? 'all ' + knew : knew + ' of ' + deck.length) + '</h1>' + (miss.length ? '<p>' + (all ? 'You got them all by the end. ' : '') + 'The ' + (miss.length === 1 ? 'one' : 'ones') + ' you missed' + (all ? ' at first' : '') + ' will come up first next time.</p>' : '') + bed() +
+    var miss = deck.filter(function (k) { return !first[k]; }), other = of === 'mine' ? 'natives' : MINE.length ? 'mine' : ''; fresh = '';
+    draw('<h1 id="h" tabindex="-1">Your quiz garden</h1><p>' + (miss.length ? 'These are the plants you met. The ' + (miss.length === 1 ? 'one' : 'ones') + ' you\'re still learning will come up first next time.' : 'These are the plants you met, and you named every one.') + '</p>' + bed() +
       '<div class="row"><button type="button" class="btn primary" data-go="' + of + '">Play again</button>' + (other ? '<button type="button" class="btn" data-go="' + other + '">' + (other === 'mine' ? 'Quiz me on my yard' : 'Quiz me on Texas natives') + '</button>' : '') + '<a class="btn" href="spot.html">Which plant goes here?</a><a class="btn" href="yard-map.html">Go to my yard map</a></div>' +
       (miss.length ? '<h2>Worth another look</h2><ul class="grid">' + miss.map(function (k) { return '<li>' + photo(k, 0, '') + '<h3>' + any(k).name + '</h3><p>' + clue(k) + '</p><p>' + page(k) + '</p></li>'; }).join('') + '</ul>' : ''), true);
   }

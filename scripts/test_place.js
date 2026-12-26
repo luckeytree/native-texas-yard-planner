@@ -27,9 +27,16 @@ ok('the exact house: right street, kind and side of town', () => {
   assert.equal(P.choose([pt('5 N MAIN ST', 'MAIN', 'ST', 'N', 'Dallas', 32.8, -96.7), pt('5 S MAIN ST', 'MAIN', 'ST', 'S', 'Dallas', 32.801, -96.7)], '5 South Main Street', spot).lat, 32.801);
   assert.equal(P.choose([pt('5 LAKE RIDGE RD', 'LAKE RIDGE', 'RD', null, 'Waco', 31.5, -97.1), pt('5 LAKE RIDGE RD', 'LAKE RIDGE', 'RD', null, 'Dallas', 32.9, -96.8)], '5 Lake Ridge Rd, Dallas, TX', null).lat, 32.9); assert.equal(P.choose([{}, { attributes: {}, geometry: { x: 1, y: 2 } }], '5 A St', spot), null);
 });
+const rd = (pre, name, town, zip, lat) => ({ attributes: { full_addr: 'A', st_pretyp: pre, st_name: name, post_comm: town, post_code: zip }, geometry: { y: lat, x: -96 } });
+ok('country roads that go by a number, however the county writes them', () => {
+  const L = [rd('COUNTY ROAD', '3300', 'MARFA', '79843', 1), rd('AB COUNTY ROAD', '3300', 'ALPINE', '79830', 2), rd('FM', '3300', 'ALPINE', '79830', 3), rd('PRIVATE ROAD', '3300', 'ALPINE', '79830', 4), rd(null, 'CR 4604', 'DALHART', '79022', 5), rd('Highway', '110', 'Laredo', '78040', 6), rd('County Road', '0185', 'Pecos', '79772', 7), rd('County Road', '3300', null, null, 8)];
+  [['12 County Rd 3300, Alpine, TX 79830', 2], ['12 cr 3300 alpine tx', 2], ['12 Co. Road 3300, TX 79830', 2], ['12 ABCR 3300, Marfa, TX', 1], ['12 Farm to Market Road 3300, Alpine', 3], ['12 FM 3300 Alpine', 3], ['12 Private Rd 3300, Alpine', 4], ['12 County Road 4604, Dalhart, TX', 5], ['12 State Hwy 110, Laredo, TX', 6], ['12 County Rd 185, Pecos, TX', 7]].forEach(q => assert.equal((P.choose(L, q[0], null) || {}).lat, q[1], q[0]));
+  assert.equal(P.choose(L, '12 County Rd 3301, Alpine, TX', null), null); assert.equal(P.choose(L, '12 County Rd 3300, Waco, TX 76701', null), null); assert.equal(P.choose([rd('FM', '3300', 'ALPINE', '79830', 3)], '12 County Rd 3300, Alpine', null), null);
+  assert.equal(P.choose([rd(null, 'COUNTY LINE', 'ALPINE', '79830', 9)], '12 County Line Rd, Alpine, TX', null).lat, 9);
+});
 ok('asks for a town only when there is none', () => {
-  ['100 Oak Lane', '100 oak ln', '5 N Main Street', '12 Court St', '100 Oak Ave NW'].forEach(t => assert.equal(P.noTown(t), true, t));
-  ['100 Oak Lane, Dallas', '100 oak ln dallas', '100 Oak Ln 75218', '500 Broadway', '1200 Highway 80', '32.8, -96.7', '-32.8 96.7', 'White Rock Lake', '5 Lake Dr Waco TX', '8 St Marys'].forEach(t => assert.equal(P.noTown(t), false, t));
+  ['100 Oak Lane', '100 oak ln', '5 N Main Street', '12 Court St', '100 Oak Ave NW', '1200 Highway 80', '12 County Rd 3300', '12 CR 3300 E'].forEach(t => assert.equal(P.noTown(t), true, t));
+  ['100 Oak Lane, Dallas', '100 oak ln dallas', '100 Oak Ln 75218', '500 Broadway', '1200 Highway 80, Odessa', '12 County Rd 3300 Alpine', '12 CR 3300 79830', '32.8, -96.7', '-32.8 96.7', 'White Rock Lake', '5 Lake Dr Waco TX', '8 St Marys'].forEach(t => assert.equal(P.noTown(t), false, t));
 });
 ok('census answer', () => { assert.equal(P.readCensus({ result: { addressMatches: [] } }), null); assert.equal(P.readCensus({ result: { addressMatches: [{ coordinates: { x: -96.7, y: 32.8 }, addressComponents: { zip: '75218' }, matchedAddress: 'A' }] } }).zip, '75218'); });
 ok('the right state, where the region map names the wrong one', () => {

@@ -45,7 +45,7 @@ with sync_playwright() as p:
     # every stand-in in one yard, in View
     O = objs[:2] + objs[3:] + [{"id": 20 + i, "type": "bed", "name": "Bed " + str(i), "pts": box(-60 + (i % 9) * 14, 64 + (i // 9) * 14, 9, 9), "mulch": 3, "soil": 0, "plants": [k]} for i, k in enumerate(KEYS)]
     v = open_(1366, 900, O); v.click("#toView"); v.wait_for_function("window.__yardView && __yardView.count() > 0", timeout=60000)
-    for m in v.locator("#vWhen option").evaluate_all("L => L.map(o => o.value)"): v.select_option("#vWhen", m); v.wait_for_timeout(400); v.wait_for_function("__yardView.still()", timeout=60000); snap(v, "view-" + m)
+    for m in ("1", "4", "7", "10"): v.fill("#vWhen", m); v.wait_for_timeout(400); v.wait_for_function("__yardView.still()", timeout=60000); snap(v, "view-" + m)
     check("View draws them all", v.evaluate("__yardView.count()") > 34, v.evaluate("__yardView.count()"))
     s = open_(360, 740, objs, has_touch=True, is_mobile=True); s.evaluate("document.querySelector('#list button[data-pick]').click()"); s.locator("#list button[data-pick]:has-text('Front')").click(); s.fill("#plantFind", "holly"); s.wait_for_timeout(200); check("results show under the box on a phone", s.locator('#plantList li').first.bounding_box()['y'] < 640, s.locator('#plantList li').first.bounding_box()); snap(s, "phone"); check("fits a small phone", s.evaluate("document.documentElement.scrollWidth <= innerWidth"))
     print("page errors:", errs or "none"); b.close(); srv.shutdown()

@@ -58,6 +58,7 @@
         if (g.YardGround && o.inGround) c.score += g.YardGround.score(p, o.ground);
         if (Z) c.score += styled(p, Z, count, want, got, first, wide);
         if (o.theme) c.score += 6 * g.YardGardens.likes(o.theme, p); // what they asked for comes first, after what will live here
+        if (o.inGround && g.YardPlace.soilHere(o.place) === 'clay' && !(o.ground && o.ground.wet) && g.YardPlace.wary(p)) c.score -= 3; // it wants soil that drains, so something at home in clay comes first
         if (p.runs) c.score -= area < 120 ? 2.5 : 1.2; // takes over a small tended bed
         if (area < 30 && p.tall > 5) c.score -= 3; // towers over a small bed
         if (p.annual) c.score -= area < 60 ? 1.5 : 0.2; // leaves a gap once it's gone, which a bigger bed can hide
@@ -222,6 +223,11 @@
     var q = Object.assign({}, o); if (o.sunAt && at.length) { q.spots = at.map(function (p) { return o.sunAt(p.x, p.y); }); q.sun = q.spots.reduce(function (n, h) { return n + h; }, 0) / q.spots.length; }
     return pick(q, survey(o.pts, o.backs).wide, have, gone)[have.length] || null;
   }
+  // The best few stand-ins for one plant, for someone who wants to choose. The look and theme give way before the light and soil do.
+  function others(o, have, gone, at, n) {
+    var L = [], q = Object.assign({}, o); for (var t = 0; t < 2; t++) { while (L.length < n) { q.skip = (o.skip || []).concat(L.map(function (p) { return p.key; })); var p = instead(q, have, gone, at); if (!p) break; L.push(p); } if (L.length >= 2 || !(o.style || o.theme)) break; q.style = q.theme = ''; }
+    return L;
+  }
   // The tall kinds in front of short ones in a bed someone arranged by hand, and the same plants set out again with the tall ones at the back
   function inFront(o, kinds, own) { return own.length > 600 ? [] : fronts(kinds, own, survey(o.pts, o.backs)); }
   function reorder(o, kinds) {
@@ -252,5 +258,5 @@
     }
     return null;
   }
-  g.YardSuggest = { inFront: inFront, reorder: reorder, fillMonth: fillMonth, SHARP: SHARP, suggest: suggest, instead: instead, fits: fits, survey: survey, bloomMonths: bloomMonths, form: form };
+  g.YardSuggest = { inFront: inFront, reorder: reorder, fillMonth: fillMonth, SHARP: SHARP, suggest: suggest, instead: instead, others: others, suits: function (p, h) { return off(p, h) <= 0.25; }, fits: fits, survey: survey, bloomMonths: bloomMonths, form: form };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -39,7 +39,7 @@ with sync_playwright() as p:
     tmp.write_text(json.dumps({**old, **yard}), encoding="utf-8"); g.set_input_files("#open", str(tmp)); g.wait_for_timeout(900)
     def still(): g.wait_for_timeout(350); g.wait_for_function("window.__yardView && __yardView.still()", timeout=90000); g.wait_for_timeout(150)
     g.click("#toView"); g.wait_for_function("window.__yardView && __yardView.count() > 0", timeout=90000); still()
-    for i, s in enumerate(g.locator("#vWhen option").evaluate_all("L => L.map(o => o.value)")): g.select_option("#vWhen", s); still(); snap("view-" + str(i) + "-" + s)
+    for i, s in enumerate(("1", "4", "7", "10")): g.fill("#vWhen", s); still(); snap("view-" + str(i) + "-" + s)
     D = g.evaluate("Object.fromEntries(PlantData.filter(p => p.adapted).map(p => [p.key, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map(m => YardPlants.look(p.key, m))]))"); check("pansies bloom through winter and quit in summer", D["pansy"][0] == "bloom" and D["pansy"][6] == "gone", D["pansy"]); check("petunias are gone by August", D["petunia"][7] == "gone")
     print("page errors:", errs or "none"); b.close(); srv.shutdown()
 sys.exit(0 if ok and not errs else 1)

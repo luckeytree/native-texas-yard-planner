@@ -30,10 +30,10 @@ with sync_playwright() as p:
         else: g.click(f"[data-pick={k}]"); check("a hit says yes", g.inner_text("h2").startswith("Yes"), g.inner_text("h2")); i == 2 and snap("q5-right")
         g.click("[data-next]")
     check("the two misses come back", "Try again, 1 of 2" in g.inner_text("main") and [q["k"] for q in st()["line"][8:]] == names); snap("q6-again"); a = g.locator(".shot img").get_attribute("src"); check("with a different photo", a == g.evaluate("k=>__quiz.shot(k,1)", names[0]))
-    g.click(f"[data-pick={names[0]}]"); g.click("[data-next]"); g.locator(f"[data-pick]:not([data-pick={names[1]}])").first.click(); check("a second miss doesn't loop", "See how you did" in g.inner_text("main")); g.click("[data-next]"); t = g.inner_text("main"); check("the end is honest", "You knew 6 of 8" in t and "second try" not in t and g.locator(".grid li").count() == 2, t[:200]); shots and g.screenshot(path=str(shots / "q7-end.png"), full_page=True)
+    g.click(f"[data-pick={names[0]}]"); g.click("[data-next]"); g.locator(f"[data-pick]:not([data-pick={names[1]}])").first.click(); check("a second miss doesn't loop", "See your garden" in g.inner_text("main")); g.click("[data-next]"); t = g.inner_text("main"); check("the end is honest", "Your quiz garden" in t and " of 8" not in t and "second try" not in t and g.locator(".grid li").count() == 2, t[:200]); shots and g.screenshot(path=str(shots / "q7-end.png"), full_page=True)
     check("misses are remembered", sorted(g.evaluate("Object.keys(JSON.parse(localStorage.plantQuiz))")) == sorted(names)); g.click("[data-go=natives]"); check("play natives next", len(st()["deck"]) == 8)
     for i in range(8): g.click(f"[data-pick={st()['line'][st()['at']]['k']}]"); g.click("[data-next]")
-    check("all right fills the bed", g.inner_text("h1") == "You knew all 8"); snap("q8-full")
+    check("all right fills the bed", g.inner_text("h1") == "Your quiz garden" and "you named every one" in g.inner_text("main")); snap("q8-full")
     for junk in ("{", "[]", '{"objs":5}', '{"objs":[{"type":"bed","own":[null,{"k":"__proto__"}]}]}'):
         g.evaluate("j=>{localStorage.setItem('yardMap',j);localStorage.setItem('plantQuiz',j)}", junk); g.goto(U + "quiz.html?of=mine"); check("broken save " + junk[:12], g.locator("[data-go=natives]").count() == 1)
     g.route("**/plants/*.jpg", lambda r: r.abort()); g.goto(U + "quiz.html?of=natives"); g.wait_for_timeout(300); check("no photo: our drawing instead", g.locator(".shot img.drawn").count() == 1); snap("q9-nophoto"); g.unroute("**/plants/*.jpg")

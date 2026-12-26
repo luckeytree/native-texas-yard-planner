@@ -20,11 +20,11 @@ with sync_playwright() as pw:
     i = 0
     while g.locator("[data-pick]").count():
         s = st(); k = s["right"]
-        if i in (1, 3): g.locator(f"[data-pick]:not([data-pick={k}])").first.click(); check("a miss shows all three reasons", g.locator(".why li").count() == 3 and "your pick" in g.inner_text(".why") and g.inner_text("h2").startswith("Not quite")); i == 1 and snap(g, "3-miss")
+        if i in (1, 3): g.locator(f"[data-pick]:not([data-pick={k}])").first.click(); check("a wrong pick is tried in the yard", g.locator("canvas[data-sad]").count() == 1 and "would do" in g.inner_text("h2") and g.evaluate("document.activeElement.id") == "h", g.inner_text("h2")); snap(g, f"3-try-{i}"); g.click("[data-swapin]"); check("then the right one takes its place", not g.locator("canvas[data-sad]").count() and g.get_attribute("canvas[data-k]", "data-k") == k); check("a miss shows all three reasons", g.locator(".why li").count() == 3 and "your pick" in g.inner_text(".why") and "fits this spot" in g.inner_text("h2")); i == 1 and snap(g, "3-miss")
         else: g.click(f"[data-pick={k}]"); check("a hit says yes", g.inner_text("h2").startswith("Yes")); i == 0 and snap(g, "4-hit")
         g.click("[data-next]"); i += 1
         if i > 12: break
-    check("two misses came back at the end", i == 8, i); check("it counts first tries", "4 of 6" in g.inner_text("h1"), g.inner_text("h1")); check("all six yards are planted", g.locator(".six canvas[data-k]").count() == 6); snap(g, "5-end")
+    check("two misses came back at the end", i == 8, i); check("it ends on the yards, with no score", g.inner_text("h1") == "Six yards, planted" and " of 6" not in g.inner_text("main") and g.locator(".six a").count() == 6, g.inner_text("h1")); check("all six yards are planted", g.locator(".six canvas[data-k]").count() == 6); snap(g, "5-end")
     for w, h in ((390, 844), (844, 390), (820, 1180)):
         q = page(w, h, has_touch=True); q.click("[data-go]"); q.wait_for_timeout(300); check(f"{w}x{h} doesn't scroll sideways", q.evaluate("document.documentElement.scrollWidth <= innerWidth")); check(f"{w}x{h} all three picks are in reach", w == 844 or q.evaluate("[...document.querySelectorAll('[data-pick]')].pop().getBoundingClientRect().bottom <= innerHeight"), "below the fold"); snap(q, f"6-{w}")
         q.locator("[data-pick]").first.click(); q.wait_for_timeout(200); snap(q, f"7-{w}")
